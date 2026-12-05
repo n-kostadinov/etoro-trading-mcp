@@ -339,8 +339,8 @@ describe("MCP stdio contract", () => {
       const listed = (await server.client.request("tools/list", {})) as {
         tools: { name: string }[];
       };
-      expect(listed.tools).toHaveLength(159);
-      expect(new Set(listed.tools.map((tool) => tool.name)).size).toBe(159);
+      expect(listed.tools).toHaveLength(151);
+      expect(new Set(listed.tools.map((tool) => tool.name)).size).toBe(151);
 
       const failures: string[] = [];
       for (const operation of catalogModule.operations) {
@@ -354,8 +354,8 @@ describe("MCP stdio contract", () => {
       }
       expect(failures).toEqual([]);
 
-      expect(server.requests).toHaveLength(159);
-      expect(new Set(server.requests.map((request) => request.operationId)).size).toBe(159);
+      expect(server.requests).toHaveLength(151);
+      expect(new Set(server.requests.map((request) => request.operationId)).size).toBe(151);
       expect(server.requests.map((request) => `${request.method} ${request.path}`).sort()).toEqual(
         catalogModule.operations.map((operation) => `${operation.method} ${operation.path}`).sort(),
       );

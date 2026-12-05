@@ -317,182 +317,6 @@ export interface paths {
         patch?: never;
         trace?: never;
     };
-    "/api/v1/data/instruments/{instrumentId}/candles": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        /**
-         * Get price candles for an instrument
-         * @description **Rate limit:** 120 requests per 60 seconds. This is a **shared quota** — the same budget is consumed by a group of related endpoints, so calling any of them reduces what is left for the others (you cannot call each at the full rate independently). Endpoints sharing this quota:
-         *     - `GET /api/v1/data/instruments/{instrumentId}/candles/coverage`
-         *
-         *     ---
-         *
-         *     Full-history OHLC candles for one instrument and interval, from a public view built and kept current by a DataPlatform job. Not user-scoped: identical for every caller for the same instrument and parameters. A range without `from` returns the most recent slice; a slice covers at most 10,080 periods of the interval (7 days of 1m, up to all history for 1d/1w), and a longer range is paged with the keyset `cursor` in `pagination.nextCursor`. An instrument with no data for the interval, or one eToro shows internally only, returns 200 with an empty `results` array, not 404. Call the coverage endpoint first to find a range that has data.
-         */
-        get: operations["getPriceCandles"];
-        put?: never;
-        post?: never;
-        delete?: never;
-        options?: never;
-        head?: never;
-        patch?: never;
-        trace?: never;
-    };
-    "/api/v1/data/instruments/{instrumentId}/candles/coverage": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        /**
-         * Get where price candles exist for an instrument
-         * @description **Rate limit:** 120 requests per 60 seconds. This is a **shared quota** — the same budget is consumed by a group of related endpoints, so calling any of them reduces what is left for the others (you cannot call each at the full rate independently). Endpoints sharing this quota:
-         *     - `GET /api/v1/data/instruments/{instrumentId}/candles`
-         *
-         *     ---
-         *
-         *     Returns, per interval, the oldest and newest candle, how many exist, and when the daily load last refreshed them. Call it before requesting candles to pick an interval and a range that has data: history can span more than 15 years, and ranges outside it return empty pages. Not user-scoped. An instrument with no data, or one eToro shows internally only, returns an empty `intervals` list, not a 404.
-         */
-        get: operations["getPriceCandleCoverage"];
-        put?: never;
-        post?: never;
-        delete?: never;
-        options?: never;
-        head?: never;
-        patch?: never;
-        trace?: never;
-    };
-    "/api/v1/data/positions/closed-events/history": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        /**
-         * Get the caller's closed position event history counts
-         * @description **Rate limit:** 60 requests per 60 seconds. This is the **default shared quota** — it is shared with every other endpoint that has no dedicated limit, so requests across those endpoints all draw from the same budget.
-         *
-         *     ---
-         *
-         *     Returns the calling customer's historical count of closed position events, broken down by close year and asset type, one entry per (closeYear, assetType) combination sorted ascending by year then asset type. This is user-scoped: the caller is identified by their own gateway-issued GCID, not a path or query parameter, so it always answers for 'me'. Results are returned under `results` with a `pagination` block; a customer with no closed-position history returns 200 with an empty `results` array, not 404 - there is no distinguishable 'not found' state for this endpoint.
-         */
-        get: operations["getClosedPositionEventsHistory"];
-        put?: never;
-        post?: never;
-        delete?: never;
-        options?: never;
-        head?: never;
-        patch?: never;
-        trace?: never;
-    };
-    "/api/v1/data/stockback/payments": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        /**
-         * Get Stockback Payments
-         * @description **Rate limit:** 60 requests per 60 seconds. This is the **default shared quota** — it is shared with every other endpoint that has no dedicated limit, so requests across those endpoints all draw from the same budget.
-         *
-         *     ---
-         *
-         *     Retrieves information about the rewards given to the calling user as part of the 4% Card Promo stock-back promotion. The data is returned as a list of individual reward events, each with the date the reward was given, the stock name, and the amount in USD.
-         *
-         *     Rewards fall into two types:
-         *     - **Stock reward (airdrop)** — stock deposited directly into the user's account
-         *     - **Cash reward** — paid when the user is unable to receive a stock airdrop, or in case the user is a Popular Investor (PI)
-         *
-         *     This is user-scoped: the caller is identified by their own gateway-issued GCID, not a path or query parameter, so it always answers for 'me'. Results are returned under `results` with a `pagination` block; a customer with no payments returns 200 with an empty `results` array, not 404.
-         */
-        get: operations["getStockbackPayments"];
-        put?: never;
-        post?: never;
-        delete?: never;
-        options?: never;
-        head?: never;
-        patch?: never;
-        trace?: never;
-    };
-    "/api/v1/data/stockback/promo-status": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        /**
-         * Get the caller's StockBack/Cashback promo status
-         * @description **Rate limit:** 60 requests per 60 seconds. This is the **default shared quota** — it is shared with every other endpoint that has no dedicated limit, so requests across those endpoints all draw from the same budget.
-         *
-         *     ---
-         *
-         *     Returns the calling customer's current StockBack/Cashback promo enrollment and lifetime USD reward figures - opted-in status, selected stock, professional-investor status, reward channel, club tier, country, this month's expected reward, and lifetime StockBack/Cashback/total USD earned. This is user-scoped: the caller is identified by their own gateway-issued GCID, not a path or query parameter, so it always answers for 'me'. A customer who is not (or not yet) enrolled in the promo still returns 200, with every value field null, rather than 404 - a 404 means no row exists for this GCID at all, which is a data-completeness gap, not simply 'not enrolled'.
-         */
-        get: operations["getStockbackPromoStatus"];
-        put?: never;
-        post?: never;
-        delete?: never;
-        options?: never;
-        head?: never;
-        patch?: never;
-        trace?: never;
-    };
-    "/api/v1/data/strategy-prompts": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        /**
-         * List published strategy prompts
-         * @description **Rate limit:** 60 requests per 60 seconds. This is the **default shared quota** — it is shared with every other endpoint that has no dedicated limit, so requests across those endpoints all draw from the same budget.
-         *
-         *     ---
-         *
-         *     Returns every strategy prompt approved for publication, as an integer id and a one-line description, ordered by id. Call this first, then fetch one id to get the XML prompt another AI should run. Draft and in-review strategies are omitted. An empty results array means nothing is published yet, not an error. These are hypothetical research templates, not live trading instructions or investment advice. Not user-scoped: the same catalog for every caller.
-         */
-        get: operations["listStrategyPrompts"];
-        put?: never;
-        post?: never;
-        delete?: never;
-        options?: never;
-        head?: never;
-        patch?: never;
-        trace?: never;
-    };
-    "/api/v1/data/strategy-prompts/{id}": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        /**
-         * Get one published strategy prompt
-         * @description **Rate limit:** 60 requests per 60 seconds. This is the **default shared quota** — it is shared with every other endpoint that has no dedicated limit, so requests across those endpoints all draw from the same budget.
-         *
-         *     ---
-         *
-         *     Returns the XML research prompt for one published strategy, for another AI to run as a hypothetical backtest template. It is not a live trading instruction and not investment advice. Take the id from the catalog. An unknown id, or a strategy that is not published, returns 404. Not user-scoped.
-         */
-        get: operations["getStrategyPrompt"];
-        put?: never;
-        post?: never;
-        delete?: never;
-        options?: never;
-        head?: never;
-        patch?: never;
-        trace?: never;
-    };
     "/api/v1/impressions/topassets/user/{gcid}": {
         parameters: {
             query?: never;
@@ -509,30 +333,6 @@ export interface paths {
          *     Retrieves a ranked list of top asset scores associated with a specific user, based on impressions data.
          */
         get: operations["getImpressionsTopassetsUserByGcid"];
-        put?: never;
-        post?: never;
-        delete?: never;
-        options?: never;
-        head?: never;
-        patch?: never;
-        trace?: never;
-    };
-    "/api/v1/keydata/{application}": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        /**
-         * Get application key data
-         * @description **Rate limit:** 60 requests per 60 seconds. This is the **default shared quota** — it is shared with every other endpoint that has no dedicated limit, so requests across those endpoints all draw from the same budget.
-         *
-         *     ---
-         *
-         *     Returns the key/value data configured for the given application.
-         */
-        get: operations["getKeydataByApplication"];
         put?: never;
         post?: never;
         delete?: never;
@@ -1464,6 +1264,8 @@ export interface paths {
          *     - `POST /api/v2/trading/execution/demo/orders`
          *     - `POST /api/v3/trading/execution/demo/orders`
          *
+         *     **Higher limits for eToro Club members:** Silver 50, Gold 50, Platinum 100, Platinum+ 100 and Diamond 200 requests per 60 seconds, based on the eToro Club of the user the request is made for.
+         *
          *     ---
          *
          *     A Market-if-touched order is an order to open a new long or short position when a specific price or better appears in the Market. The price threshold is used to trigger a Market Order. This endpoint allows traders to set up Market-if-touched orders with parameters like leverage, stop-loss, and take-profit settings. A 200 response means the order was submitted successfully, not that it was created successfully, triggered, or executed: a market-if-touched order rests until the threshold rate is reached. Confirm the outcome with GET /api/v1/trading/info/demo/orders/{orderId}, using the returned orderId.
@@ -1500,6 +1302,8 @@ export interface paths {
          *     - `POST /api/v2/trading/execution/demo/orders`
          *     - `POST /api/v3/trading/execution/demo/orders`
          *
+         *     **Higher limits for eToro Club members:** Silver 50, Gold 50, Platinum 100, Platinum+ 100 and Diamond 200 requests per 60 seconds, based on the eToro Club of the user the request is made for.
+         *
          *     ---
          *
          *     This endpoint allows traders to cancel a Market-if-touched order before it is executed. Once canceled, the order will no longer be processed. A 200 response confirms the cancellation request was received, not that the order was cancelled. Confirm with GET /api/v1/trading/info/demo/orders/{orderId}, using the orderId you tried to cancel.
@@ -1533,6 +1337,8 @@ export interface paths {
          *     - `POST /api/v1/trading/execution/demo/market-open-orders/by-units`
          *     - `POST /api/v2/trading/execution/demo/orders`
          *     - `POST /api/v3/trading/execution/demo/orders`
+         *
+         *     **Higher limits for eToro Club members:** Silver 50, Gold 50, Platinum 100, Platinum+ 100 and Diamond 200 requests per 60 seconds, based on the eToro Club of the user the request is made for.
          *
          *     ---
          *
@@ -1570,6 +1376,8 @@ export interface paths {
          *     - `POST /api/v2/trading/execution/demo/orders`
          *     - `POST /api/v3/trading/execution/demo/orders`
          *
+         *     **Higher limits for eToro Club members:** Silver 50, Gold 50, Platinum 100, Platinum+ 100 and Diamond 200 requests per 60 seconds, based on the eToro Club of the user the request is made for.
+         *
          *     ---
          *
          *     This endpoint allows traders to cancel a previously placed market order for close before execution. If the order has already been processed, cancellation will not be possible. A 200 response confirms the cancellation request was received, not that the order was cancelled. Confirm with GET /api/v1/trading/info/demo/close-orders/{orderId}, using the orderId of the close order you tried to cancel. If the DELETE response is lost (timeout or network error), do not resend the cancel - poll that GET endpoint with the same orderId. Units reported as executed in its positions[] array were closed before the cancel took effect; the remainder was not closed. No executed entries in positions[] means nothing was closed. Poll until statusID is terminal: 7 (CANCELED) = cancelled with nothing executed, 9 (CANCELED_PARTIALLY_FILLED) = cancelled after a partial fill (executed units in positions[]), 3 (FILLED) = fully executed before the cancel; 1, 2, 5, 6 and 11 are still pending.
@@ -1603,6 +1411,8 @@ export interface paths {
          *     - `POST /api/v1/trading/execution/demo/market-open-orders/by-units`
          *     - `POST /api/v2/trading/execution/demo/orders`
          *     - `POST /api/v3/trading/execution/demo/orders`
+         *
+         *     **Higher limits for eToro Club members:** Silver 50, Gold 50, Platinum 100, Platinum+ 100 and Diamond 200 requests per 60 seconds, based on the eToro Club of the user the request is made for.
          *
          *     ---
          *
@@ -1638,6 +1448,8 @@ export interface paths {
          *     - `POST /api/v1/trading/execution/demo/market-open-orders/by-amount`
          *     - `POST /api/v2/trading/execution/demo/orders`
          *     - `POST /api/v3/trading/execution/demo/orders`
+         *
+         *     **Higher limits for eToro Club members:** Silver 50, Gold 50, Platinum 100, Platinum+ 100 and Diamond 200 requests per 60 seconds, based on the eToro Club of the user the request is made for.
          *
          *     ---
          *
@@ -1675,6 +1487,8 @@ export interface paths {
          *     - `POST /api/v2/trading/execution/demo/orders`
          *     - `POST /api/v3/trading/execution/demo/orders`
          *
+         *     **Higher limits for eToro Club members:** Silver 50, Gold 50, Platinum 100, Platinum+ 100 and Diamond 200 requests per 60 seconds, based on the eToro Club of the user the request is made for.
+         *
          *     ---
          *
          *     This endpoint allows traders to cancel a market order for open before execution. If the order has already been processed, cancellation will not be possible. A 200 response confirms the cancellation request was received, not that the order was cancelled - it may already have been executed. Confirm with GET /api/v1/trading/info/demo/orders/{orderId}, using the orderId you tried to cancel.
@@ -1708,6 +1522,8 @@ export interface paths {
          *     - `POST /api/v1/trading/execution/market-open-orders/by-units`
          *     - `POST /api/v2/trading/execution/orders`
          *     - `POST /api/v3/trading/execution/orders`
+         *
+         *     **Higher limits for eToro Club members:** Silver 50, Gold 50, Platinum 100, Platinum+ 100 and Diamond 200 requests per 60 seconds, based on the eToro Club of the user the request is made for.
          *
          *     ---
          *
@@ -1745,6 +1561,8 @@ export interface paths {
          *     - `POST /api/v2/trading/execution/orders`
          *     - `POST /api/v3/trading/execution/orders`
          *
+         *     **Higher limits for eToro Club members:** Silver 50, Gold 50, Platinum 100, Platinum+ 100 and Diamond 200 requests per 60 seconds, based on the eToro Club of the user the request is made for.
+         *
          *     ---
          *
          *     This endpoint allows traders to cancel a Market-if-touched order before it is executed. Once canceled, the order will no longer be processed. A 200 response confirms the cancellation request was received, not that the order was cancelled. Confirm with GET /api/v1/trading/info/real/orders/{orderId}, using the orderId you tried to cancel.
@@ -1778,6 +1596,8 @@ export interface paths {
          *     - `POST /api/v1/trading/execution/market-open-orders/by-units`
          *     - `POST /api/v2/trading/execution/orders`
          *     - `POST /api/v3/trading/execution/orders`
+         *
+         *     **Higher limits for eToro Club members:** Silver 50, Gold 50, Platinum 100, Platinum+ 100 and Diamond 200 requests per 60 seconds, based on the eToro Club of the user the request is made for.
          *
          *     ---
          *
@@ -1815,6 +1635,8 @@ export interface paths {
          *     - `POST /api/v2/trading/execution/orders`
          *     - `POST /api/v3/trading/execution/orders`
          *
+         *     **Higher limits for eToro Club members:** Silver 50, Gold 50, Platinum 100, Platinum+ 100 and Diamond 200 requests per 60 seconds, based on the eToro Club of the user the request is made for.
+         *
          *     ---
          *
          *     This endpoint allows traders to cancel a previously placed market order for close before execution. If the order has already been processed, cancellation will not be possible. A 200 response confirms the cancellation request was received, not that the order was cancelled. Confirm with GET /api/v1/trading/info/real/close-orders/{orderId}, using the orderId of the close order you tried to cancel. If the DELETE response is lost (timeout or network error), do not resend the cancel - poll that GET endpoint with the same orderId. Units reported as executed in its positions[] array were closed before the cancel took effect; the remainder was not closed. No executed entries in positions[] means nothing was closed. Poll until statusID is terminal: 7 (CANCELED) = cancelled with nothing executed, 9 (CANCELED_PARTIALLY_FILLED) = cancelled after a partial fill (executed units in positions[]), 3 (FILLED) = fully executed before the cancel; 1, 2, 5, 6 and 11 are still pending.
@@ -1848,6 +1670,8 @@ export interface paths {
          *     - `POST /api/v1/trading/execution/market-open-orders/by-units`
          *     - `POST /api/v2/trading/execution/orders`
          *     - `POST /api/v3/trading/execution/orders`
+         *
+         *     **Higher limits for eToro Club members:** Silver 50, Gold 50, Platinum 100, Platinum+ 100 and Diamond 200 requests per 60 seconds, based on the eToro Club of the user the request is made for.
          *
          *     ---
          *
@@ -1883,6 +1707,8 @@ export interface paths {
          *     - `POST /api/v1/trading/execution/market-open-orders/by-amount`
          *     - `POST /api/v2/trading/execution/orders`
          *     - `POST /api/v3/trading/execution/orders`
+         *
+         *     **Higher limits for eToro Club members:** Silver 50, Gold 50, Platinum 100, Platinum+ 100 and Diamond 200 requests per 60 seconds, based on the eToro Club of the user the request is made for.
          *
          *     ---
          *
@@ -1920,6 +1746,8 @@ export interface paths {
          *     - `POST /api/v2/trading/execution/orders`
          *     - `POST /api/v3/trading/execution/orders`
          *
+         *     **Higher limits for eToro Club members:** Silver 50, Gold 50, Platinum 100, Platinum+ 100 and Diamond 200 requests per 60 seconds, based on the eToro Club of the user the request is made for.
+         *
          *     ---
          *
          *     This endpoint allows traders to cancel a market order for open before execution. If the order has already been processed, cancellation will not be possible. A 200 response confirms the cancellation request was received, not that the order was cancelled - it may already have been executed. Confirm with GET /api/v1/trading/info/real/orders/{orderId}, using the orderId you tried to cancel.
@@ -1946,6 +1774,8 @@ export interface paths {
          *     ---
          *
          *     Returns a complete snapshot of the authenticated user's investment portfolio, organized by asset. The response includes account-level balances and equity, individually held positions grouped by asset, and any copy-trading relationships the user has active. Use the instrumentIds filter to scope results to a specific set of assets, or mirrorIds to isolate specific copy-trading relationships. Account totals always reflect the full portfolio regardless of filters applied.
+         *
+         *     Also available as `GET /api/v1/trading/info/real/aggregate-portfolio` (the same operation, permissions and rate limit), matching the `/real/` and `/demo/` naming of the other trading routes.
          */
         get: operations["getAggregatedPortfolio"];
         put?: never;
@@ -1957,6 +1787,8 @@ export interface paths {
          *     ---
          *
          *     Returns the portfolio using aggregation levels and structured per-mirror instrument filters from the request body. This filter does not affect the account totals, that are still calculated based on the full portfolio.
+         *
+         *     Also available as `POST /api/v1/trading/info/real/aggregate-portfolio` (the same operation, permissions and rate limit), matching the `/real/` and `/demo/` naming of the other trading routes.
          */
         post: operations["postAggregatedPortfolio"];
         delete?: never;
@@ -2122,6 +1954,8 @@ export interface paths {
          *     ---
          *
          *     Returns detailed portfolio information including active positions, pending orders, mirror trading details, and account balances. This endpoint provides a complete overview of the user's trading activity and current market exposure.
+         *
+         *     Also available as `GET /api/v1/trading/info/real/portfolio` (the same operation, permissions and rate limit), matching the `/real/` and `/demo/` naming of the other trading routes.
          */
         get: operations["getTradingInfoPortfolio"];
         put?: never;
@@ -2224,6 +2058,8 @@ export interface paths {
          *     ---
          *
          *     Returns closed trades for the authenticated account from `minDate` through the present. Keep each request's lookback to less than 1 year (maximum 1 year minus 1 day). For longer history, split the range into successive windows of at most that length (advance `minDate` per batch) and use `page` / `pageSize` within each window.
+         *
+         *     Also available as `GET /api/v1/trading/info/demo/trade/history` (the same operation, permissions and rate limit), matching the `/real/` and `/demo/` naming of the other trading routes.
          */
         get: operations["getTradingInfoTradeDemoHistory"];
         put?: never;
@@ -2248,6 +2084,8 @@ export interface paths {
          *     ---
          *
          *     Returns closed trades for the authenticated account from `minDate` through the present. Keep each request's lookback to less than 1 year (maximum 1 year minus 1 day). For longer history, split the range into successive windows of at most that length (advance `minDate` per batch) and use `page` / `pageSize` within each window.
+         *
+         *     Also available as `GET /api/v1/trading/info/real/trade/history` (the same operation, permissions and rate limit), matching the `/real/` and `/demo/` naming of the other trading routes.
          */
         get: operations["getTradingInfoTradeHistory"];
         put?: never;
@@ -3511,6 +3349,8 @@ export interface paths {
          *     - `POST /api/v1/trading/execution/demo/market-open-orders/by-units`
          *     - `POST /api/v3/trading/execution/demo/orders`
          *
+         *     **Higher limits for eToro Club members:** Silver 50, Gold 50, Platinum 100, Platinum+ 100 and Diamond 200 requests per 60 seconds, based on the eToro Club of the user the request is made for.
+         *
          *     ---
          *
          *     This endpoint allows traders to place an order. Leverage, stop-loss, and take-profit settings can be applied. Order size must use exactly one of amount, units, or contracts. For open orders the instrument must be identified by exactly one of symbol or instrumentId - providing both is rejected. A stopLossRate is required when leverage is greater than 1, when transaction is sellShort, when settlementType is realFutures, or when stopLossType is trailing. Only the buy and sellShort transactions are currently supported. A unique X-Request-Id header (GUID) is required for idempotency. Currently only orders to open a position are supported. On this v2 create path, settlementType remains optional (stricter settlementType rules apply only on v3). A 200 response means the order was accepted for processing, not that it was executed. Confirm the outcome with GET /api/v2/trading/info/demo/orders:lookup, passing the returned orderId - or referenceId, which echoes your X-Request-Id and is the only handle you have if this response is lost. In that response, status.id 3 (Filled) and 5 (PartiallyFilled) mean the order executed; 4 (Rejected) and 10 (RejectedPartiallyFilled) carry the reason in status.errorCode and status.errorMessage; 1 (Received), 2 (Placed), 11 (WaitingForMarket) and 12 (PendingTriggeredRate) are still in flight and should be polled again. positionExecutions lists the positionId values the order produced.
@@ -3547,6 +3387,8 @@ export interface paths {
          *     - `POST /api/v2/trading/execution/demo/orders`
          *     - `POST /api/v3/trading/execution/demo/orders`
          *
+         *     **Higher limits for eToro Club members:** Silver 50, Gold 50, Platinum 100, Platinum+ 100 and Diamond 200 requests per 60 seconds, based on the eToro Club of the user the request is made for.
+         *
          *     ---
          *
          *     This endpoint sends a cancellation request to cancel an order before execution. An order can be cancelled if it is waiting for the market to open, or for the trigger rate to be published (MIT orders). The cancellation request may be successful, and the order is cancelled, or unsuccessful, and the order is not cancelled. This operation is idempotent when the order is already closed or cancelled. A 200 response confirms the cancellation request was accepted, not that the order was cancelled - it may already have executed. Confirm with GET /api/v2/trading/info/demo/orders:lookup: status.id 7 (Canceled) or 9 (CanceledPartiallyFilled) means the cancellation took effect, while 6 (PendingCancel) means it is still being processed.
@@ -3580,6 +3422,8 @@ export interface paths {
          *     - `POST /api/v1/trading/execution/market-open-orders/by-amount`
          *     - `POST /api/v1/trading/execution/market-open-orders/by-units`
          *     - `POST /api/v3/trading/execution/orders`
+         *
+         *     **Higher limits for eToro Club members:** Silver 50, Gold 50, Platinum 100, Platinum+ 100 and Diamond 200 requests per 60 seconds, based on the eToro Club of the user the request is made for.
          *
          *     ---
          *
@@ -3616,6 +3460,8 @@ export interface paths {
          *     - `POST /api/v1/trading/execution/market-open-orders/by-units`
          *     - `POST /api/v2/trading/execution/orders`
          *     - `POST /api/v3/trading/execution/orders`
+         *
+         *     **Higher limits for eToro Club members:** Silver 50, Gold 50, Platinum 100, Platinum+ 100 and Diamond 200 requests per 60 seconds, based on the eToro Club of the user the request is made for.
          *
          *     ---
          *
@@ -3690,6 +3536,8 @@ export interface paths {
          * Instrument Eligibility
          * Check instrument trading eligibility
          * @description **Rate limit:** 20 requests per 60 seconds. This is a **dedicated** limit for this endpoint — it is **not shared** with (pooled across) any other endpoint, so the full rate is available to this endpoint alone.
+         *
+         *     **Higher limits for eToro Club members:** Silver 50, Gold 50, Platinum 100, Platinum+ 100 and Diamond 200 requests per 60 seconds, based on the eToro Club of the user the request is made for.
          *
          *     ---
          *
@@ -3767,6 +3615,8 @@ export interface paths {
          * Instrument Eligibility
          * Check instrument trading eligibility
          * @description **Rate limit:** 20 requests per 60 seconds. This is a **dedicated** limit for this endpoint — it is **not shared** with (pooled across) any other endpoint, so the full rate is available to this endpoint alone.
+         *
+         *     **Higher limits for eToro Club members:** Silver 50, Gold 50, Platinum 100, Platinum+ 100 and Diamond 200 requests per 60 seconds, based on the eToro Club of the user the request is made for.
          *
          *     ---
          *
@@ -3904,6 +3754,8 @@ export interface paths {
          *     - `POST /api/v1/trading/execution/demo/market-open-orders/by-units`
          *     - `POST /api/v2/trading/execution/demo/orders`
          *
+         *     **Higher limits for eToro Club members:** Silver 50, Gold 50, Platinum 100, Platinum+ 100 and Diamond 200 requests per 60 seconds, based on the eToro Club of the user the request is made for.
+         *
          *     ---
          *
          *     This endpoint allows traders to place an order. Leverage, stop-loss, and take-profit settings can be applied. Order size must use exactly one of amount, units, or contracts. For open orders the instrument must be identified by exactly one of symbol or instrumentId - providing both is rejected. A stopLossRate is required when leverage is greater than 1, when transaction is sellShort, when settlementType is realFutures, or when stopLossType is trailing. Only the buy and sellShort transactions are currently supported. A unique X-Request-Id header (GUID) is required for idempotency. Currently only orders to open a position are supported. On this v3 create path, settlementType is mandatory for non-MIT orders and must be omitted for MIT orders. A 202 response means the order was accepted for processing, not that it was executed. Confirm the outcome with GET /api/v2/trading/info/demo/orders:lookup, passing the returned orderId - or referenceId, which echoes your X-Request-Id and is the only handle you have if this response is lost. In that response, status.id 3 (Filled) and 5 (PartiallyFilled) mean the order executed; 4 (Rejected) and 10 (RejectedPartiallyFilled) carry the reason in status.errorCode and status.errorMessage; 1 (Received), 2 (Placed), 11 (WaitingForMarket) and 12 (PendingTriggeredRate) are still in flight and should be polled again. positionExecutions lists the positionId values the order produced.
@@ -3940,6 +3792,8 @@ export interface paths {
          *     - `POST /api/v2/trading/execution/demo/orders`
          *     - `POST /api/v3/trading/execution/demo/orders`
          *
+         *     **Higher limits for eToro Club members:** Silver 50, Gold 50, Platinum 100, Platinum+ 100 and Diamond 200 requests per 60 seconds, based on the eToro Club of the user the request is made for.
+         *
          *     ---
          *
          *     This endpoint sends a cancellation request to cancel an order before execution. An order can be cancelled if it is waiting for the market to open, or for the trigger rate to be published (MIT orders). The cancellation request may be successful, and the order is cancelled, or unsuccessful, and the order is not cancelled. This operation is idempotent when the order is already closed or cancelled. A 202 response confirms the cancellation request was accepted, not that the order was cancelled - it may already have executed. Confirm with GET /api/v2/trading/info/demo/orders:lookup: status.id 7 (Canceled) or 9 (CanceledPartiallyFilled) means the cancellation took effect, while 6 (PendingCancel) means it is still being processed.
@@ -3973,6 +3827,8 @@ export interface paths {
          *     - `POST /api/v1/trading/execution/market-open-orders/by-amount`
          *     - `POST /api/v1/trading/execution/market-open-orders/by-units`
          *     - `POST /api/v2/trading/execution/orders`
+         *
+         *     **Higher limits for eToro Club members:** Silver 50, Gold 50, Platinum 100, Platinum+ 100 and Diamond 200 requests per 60 seconds, based on the eToro Club of the user the request is made for.
          *
          *     ---
          *
@@ -4009,6 +3865,8 @@ export interface paths {
          *     - `POST /api/v1/trading/execution/market-open-orders/by-units`
          *     - `POST /api/v2/trading/execution/orders`
          *     - `POST /api/v3/trading/execution/orders`
+         *
+         *     **Higher limits for eToro Club members:** Silver 50, Gold 50, Platinum 100, Platinum+ 100 and Diamond 200 requests per 60 seconds, based on the eToro Club of the user the request is made for.
          *
          *     ---
          *
@@ -4505,14 +4363,6 @@ export interface components {
             bankIdentifier?: components["schemas"]["BankIdentifierEntry"][];
             description?: string;
             paymentReference?: string;
-        };
-        BetaTestKeydataResponse: {
-            /** @description The application the key data belongs to. */
-            application?: string;
-            /** @description The key/value data configured for the application. */
-            data?: {
-                [key: string]: unknown;
-            };
         };
         /** @description BFF facade request selecting one or more components to resolve */
         BffFacadeRequest: {
@@ -8550,7 +8400,7 @@ export interface components {
                     /** @description Indication if the mirror is in closure process */
                     pendingForClosure?: boolean;
                     /** @description Positions within this copy trading mirror */
-                    positions?: components["schemas"]["TradingDemoApi_Position"][];
+                    positions?: components["schemas"]["TradingRealApi_Position"][];
                     /**
                      * Format: date-time
                      * @description Date and time when the mirror trading was initiated
@@ -8631,7 +8481,7 @@ export interface components {
                 /** @description Active orders to open positions */
                 ordersForOpen?: Record<string, never>[];
                 /** @description List of currently open trading positions */
-                positions?: components["schemas"]["TradingDemoApi_Position"][];
+                positions?: components["schemas"]["TradingRealApi_Position"][];
                 /** @description Obsolete */
                 stockOrders?: Record<string, never>[];
             };
@@ -12309,16 +12159,16 @@ export interface components {
         meResponse: {
             /** @description Absolute URL of the user's profile avatar image. */
             avatarUrl?: string | null;
-            /** @description Date of birth. */
-            dateOfBirth: string;
+            /** @description Date of birth (yyyy-MM-dd). Omitted when the user has no date of birth on record. */
+            dateOfBirth?: string;
             /** @description Demo account Customer ID - the identifier for the user's virtual/demo trading account. */
             demoCid: number;
             /** @description The user's first name. */
             firstName?: string | null;
             /** @description Global Customer ID - the unique identifier for the user across all eToro systems. */
             gcid: number;
-            /** @description Gender. Possible values: 0 (Unknown), 1 (Male), 2 (Female). */
-            gender: number;
+            /** @description Gender. Possible values: 0 (Unknown), 1 (Male), 2 (Female). Omitted when the user has no gender on record. */
+            gender?: number;
             /** @description Language ID (e.g. 1 = English, 2 = German). */
             language: number;
             /** @description The user's last name. */
@@ -14202,1171 +14052,6 @@ export interface operations {
             };
         };
     };
-    getPriceCandles: {
-        parameters: {
-            query: {
-                /** @description Candle interval. */
-                interval: "1m" | "5m" | "10m" | "15m" | "30m" | "1h" | "4h" | "1d" | "1w";
-                /** @description Inclusive lower bound on candle open time, ISO 8601 with a time zone. Defaults to one slice before `to`. */
-                from?: string;
-                /** @description Exclusive upper bound on candle open time, ISO 8601 with a time zone. Defaults to now. */
-                to?: string;
-                /** @description Candles per page. Defaults to 100, maximum 2000. */
-                limit?: number;
-                /** @description Price side to return. Defaults to bid. */
-                side?: "bid" | "ask" | "both";
-                /** @description `compact` names each column once; `results` becomes one array per candle instead of an object. */
-                format?: "verbose" | "compact";
-                /** @description Opaque token from `pagination.nextCursor`. */
-                cursor?: string;
-            };
-            header: {
-                /** @description A unique request identifier. */
-                "x-request-id": string;
-            };
-            path: {
-                /** @description eToro instrument id, e.g. 1001 for AAPL. */
-                instrumentId: number;
-            };
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            /** @description One page of candles for the requested instrument and interval, newest first unless walking an older slice. */
-            200: {
-                headers: {
-                    /**
-                     * @description Always `public, max-age=30` -- this is market data, not customer-scoped.
-                     * @example public, max-age=30
-                     */
-                    "Cache-Control"?: string;
-                    /**
-                     * @description Maximum number of requests allowed per window. This budget is SHARED across 2 endpoints (it is NOT per-endpoint): a request to any endpoint in the group spends the same budget. See this operation's description for the full list of endpoints sharing it.
-                     * @example 120
-                     */
-                    "RateLimit-Limit"?: number;
-                    /**
-                     * @description Quota policy in the form `<limit>;w=<window-seconds>`.
-                     * @example 120;w=60
-                     */
-                    "RateLimit-Policy"?: string;
-                    /** @description Requests remaining in the current window for this quota. */
-                    "RateLimit-Remaining"?: number;
-                    /** @description Seconds until the current window resets. */
-                    "RateLimit-Reset"?: number;
-                    /** @description Correlation id for this call, generated by the data platform upstream when the request arrives without one and identical end to end. Quote it to eToro support to find the request in logs. */
-                    "X-Correlation-Id"?: string;
-                    /** @description Echoed back only when the caller supplied it. The upstream never generates one. */
-                    "X-Request-Id"?: string;
-                    /** @description RFC 3339 instant the response was produced. */
-                    "X-Timestamp"?: string;
-                    [name: string]: unknown;
-                };
-                content: {
-                    /**
-                     * @example {
-                     *       "instrumentId": 1001,
-                     *       "interval": "1d",
-                     *       "pagination": {
-                     *         "hasNext": false,
-                     *         "limit": 100,
-                     *         "nextCursor": null
-                     *       },
-                     *       "results": [
-                     *         {
-                     *           "close": "230.1",
-                     *           "high": "231.2",
-                     *           "low": "227.9",
-                     *           "open": "228.5",
-                     *           "time": "2026-09-27T21:00:00Z",
-                     *           "volume": "1234567"
-                     *         }
-                     *       ],
-                     *       "side": "bid",
-                     *       "symbol": "AAPL",
-                     *       "window": {
-                     *         "from": "2026-09-01T00:00:00Z",
-                     *         "to": "2026-09-28T00:00:00Z"
-                     *       }
-                     *     }
-                     */
-                    "application/json": components["schemas"]["PriceCandlesPage"];
-                };
-            };
-            /** @description Invalid parameters -- an out-of-range interval, a malformed timestamp without a time zone, `from` not earlier than `to`, or an unrecognized cursor. */
-            400: {
-                headers: {
-                    /**
-                     * @description Always `public, max-age=30` -- this is market data, not customer-scoped.
-                     * @example public, max-age=30
-                     */
-                    "Cache-Control"?: string;
-                    /** @description Correlation id for this call, generated by the data platform upstream when the request arrives without one and identical end to end. Quote it to eToro support to find the request in logs. */
-                    "X-Correlation-Id"?: string;
-                    /** @description Echoed back only when the caller supplied it. The upstream never generates one. */
-                    "X-Request-Id"?: string;
-                    /** @description RFC 3339 instant the response was produced. */
-                    "X-Timestamp"?: string;
-                    [name: string]: unknown;
-                };
-                content: {
-                    /**
-                     * @example {
-                     *       "error": {
-                     *         "code": "INVALID_TIME_RANGE",
-                     *         "message": "`from` must be earlier than `to`"
-                     *       },
-                     *       "success": false
-                     *     }
-                     */
-                    "application/json": components["schemas"]["DataApiError"];
-                };
-            };
-            /** @description Too Many Requests — the shared rate limit (120 requests / 60s) was exceeded. */
-            429: {
-                headers: {
-                    /**
-                     * @description Maximum number of requests allowed per window. This budget is SHARED across 2 endpoints (it is NOT per-endpoint): a request to any endpoint in the group spends the same budget. See this operation's description for the full list of endpoints sharing it.
-                     * @example 120
-                     */
-                    "RateLimit-Limit"?: number;
-                    /**
-                     * @description Quota policy in the form `<limit>;w=<window-seconds>`.
-                     * @example 120;w=60
-                     */
-                    "RateLimit-Policy"?: string;
-                    /** @description Requests remaining in the current window for this quota. */
-                    "RateLimit-Remaining"?: number;
-                    /** @description Seconds until the current window resets. */
-                    "RateLimit-Reset"?: number;
-                    /**
-                     * @description Seconds to wait before retrying.
-                     * @example 60
-                     */
-                    "Retry-After"?: number;
-                    [name: string]: unknown;
-                };
-                content?: never;
-            };
-            /** @description The serving dependency is temporarily unavailable; the upstream already retried with backoff before returning this. Safe to retry. */
-            503: {
-                headers: {
-                    /**
-                     * @description Always `public, max-age=30` -- this is market data, not customer-scoped.
-                     * @example public, max-age=30
-                     */
-                    "Cache-Control"?: string;
-                    /** @description Correlation id for this call, generated by the data platform upstream when the request arrives without one and identical end to end. Quote it to eToro support to find the request in logs. */
-                    "X-Correlation-Id"?: string;
-                    /** @description Echoed back only when the caller supplied it. The upstream never generates one. */
-                    "X-Request-Id"?: string;
-                    /** @description RFC 3339 instant the response was produced. */
-                    "X-Timestamp"?: string;
-                    [name: string]: unknown;
-                };
-                content: {
-                    /**
-                     * @example {
-                     *       "error": {
-                     *         "code": "DEPENDENCY_UNAVAILABLE",
-                     *         "message": "The requested resource is temporarily unavailable"
-                     *       },
-                     *       "success": false
-                     *     }
-                     */
-                    "application/json": components["schemas"]["DataApiError"];
-                };
-            };
-        };
-    };
-    getPriceCandleCoverage: {
-        parameters: {
-            query?: never;
-            header: {
-                /** @description A unique request identifier. */
-                "x-request-id": string;
-            };
-            path: {
-                /** @description eToro instrument id, e.g. 1001 for AAPL. */
-                instrumentId: number;
-            };
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            /** @description Where candles exist for this instrument, one entry per interval that has data. */
-            200: {
-                headers: {
-                    /**
-                     * @description Always `public, max-age=30` -- this is market data, not customer-scoped.
-                     * @example public, max-age=30
-                     */
-                    "Cache-Control"?: string;
-                    /**
-                     * @description Maximum number of requests allowed per window. This budget is SHARED across 2 endpoints (it is NOT per-endpoint): a request to any endpoint in the group spends the same budget. See this operation's description for the full list of endpoints sharing it.
-                     * @example 120
-                     */
-                    "RateLimit-Limit"?: number;
-                    /**
-                     * @description Quota policy in the form `<limit>;w=<window-seconds>`.
-                     * @example 120;w=60
-                     */
-                    "RateLimit-Policy"?: string;
-                    /** @description Requests remaining in the current window for this quota. */
-                    "RateLimit-Remaining"?: number;
-                    /** @description Seconds until the current window resets. */
-                    "RateLimit-Reset"?: number;
-                    /** @description Correlation id for this call, generated by the data platform upstream when the request arrives without one and identical end to end. Quote it to eToro support to find the request in logs. */
-                    "X-Correlation-Id"?: string;
-                    /** @description Echoed back only when the caller supplied it. The upstream never generates one. */
-                    "X-Request-Id"?: string;
-                    /** @description RFC 3339 instant the response was produced. */
-                    "X-Timestamp"?: string;
-                    [name: string]: unknown;
-                };
-                content: {
-                    /**
-                     * @example {
-                     *       "instrumentId": 1001,
-                     *       "intervals": [
-                     *         {
-                     *           "candles": 5123,
-                     *           "firstCandle": "2006-03-21T00:00:00Z",
-                     *           "interval": "1d",
-                     *           "lastCandle": "2026-09-27T21:00:00Z",
-                     *           "loadedAt": "2026-09-28T07:30:00Z"
-                     *         }
-                     *       ],
-                     *       "symbol": "AAPL"
-                     *     }
-                     */
-                    "application/json": components["schemas"]["PriceCandleCoverage"];
-                };
-            };
-            /** @description Invalid instrument id. */
-            400: {
-                headers: {
-                    /**
-                     * @description Always `public, max-age=30` -- this is market data, not customer-scoped.
-                     * @example public, max-age=30
-                     */
-                    "Cache-Control"?: string;
-                    /** @description Correlation id for this call, generated by the data platform upstream when the request arrives without one and identical end to end. Quote it to eToro support to find the request in logs. */
-                    "X-Correlation-Id"?: string;
-                    /** @description Echoed back only when the caller supplied it. The upstream never generates one. */
-                    "X-Request-Id"?: string;
-                    /** @description RFC 3339 instant the response was produced. */
-                    "X-Timestamp"?: string;
-                    [name: string]: unknown;
-                };
-                content: {
-                    /**
-                     * @example {
-                     *       "error": {
-                     *         "code": "INVALID_REQUEST",
-                     *         "message": "The request is invalid"
-                     *       },
-                     *       "success": false
-                     *     }
-                     */
-                    "application/json": components["schemas"]["DataApiError"];
-                };
-            };
-            /** @description Too Many Requests — the shared rate limit (120 requests / 60s) was exceeded. */
-            429: {
-                headers: {
-                    /**
-                     * @description Maximum number of requests allowed per window. This budget is SHARED across 2 endpoints (it is NOT per-endpoint): a request to any endpoint in the group spends the same budget. See this operation's description for the full list of endpoints sharing it.
-                     * @example 120
-                     */
-                    "RateLimit-Limit"?: number;
-                    /**
-                     * @description Quota policy in the form `<limit>;w=<window-seconds>`.
-                     * @example 120;w=60
-                     */
-                    "RateLimit-Policy"?: string;
-                    /** @description Requests remaining in the current window for this quota. */
-                    "RateLimit-Remaining"?: number;
-                    /** @description Seconds until the current window resets. */
-                    "RateLimit-Reset"?: number;
-                    /**
-                     * @description Seconds to wait before retrying.
-                     * @example 60
-                     */
-                    "Retry-After"?: number;
-                    [name: string]: unknown;
-                };
-                content?: never;
-            };
-            /** @description The serving dependency is temporarily unavailable; the upstream already retried with backoff before returning this. Safe to retry. */
-            503: {
-                headers: {
-                    /**
-                     * @description Always `public, max-age=30` -- this is market data, not customer-scoped.
-                     * @example public, max-age=30
-                     */
-                    "Cache-Control"?: string;
-                    /** @description Correlation id for this call, generated by the data platform upstream when the request arrives without one and identical end to end. Quote it to eToro support to find the request in logs. */
-                    "X-Correlation-Id"?: string;
-                    /** @description Echoed back only when the caller supplied it. The upstream never generates one. */
-                    "X-Request-Id"?: string;
-                    /** @description RFC 3339 instant the response was produced. */
-                    "X-Timestamp"?: string;
-                    [name: string]: unknown;
-                };
-                content: {
-                    /**
-                     * @example {
-                     *       "error": {
-                     *         "code": "DEPENDENCY_UNAVAILABLE",
-                     *         "message": "The requested resource is temporarily unavailable"
-                     *       },
-                     *       "success": false
-                     *     }
-                     */
-                    "application/json": components["schemas"]["DataApiError"];
-                };
-            };
-        };
-    };
-    getClosedPositionEventsHistory: {
-        parameters: {
-            query?: {
-                /** @description 1-based page number to return. */
-                page?: number;
-                /** @description Items per page. Defaults to 50, maximum 500. */
-                pageSize?: number;
-            };
-            header: {
-                /** @description A unique request identifier. */
-                "x-request-id": string;
-            };
-            path?: never;
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            /** @description One page of the caller's closed position event history counts, oldest year first. */
-            200: {
-                headers: {
-                    /**
-                     * @description Always `private, no-store` -- this is customer-scoped data.
-                     * @example private, no-store
-                     */
-                    "Cache-Control"?: string;
-                    /**
-                     * @description Maximum number of requests allowed per window. This is the default shared pool used by every endpoint without a dedicated limit, so it is NOT per-endpoint — requests across those endpoints all draw from this one budget.
-                     * @example 60
-                     */
-                    "RateLimit-Limit"?: number;
-                    /**
-                     * @description Quota policy in the form `<limit>;w=<window-seconds>`.
-                     * @example 60;w=60
-                     */
-                    "RateLimit-Policy"?: string;
-                    /** @description Requests remaining in the current window for this quota. */
-                    "RateLimit-Remaining"?: number;
-                    /** @description Seconds until the current window resets. */
-                    "RateLimit-Reset"?: number;
-                    /** @description Correlation id for this call, generated by the data platform upstream when the request arrives without one and identical end to end. Quote it to eToro support to find the request in logs. */
-                    "X-Correlation-Id"?: string;
-                    /** @description Echoed back only when the caller supplied it. The upstream never generates one. */
-                    "X-Request-Id"?: string;
-                    /** @description RFC 3339 instant the response was produced. */
-                    "X-Timestamp"?: string;
-                    [name: string]: unknown;
-                };
-                content: {
-                    /**
-                     * @example {
-                     *       "pagination": {
-                     *         "hasNext": false,
-                     *         "page": 1,
-                     *         "pageSize": 50
-                     *       },
-                     *       "results": [
-                     *         {
-                     *           "assetType": "Stocks",
-                     *           "closeYear": 2023,
-                     *           "closedPositionEvents": 4
-                     *         },
-                     *         {
-                     *           "assetType": "Crypto",
-                     *           "closeYear": 2024,
-                     *           "closedPositionEvents": 2
-                     *         }
-                     *       ]
-                     *     }
-                     */
-                    "application/json": components["schemas"]["ClosedPositionEventsHistoryPage"];
-                };
-            };
-            /** @description The page or pageSize query parameter is out of range. */
-            400: {
-                headers: {
-                    /**
-                     * @description Always `private, no-store` -- this is customer-scoped data.
-                     * @example private, no-store
-                     */
-                    "Cache-Control"?: string;
-                    /** @description Correlation id for this call, generated by the data platform upstream when the request arrives without one and identical end to end. Quote it to eToro support to find the request in logs. */
-                    "X-Correlation-Id"?: string;
-                    /** @description Echoed back only when the caller supplied it. The upstream never generates one. */
-                    "X-Request-Id"?: string;
-                    /** @description RFC 3339 instant the response was produced. */
-                    "X-Timestamp"?: string;
-                    [name: string]: unknown;
-                };
-                content: {
-                    /**
-                     * @example {
-                     *       "error": {
-                     *         "code": "INVALID_REQUEST",
-                     *         "message": "The request is invalid"
-                     *       },
-                     *       "success": false
-                     *     }
-                     */
-                    "application/json": components["schemas"]["DataApiError"];
-                };
-            };
-            /** @description The gateway did not inject a GCID for this request. */
-            401: {
-                headers: {
-                    /**
-                     * @description Always `private, no-store` -- this is customer-scoped data.
-                     * @example private, no-store
-                     */
-                    "Cache-Control"?: string;
-                    /** @description Correlation id for this call, generated by the data platform upstream when the request arrives without one and identical end to end. Quote it to eToro support to find the request in logs. */
-                    "X-Correlation-Id"?: string;
-                    /** @description Echoed back only when the caller supplied it. The upstream never generates one. */
-                    "X-Request-Id"?: string;
-                    /** @description RFC 3339 instant the response was produced. */
-                    "X-Timestamp"?: string;
-                    [name: string]: unknown;
-                };
-                content: {
-                    /**
-                     * @example {
-                     *       "error": {
-                     *         "code": "GCID_REQUIRED",
-                     *         "message": "This endpoint requires a gateway-issued GCID"
-                     *       },
-                     *       "success": false
-                     *     }
-                     */
-                    "application/json": components["schemas"]["DataApiError"];
-                };
-            };
-            /** @description Too Many Requests — the shared rate limit (60 requests / 60s) was exceeded. */
-            429: {
-                headers: {
-                    /**
-                     * @description Maximum number of requests allowed per window. This is the default shared pool used by every endpoint without a dedicated limit, so it is NOT per-endpoint — requests across those endpoints all draw from this one budget.
-                     * @example 60
-                     */
-                    "RateLimit-Limit"?: number;
-                    /**
-                     * @description Quota policy in the form `<limit>;w=<window-seconds>`.
-                     * @example 60;w=60
-                     */
-                    "RateLimit-Policy"?: string;
-                    /** @description Requests remaining in the current window for this quota. */
-                    "RateLimit-Remaining"?: number;
-                    /** @description Seconds until the current window resets. */
-                    "RateLimit-Reset"?: number;
-                    /**
-                     * @description Seconds to wait before retrying.
-                     * @example 60
-                     */
-                    "Retry-After"?: number;
-                    [name: string]: unknown;
-                };
-                content?: never;
-            };
-            /** @description The serving dependency is temporarily unavailable; the upstream already retried with backoff before returning this. Safe to retry. */
-            503: {
-                headers: {
-                    /**
-                     * @description Always `private, no-store` -- this is customer-scoped data.
-                     * @example private, no-store
-                     */
-                    "Cache-Control"?: string;
-                    /** @description Correlation id for this call, generated by the data platform upstream when the request arrives without one and identical end to end. Quote it to eToro support to find the request in logs. */
-                    "X-Correlation-Id"?: string;
-                    /** @description Echoed back only when the caller supplied it. The upstream never generates one. */
-                    "X-Request-Id"?: string;
-                    /** @description RFC 3339 instant the response was produced. */
-                    "X-Timestamp"?: string;
-                    [name: string]: unknown;
-                };
-                content: {
-                    /**
-                     * @example {
-                     *       "error": {
-                     *         "code": "DEPENDENCY_UNAVAILABLE",
-                     *         "message": "The requested resource is temporarily unavailable"
-                     *       },
-                     *       "success": false
-                     *     }
-                     */
-                    "application/json": components["schemas"]["DataApiError"];
-                };
-            };
-        };
-    };
-    getStockbackPayments: {
-        parameters: {
-            query?: {
-                /** @description 1-based page number to return. */
-                page?: number;
-                /** @description Items per page. Defaults to 50, maximum 500. */
-                pageSize?: number;
-            };
-            header: {
-                /** @description A unique request identifier. */
-                "x-request-id": string;
-            };
-            path?: never;
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            /** @description One page of the caller's stockback payments, newest payment date first. */
-            200: {
-                headers: {
-                    /**
-                     * @description Always `private, no-store` -- this is customer-scoped data.
-                     * @example private, no-store
-                     */
-                    "Cache-Control"?: string;
-                    /**
-                     * @description Maximum number of requests allowed per window. This is the default shared pool used by every endpoint without a dedicated limit, so it is NOT per-endpoint — requests across those endpoints all draw from this one budget.
-                     * @example 60
-                     */
-                    "RateLimit-Limit"?: number;
-                    /**
-                     * @description Quota policy in the form `<limit>;w=<window-seconds>`.
-                     * @example 60;w=60
-                     */
-                    "RateLimit-Policy"?: string;
-                    /** @description Requests remaining in the current window for this quota. */
-                    "RateLimit-Remaining"?: number;
-                    /** @description Seconds until the current window resets. */
-                    "RateLimit-Reset"?: number;
-                    /** @description Correlation id for this call, generated by the data platform upstream when the request arrives without one and identical end to end. Quote it to eToro support to find the request in logs. */
-                    "X-Correlation-Id"?: string;
-                    /** @description Echoed back only when the caller supplied it. The upstream never generates one. */
-                    "X-Request-Id"?: string;
-                    /** @description RFC 3339 instant the response was produced. */
-                    "X-Timestamp"?: string;
-                    [name: string]: unknown;
-                };
-                content: {
-                    /**
-                     * @example {
-                     *       "pagination": {
-                     *         "hasNext": false,
-                     *         "page": 1,
-                     *         "pageSize": 50
-                     *       },
-                     *       "results": [
-                     *         {
-                     *           "channel": "stockback",
-                     *           "eom": "2026-10-31",
-                     *           "paidUsd": 12.5,
-                     *           "paymentDate": "2026-10-01",
-                     *           "positionId": 9001,
-                     *           "sourceTxId": "tx-1",
-                     *           "stockName": "AAPL",
-                     *           "txLabel": "Stockback reward"
-                     *         },
-                     *         {
-                     *           "channel": "cashback",
-                     *           "eom": "2026-09-30",
-                     *           "paidUsd": 3,
-                     *           "paymentDate": "2026-09-01",
-                     *           "positionId": null,
-                     *           "sourceTxId": null,
-                     *           "stockName": null,
-                     *           "txLabel": null
-                     *         }
-                     *       ]
-                     *     }
-                     */
-                    "application/json": components["schemas"]["StockbackPaymentsPage"];
-                };
-            };
-            /** @description The page or pageSize query parameter is out of range. */
-            400: {
-                headers: {
-                    /**
-                     * @description Always `private, no-store` -- this is customer-scoped data.
-                     * @example private, no-store
-                     */
-                    "Cache-Control"?: string;
-                    /** @description Correlation id for this call, generated by the data platform upstream when the request arrives without one and identical end to end. Quote it to eToro support to find the request in logs. */
-                    "X-Correlation-Id"?: string;
-                    /** @description Echoed back only when the caller supplied it. The upstream never generates one. */
-                    "X-Request-Id"?: string;
-                    /** @description RFC 3339 instant the response was produced. */
-                    "X-Timestamp"?: string;
-                    [name: string]: unknown;
-                };
-                content: {
-                    /**
-                     * @example {
-                     *       "error": {
-                     *         "code": "INVALID_REQUEST",
-                     *         "message": "The request is invalid"
-                     *       },
-                     *       "success": false
-                     *     }
-                     */
-                    "application/json": components["schemas"]["DataApiError"];
-                };
-            };
-            /** @description The gateway did not inject a GCID for this request. */
-            401: {
-                headers: {
-                    /**
-                     * @description Always `private, no-store` -- this is customer-scoped data.
-                     * @example private, no-store
-                     */
-                    "Cache-Control"?: string;
-                    /** @description Correlation id for this call, generated by the data platform upstream when the request arrives without one and identical end to end. Quote it to eToro support to find the request in logs. */
-                    "X-Correlation-Id"?: string;
-                    /** @description Echoed back only when the caller supplied it. The upstream never generates one. */
-                    "X-Request-Id"?: string;
-                    /** @description RFC 3339 instant the response was produced. */
-                    "X-Timestamp"?: string;
-                    [name: string]: unknown;
-                };
-                content: {
-                    /**
-                     * @example {
-                     *       "error": {
-                     *         "code": "GCID_REQUIRED",
-                     *         "message": "This endpoint requires a gateway-issued GCID"
-                     *       },
-                     *       "success": false
-                     *     }
-                     */
-                    "application/json": components["schemas"]["DataApiError"];
-                };
-            };
-            /** @description Too Many Requests — the shared rate limit (60 requests / 60s) was exceeded. */
-            429: {
-                headers: {
-                    /**
-                     * @description Maximum number of requests allowed per window. This is the default shared pool used by every endpoint without a dedicated limit, so it is NOT per-endpoint — requests across those endpoints all draw from this one budget.
-                     * @example 60
-                     */
-                    "RateLimit-Limit"?: number;
-                    /**
-                     * @description Quota policy in the form `<limit>;w=<window-seconds>`.
-                     * @example 60;w=60
-                     */
-                    "RateLimit-Policy"?: string;
-                    /** @description Requests remaining in the current window for this quota. */
-                    "RateLimit-Remaining"?: number;
-                    /** @description Seconds until the current window resets. */
-                    "RateLimit-Reset"?: number;
-                    /**
-                     * @description Seconds to wait before retrying.
-                     * @example 60
-                     */
-                    "Retry-After"?: number;
-                    [name: string]: unknown;
-                };
-                content?: never;
-            };
-            /** @description The serving dependency is temporarily unavailable; the upstream already retried with backoff before returning this. Safe to retry. */
-            503: {
-                headers: {
-                    /**
-                     * @description Always `private, no-store` -- this is customer-scoped data.
-                     * @example private, no-store
-                     */
-                    "Cache-Control"?: string;
-                    /** @description Correlation id for this call, generated by the data platform upstream when the request arrives without one and identical end to end. Quote it to eToro support to find the request in logs. */
-                    "X-Correlation-Id"?: string;
-                    /** @description Echoed back only when the caller supplied it. The upstream never generates one. */
-                    "X-Request-Id"?: string;
-                    /** @description RFC 3339 instant the response was produced. */
-                    "X-Timestamp"?: string;
-                    [name: string]: unknown;
-                };
-                content: {
-                    /**
-                     * @example {
-                     *       "error": {
-                     *         "code": "DEPENDENCY_UNAVAILABLE",
-                     *         "message": "The requested resource is temporarily unavailable"
-                     *       },
-                     *       "success": false
-                     *     }
-                     */
-                    "application/json": components["schemas"]["DataApiError"];
-                };
-            };
-        };
-    };
-    getStockbackPromoStatus: {
-        parameters: {
-            query?: never;
-            header: {
-                /** @description A unique request identifier. */
-                "x-request-id": string;
-            };
-            path?: never;
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            /** @description The caller's current StockBack/Cashback promo status. */
-            200: {
-                headers: {
-                    /**
-                     * @description Always `private, no-store` -- this is customer-scoped data.
-                     * @example private, no-store
-                     */
-                    "Cache-Control"?: string;
-                    /**
-                     * @description Maximum number of requests allowed per window. This is the default shared pool used by every endpoint without a dedicated limit, so it is NOT per-endpoint — requests across those endpoints all draw from this one budget.
-                     * @example 60
-                     */
-                    "RateLimit-Limit"?: number;
-                    /**
-                     * @description Quota policy in the form `<limit>;w=<window-seconds>`.
-                     * @example 60;w=60
-                     */
-                    "RateLimit-Policy"?: string;
-                    /** @description Requests remaining in the current window for this quota. */
-                    "RateLimit-Remaining"?: number;
-                    /** @description Seconds until the current window resets. */
-                    "RateLimit-Reset"?: number;
-                    /** @description Correlation id for this call, generated by the data platform upstream when the request arrives without one and identical end to end. Quote it to eToro support to find the request in logs. */
-                    "X-Correlation-Id"?: string;
-                    /** @description Echoed back only when the caller supplied it. The upstream never generates one. */
-                    "X-Request-Id"?: string;
-                    /** @description RFC 3339 instant the response was produced. */
-                    "X-Timestamp"?: string;
-                    [name: string]: unknown;
-                };
-                content: {
-                    /**
-                     * @example {
-                     *       "cashbackLifetimeUsd": 50.25,
-                     *       "currentClub": "Silver",
-                     *       "currentCountry": "GB",
-                     *       "currentIsPi": false,
-                     *       "expectedCurrentMonthUsd": 12.34,
-                     *       "isOptedIn": true,
-                     *       "rewardChannel": "stockback",
-                     *       "selectedStock": "AAPL",
-                     *       "stockbackLifetimeUsd": 100.5,
-                     *       "totalLifetimeUsd": 150.75
-                     *     }
-                     */
-                    "application/json": components["schemas"]["StockbackPromoStatus"];
-                };
-            };
-            /** @description The gateway did not inject a GCID for this request. */
-            401: {
-                headers: {
-                    /**
-                     * @description Always `private, no-store` -- this is customer-scoped data.
-                     * @example private, no-store
-                     */
-                    "Cache-Control"?: string;
-                    /** @description Correlation id for this call, generated by the data platform upstream when the request arrives without one and identical end to end. Quote it to eToro support to find the request in logs. */
-                    "X-Correlation-Id"?: string;
-                    /** @description Echoed back only when the caller supplied it. The upstream never generates one. */
-                    "X-Request-Id"?: string;
-                    /** @description RFC 3339 instant the response was produced. */
-                    "X-Timestamp"?: string;
-                    [name: string]: unknown;
-                };
-                content: {
-                    /**
-                     * @example {
-                     *       "error": {
-                     *         "code": "GCID_REQUIRED",
-                     *         "message": "This endpoint requires a gateway-issued GCID"
-                     *       },
-                     *       "success": false
-                     *     }
-                     */
-                    "application/json": components["schemas"]["DataApiError"];
-                };
-            };
-            /** @description No stockback promo status row exists for this GCID. */
-            404: {
-                headers: {
-                    /**
-                     * @description Always `private, no-store` -- this is customer-scoped data.
-                     * @example private, no-store
-                     */
-                    "Cache-Control"?: string;
-                    /** @description Correlation id for this call, generated by the data platform upstream when the request arrives without one and identical end to end. Quote it to eToro support to find the request in logs. */
-                    "X-Correlation-Id"?: string;
-                    /** @description Echoed back only when the caller supplied it. The upstream never generates one. */
-                    "X-Request-Id"?: string;
-                    /** @description RFC 3339 instant the response was produced. */
-                    "X-Timestamp"?: string;
-                    [name: string]: unknown;
-                };
-                content: {
-                    /**
-                     * @example {
-                     *       "error": {
-                     *         "code": "STOCKBACK_PROMO_STATUS_NOT_FOUND",
-                     *         "message": "Stockback promo status was not found"
-                     *       },
-                     *       "success": false
-                     *     }
-                     */
-                    "application/json": components["schemas"]["DataApiError"];
-                };
-            };
-            /** @description Too Many Requests — the shared rate limit (60 requests / 60s) was exceeded. */
-            429: {
-                headers: {
-                    /**
-                     * @description Maximum number of requests allowed per window. This is the default shared pool used by every endpoint without a dedicated limit, so it is NOT per-endpoint — requests across those endpoints all draw from this one budget.
-                     * @example 60
-                     */
-                    "RateLimit-Limit"?: number;
-                    /**
-                     * @description Quota policy in the form `<limit>;w=<window-seconds>`.
-                     * @example 60;w=60
-                     */
-                    "RateLimit-Policy"?: string;
-                    /** @description Requests remaining in the current window for this quota. */
-                    "RateLimit-Remaining"?: number;
-                    /** @description Seconds until the current window resets. */
-                    "RateLimit-Reset"?: number;
-                    /**
-                     * @description Seconds to wait before retrying.
-                     * @example 60
-                     */
-                    "Retry-After"?: number;
-                    [name: string]: unknown;
-                };
-                content?: never;
-            };
-            /** @description The query returned an inconsistent result for this GCID. */
-            500: {
-                headers: {
-                    /**
-                     * @description Always `private, no-store` -- this is customer-scoped data.
-                     * @example private, no-store
-                     */
-                    "Cache-Control"?: string;
-                    /** @description Correlation id for this call, generated by the data platform upstream when the request arrives without one and identical end to end. Quote it to eToro support to find the request in logs. */
-                    "X-Correlation-Id"?: string;
-                    /** @description Echoed back only when the caller supplied it. The upstream never generates one. */
-                    "X-Request-Id"?: string;
-                    /** @description RFC 3339 instant the response was produced. */
-                    "X-Timestamp"?: string;
-                    [name: string]: unknown;
-                };
-                content: {
-                    /**
-                     * @example {
-                     *       "error": {
-                     *         "code": "DATA_INTEGRITY_ERROR",
-                     *         "message": "The requested resource could not be resolved"
-                     *       },
-                     *       "success": false
-                     *     }
-                     */
-                    "application/json": components["schemas"]["DataApiError"];
-                };
-            };
-            /** @description The serving dependency is temporarily unavailable; the upstream already retried with backoff before returning this. Safe to retry. */
-            503: {
-                headers: {
-                    /**
-                     * @description Always `private, no-store` -- this is customer-scoped data.
-                     * @example private, no-store
-                     */
-                    "Cache-Control"?: string;
-                    /** @description Correlation id for this call, generated by the data platform upstream when the request arrives without one and identical end to end. Quote it to eToro support to find the request in logs. */
-                    "X-Correlation-Id"?: string;
-                    /** @description Echoed back only when the caller supplied it. The upstream never generates one. */
-                    "X-Request-Id"?: string;
-                    /** @description RFC 3339 instant the response was produced. */
-                    "X-Timestamp"?: string;
-                    [name: string]: unknown;
-                };
-                content: {
-                    /**
-                     * @example {
-                     *       "error": {
-                     *         "code": "DEPENDENCY_UNAVAILABLE",
-                     *         "message": "The requested resource is temporarily unavailable"
-                     *       },
-                     *       "success": false
-                     *     }
-                     */
-                    "application/json": components["schemas"]["DataApiError"];
-                };
-            };
-        };
-    };
-    listStrategyPrompts: {
-        parameters: {
-            query?: never;
-            header: {
-                /** @description A unique request identifier. */
-                "x-request-id": string;
-            };
-            path?: never;
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            /** @description The full published catalog. Empty when nothing is published. */
-            200: {
-                headers: {
-                    /**
-                     * @description public, max-age=300 on success. Catalog data, not customer-scoped.
-                     * @example public, max-age=300
-                     */
-                    "Cache-Control"?: string;
-                    /**
-                     * @description Maximum number of requests allowed per window. This is the default shared pool used by every endpoint without a dedicated limit, so it is NOT per-endpoint — requests across those endpoints all draw from this one budget.
-                     * @example 60
-                     */
-                    "RateLimit-Limit"?: number;
-                    /**
-                     * @description Quota policy in the form `<limit>;w=<window-seconds>`.
-                     * @example 60;w=60
-                     */
-                    "RateLimit-Policy"?: string;
-                    /** @description Requests remaining in the current window for this quota. */
-                    "RateLimit-Remaining"?: number;
-                    /** @description Seconds until the current window resets. */
-                    "RateLimit-Reset"?: number;
-                    [name: string]: unknown;
-                };
-                content: {
-                    /**
-                     * @example {
-                     *       "results": [
-                     *         {
-                     *           "id": 1,
-                     *           "shortDescription": "Time-Series Momentum (TSMOM 12/1)"
-                     *         }
-                     *       ]
-                     *     }
-                     */
-                    "application/json": components["schemas"]["StrategyPromptCatalog"];
-                };
-            };
-            /** @description Too Many Requests — the shared rate limit (60 requests / 60s) was exceeded. */
-            429: {
-                headers: {
-                    /**
-                     * @description Maximum number of requests allowed per window. This is the default shared pool used by every endpoint without a dedicated limit, so it is NOT per-endpoint — requests across those endpoints all draw from this one budget.
-                     * @example 60
-                     */
-                    "RateLimit-Limit"?: number;
-                    /**
-                     * @description Quota policy in the form `<limit>;w=<window-seconds>`.
-                     * @example 60;w=60
-                     */
-                    "RateLimit-Policy"?: string;
-                    /** @description Requests remaining in the current window for this quota. */
-                    "RateLimit-Remaining"?: number;
-                    /** @description Seconds until the current window resets. */
-                    "RateLimit-Reset"?: number;
-                    /**
-                     * @description Seconds to wait before retrying.
-                     * @example 60
-                     */
-                    "Retry-After"?: number;
-                    [name: string]: unknown;
-                };
-                content?: never;
-            };
-            /** @description The serving dependency is temporarily unavailable. The upstream already retried before returning this. Safe to retry. */
-            503: {
-                headers: {
-                    /**
-                     * @description private, no-store on errors.
-                     * @example private, no-store
-                     */
-                    "Cache-Control"?: string;
-                    [name: string]: unknown;
-                };
-                content: {
-                    /**
-                     * @example {
-                     *       "error": {
-                     *         "code": "DEPENDENCY_UNAVAILABLE",
-                     *         "message": "The requested resource is temporarily unavailable"
-                     *       },
-                     *       "success": false
-                     *     }
-                     */
-                    "application/json": components["schemas"]["DataApiError"];
-                };
-            };
-        };
-    };
-    getStrategyPrompt: {
-        parameters: {
-            query?: never;
-            header: {
-                /** @description A unique request identifier. */
-                "x-request-id": string;
-            };
-            path: {
-                /** @description Public id from the strategy prompt catalog. */
-                id: number;
-            };
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            /** @description The XML prompt for the requested published strategy. */
-            200: {
-                headers: {
-                    /**
-                     * @description public, max-age=300 on success. Catalog data, not customer-scoped.
-                     * @example public, max-age=300
-                     */
-                    "Cache-Control"?: string;
-                    /**
-                     * @description Maximum number of requests allowed per window. This is the default shared pool used by every endpoint without a dedicated limit, so it is NOT per-endpoint — requests across those endpoints all draw from this one budget.
-                     * @example 60
-                     */
-                    "RateLimit-Limit"?: number;
-                    /**
-                     * @description Quota policy in the form `<limit>;w=<window-seconds>`.
-                     * @example 60;w=60
-                     */
-                    "RateLimit-Policy"?: string;
-                    /** @description Requests remaining in the current window for this quota. */
-                    "RateLimit-Remaining"?: number;
-                    /** @description Seconds until the current window resets. */
-                    "RateLimit-Reset"?: number;
-                    [name: string]: unknown;
-                };
-                content: {
-                    /**
-                     * @example {
-                     *       "id": 1,
-                     *       "prompt": "<?xml version=\"1.0\" encoding=\"UTF-8\"?><strategyPrompt><id>1</id><name>Time-Series Momentum (TSMOM 12/1)</name></strategyPrompt>"
-                     *     }
-                     */
-                    "application/json": components["schemas"]["StrategyPrompt"];
-                };
-            };
-            /** @description The id is not a positive integer. */
-            400: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    /**
-                     * @example {
-                     *       "error": {
-                     *         "code": "INVALID_REQUEST",
-                     *         "message": "The request is invalid"
-                     *       },
-                     *       "success": false
-                     *     }
-                     */
-                    "application/json": components["schemas"]["DataApiError"];
-                };
-            };
-            /** @description No published strategy prompt has this id. A draft or in-review strategy answers the same way. */
-            404: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    /**
-                     * @example {
-                     *       "error": {
-                     *         "code": "STRATEGY_PROMPT_NOT_FOUND",
-                     *         "message": "Strategy prompt was not found"
-                     *       },
-                     *       "success": false
-                     *     }
-                     */
-                    "application/json": components["schemas"]["DataApiError"];
-                };
-            };
-            /** @description Too Many Requests — the shared rate limit (60 requests / 60s) was exceeded. */
-            429: {
-                headers: {
-                    /**
-                     * @description Maximum number of requests allowed per window. This is the default shared pool used by every endpoint without a dedicated limit, so it is NOT per-endpoint — requests across those endpoints all draw from this one budget.
-                     * @example 60
-                     */
-                    "RateLimit-Limit"?: number;
-                    /**
-                     * @description Quota policy in the form `<limit>;w=<window-seconds>`.
-                     * @example 60;w=60
-                     */
-                    "RateLimit-Policy"?: string;
-                    /** @description Requests remaining in the current window for this quota. */
-                    "RateLimit-Remaining"?: number;
-                    /** @description Seconds until the current window resets. */
-                    "RateLimit-Reset"?: number;
-                    /**
-                     * @description Seconds to wait before retrying.
-                     * @example 60
-                     */
-                    "Retry-After"?: number;
-                    [name: string]: unknown;
-                };
-                content?: never;
-            };
-            /** @description The query returned more than one row for this id. */
-            500: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    /**
-                     * @example {
-                     *       "error": {
-                     *         "code": "DATA_INTEGRITY_ERROR",
-                     *         "message": "The requested resource could not be resolved"
-                     *       },
-                     *       "success": false
-                     *     }
-                     */
-                    "application/json": components["schemas"]["DataApiError"];
-                };
-            };
-            /** @description The serving dependency is temporarily unavailable. The upstream already retried before returning this. Safe to retry. */
-            503: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    /**
-                     * @example {
-                     *       "error": {
-                     *         "code": "DEPENDENCY_UNAVAILABLE",
-                     *         "message": "The requested resource is temporarily unavailable"
-                     *       },
-                     *       "success": false
-                     *     }
-                     */
-                    "application/json": components["schemas"]["DataApiError"];
-                };
-            };
-        };
-    };
     getImpressionsTopassetsUserByGcid: {
         parameters: {
             query?: never;
@@ -15444,79 +14129,6 @@ export interface operations {
             /** @description Failed to retrieve asset scores from cache */
             500: {
                 headers: {
-                    [name: string]: unknown;
-                };
-                content?: never;
-            };
-        };
-    };
-    getKeydataByApplication: {
-        parameters: {
-            query?: never;
-            header: {
-                /** @description A unique request identifier. */
-                "x-request-id": string;
-            };
-            path: {
-                /** @description The application key whose data is returned. */
-                application: string;
-            };
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            /** @description Successful response containing the application key data. */
-            200: {
-                headers: {
-                    /**
-                     * @description Maximum number of requests allowed per window. This is the default shared pool used by every endpoint without a dedicated limit, so it is NOT per-endpoint — requests across those endpoints all draw from this one budget.
-                     * @example 60
-                     */
-                    "RateLimit-Limit"?: number;
-                    /**
-                     * @description Quota policy in the form `<limit>;w=<window-seconds>`.
-                     * @example 60;w=60
-                     */
-                    "RateLimit-Policy"?: string;
-                    /** @description Requests remaining in the current window for this quota. */
-                    "RateLimit-Remaining"?: number;
-                    /** @description Seconds until the current window resets. */
-                    "RateLimit-Reset"?: number;
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["BetaTestKeydataResponse"];
-                };
-            };
-            /** @description No key data exists for the requested application. */
-            404: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content?: never;
-            };
-            /** @description Too Many Requests — the shared rate limit (60 requests / 60s) was exceeded. */
-            429: {
-                headers: {
-                    /**
-                     * @description Maximum number of requests allowed per window. This is the default shared pool used by every endpoint without a dedicated limit, so it is NOT per-endpoint — requests across those endpoints all draw from this one budget.
-                     * @example 60
-                     */
-                    "RateLimit-Limit"?: number;
-                    /**
-                     * @description Quota policy in the form `<limit>;w=<window-seconds>`.
-                     * @example 60;w=60
-                     */
-                    "RateLimit-Policy"?: string;
-                    /** @description Requests remaining in the current window for this quota. */
-                    "RateLimit-Remaining"?: number;
-                    /** @description Seconds until the current window resets. */
-                    "RateLimit-Reset"?: number;
-                    /**
-                     * @description Seconds to wait before retrying.
-                     * @example 60
-                     */
-                    "Retry-After"?: number;
                     [name: string]: unknown;
                 };
                 content?: never;
@@ -19784,7 +18396,7 @@ export interface operations {
             200: {
                 headers: {
                     /**
-                     * @description Maximum number of requests allowed per window. This budget is SHARED across 11 endpoints (it is NOT per-endpoint): a request to any endpoint in the group spends the same budget. See this operation's description for the full list of endpoints sharing it.
+                     * @description Maximum number of requests allowed per window. This budget is SHARED across 11 endpoints (it is NOT per-endpoint): a request to any endpoint in the group spends the same budget. See this operation's description for the full list of endpoints sharing it. eToro Club members get a higher limit (Silver 50, Gold 50, Platinum 100, Platinum+ 100 and Diamond 200); see this operation's description.
                      * @example 20
                      */
                     "RateLimit-Limit"?: number;
@@ -19820,11 +18432,11 @@ export interface operations {
                     };
                 };
             };
-            /** @description Too Many Requests — the shared rate limit (20 requests / 60s) was exceeded. */
+            /** @description Too Many Requests — the shared rate limit (20 requests / 60s, higher for eToro Club members) was exceeded. */
             429: {
                 headers: {
                     /**
-                     * @description Maximum number of requests allowed per window. This budget is SHARED across 11 endpoints (it is NOT per-endpoint): a request to any endpoint in the group spends the same budget. See this operation's description for the full list of endpoints sharing it.
+                     * @description Maximum number of requests allowed per window. This budget is SHARED across 11 endpoints (it is NOT per-endpoint): a request to any endpoint in the group spends the same budget. See this operation's description for the full list of endpoints sharing it. eToro Club members get a higher limit (Silver 50, Gold 50, Platinum 100, Platinum+ 100 and Diamond 200); see this operation's description.
                      * @example 20
                      */
                     "RateLimit-Limit"?: number;
@@ -19867,7 +18479,7 @@ export interface operations {
             200: {
                 headers: {
                     /**
-                     * @description Maximum number of requests allowed per window. This budget is SHARED across 11 endpoints (it is NOT per-endpoint): a request to any endpoint in the group spends the same budget. See this operation's description for the full list of endpoints sharing it.
+                     * @description Maximum number of requests allowed per window. This budget is SHARED across 11 endpoints (it is NOT per-endpoint): a request to any endpoint in the group spends the same budget. See this operation's description for the full list of endpoints sharing it. eToro Club members get a higher limit (Silver 50, Gold 50, Platinum 100, Platinum+ 100 and Diamond 200); see this operation's description.
                      * @example 20
                      */
                     "RateLimit-Limit"?: number;
@@ -19897,11 +18509,11 @@ export interface operations {
                     };
                 };
             };
-            /** @description Too Many Requests — the shared rate limit (20 requests / 60s) was exceeded. */
+            /** @description Too Many Requests — the shared rate limit (20 requests / 60s, higher for eToro Club members) was exceeded. */
             429: {
                 headers: {
                     /**
-                     * @description Maximum number of requests allowed per window. This budget is SHARED across 11 endpoints (it is NOT per-endpoint): a request to any endpoint in the group spends the same budget. See this operation's description for the full list of endpoints sharing it.
+                     * @description Maximum number of requests allowed per window. This budget is SHARED across 11 endpoints (it is NOT per-endpoint): a request to any endpoint in the group spends the same budget. See this operation's description for the full list of endpoints sharing it. eToro Club members get a higher limit (Silver 50, Gold 50, Platinum 100, Platinum+ 100 and Diamond 200); see this operation's description.
                      * @example 20
                      */
                     "RateLimit-Limit"?: number;
@@ -19959,7 +18571,7 @@ export interface operations {
             200: {
                 headers: {
                     /**
-                     * @description Maximum number of requests allowed per window. This budget is SHARED across 11 endpoints (it is NOT per-endpoint): a request to any endpoint in the group spends the same budget. See this operation's description for the full list of endpoints sharing it.
+                     * @description Maximum number of requests allowed per window. This budget is SHARED across 11 endpoints (it is NOT per-endpoint): a request to any endpoint in the group spends the same budget. See this operation's description for the full list of endpoints sharing it. eToro Club members get a higher limit (Silver 50, Gold 50, Platinum 100, Platinum+ 100 and Diamond 200); see this operation's description.
                      * @example 20
                      */
                     "RateLimit-Limit"?: number;
@@ -20029,11 +18641,11 @@ export interface operations {
                     };
                 };
             };
-            /** @description Too Many Requests — the shared rate limit (20 requests / 60s) was exceeded. */
+            /** @description Too Many Requests — the shared rate limit (20 requests / 60s, higher for eToro Club members) was exceeded. */
             429: {
                 headers: {
                     /**
-                     * @description Maximum number of requests allowed per window. This budget is SHARED across 11 endpoints (it is NOT per-endpoint): a request to any endpoint in the group spends the same budget. See this operation's description for the full list of endpoints sharing it.
+                     * @description Maximum number of requests allowed per window. This budget is SHARED across 11 endpoints (it is NOT per-endpoint): a request to any endpoint in the group spends the same budget. See this operation's description for the full list of endpoints sharing it. eToro Club members get a higher limit (Silver 50, Gold 50, Platinum 100, Platinum+ 100 and Diamond 200); see this operation's description.
                      * @example 20
                      */
                     "RateLimit-Limit"?: number;
@@ -20076,7 +18688,7 @@ export interface operations {
             200: {
                 headers: {
                     /**
-                     * @description Maximum number of requests allowed per window. This budget is SHARED across 11 endpoints (it is NOT per-endpoint): a request to any endpoint in the group spends the same budget. See this operation's description for the full list of endpoints sharing it.
+                     * @description Maximum number of requests allowed per window. This budget is SHARED across 11 endpoints (it is NOT per-endpoint): a request to any endpoint in the group spends the same budget. See this operation's description for the full list of endpoints sharing it. eToro Club members get a higher limit (Silver 50, Gold 50, Platinum 100, Platinum+ 100 and Diamond 200); see this operation's description.
                      * @example 20
                      */
                     "RateLimit-Limit"?: number;
@@ -20106,11 +18718,11 @@ export interface operations {
                     };
                 };
             };
-            /** @description Too Many Requests — the shared rate limit (20 requests / 60s) was exceeded. */
+            /** @description Too Many Requests — the shared rate limit (20 requests / 60s, higher for eToro Club members) was exceeded. */
             429: {
                 headers: {
                     /**
-                     * @description Maximum number of requests allowed per window. This budget is SHARED across 11 endpoints (it is NOT per-endpoint): a request to any endpoint in the group spends the same budget. See this operation's description for the full list of endpoints sharing it.
+                     * @description Maximum number of requests allowed per window. This budget is SHARED across 11 endpoints (it is NOT per-endpoint): a request to any endpoint in the group spends the same budget. See this operation's description for the full list of endpoints sharing it. eToro Club members get a higher limit (Silver 50, Gold 50, Platinum 100, Platinum+ 100 and Diamond 200); see this operation's description.
                      * @example 20
                      */
                     "RateLimit-Limit"?: number;
@@ -20188,7 +18800,7 @@ export interface operations {
             200: {
                 headers: {
                     /**
-                     * @description Maximum number of requests allowed per window. This budget is SHARED across 11 endpoints (it is NOT per-endpoint): a request to any endpoint in the group spends the same budget. See this operation's description for the full list of endpoints sharing it.
+                     * @description Maximum number of requests allowed per window. This budget is SHARED across 11 endpoints (it is NOT per-endpoint): a request to any endpoint in the group spends the same budget. See this operation's description for the full list of endpoints sharing it. eToro Club members get a higher limit (Silver 50, Gold 50, Platinum 100, Platinum+ 100 and Diamond 200); see this operation's description.
                      * @example 20
                      */
                     "RateLimit-Limit"?: number;
@@ -20273,11 +18885,11 @@ export interface operations {
                     };
                 };
             };
-            /** @description Too Many Requests — the shared rate limit (20 requests / 60s) was exceeded. */
+            /** @description Too Many Requests — the shared rate limit (20 requests / 60s, higher for eToro Club members) was exceeded. */
             429: {
                 headers: {
                     /**
-                     * @description Maximum number of requests allowed per window. This budget is SHARED across 11 endpoints (it is NOT per-endpoint): a request to any endpoint in the group spends the same budget. See this operation's description for the full list of endpoints sharing it.
+                     * @description Maximum number of requests allowed per window. This budget is SHARED across 11 endpoints (it is NOT per-endpoint): a request to any endpoint in the group spends the same budget. See this operation's description for the full list of endpoints sharing it. eToro Club members get a higher limit (Silver 50, Gold 50, Platinum 100, Platinum+ 100 and Diamond 200); see this operation's description.
                      * @example 20
                      */
                     "RateLimit-Limit"?: number;
@@ -20355,7 +18967,7 @@ export interface operations {
             200: {
                 headers: {
                     /**
-                     * @description Maximum number of requests allowed per window. This budget is SHARED across 11 endpoints (it is NOT per-endpoint): a request to any endpoint in the group spends the same budget. See this operation's description for the full list of endpoints sharing it.
+                     * @description Maximum number of requests allowed per window. This budget is SHARED across 11 endpoints (it is NOT per-endpoint): a request to any endpoint in the group spends the same budget. See this operation's description for the full list of endpoints sharing it. eToro Club members get a higher limit (Silver 50, Gold 50, Platinum 100, Platinum+ 100 and Diamond 200); see this operation's description.
                      * @example 20
                      */
                     "RateLimit-Limit"?: number;
@@ -20449,11 +19061,11 @@ export interface operations {
                     };
                 };
             };
-            /** @description Too Many Requests — the shared rate limit (20 requests / 60s) was exceeded. */
+            /** @description Too Many Requests — the shared rate limit (20 requests / 60s, higher for eToro Club members) was exceeded. */
             429: {
                 headers: {
                     /**
-                     * @description Maximum number of requests allowed per window. This budget is SHARED across 11 endpoints (it is NOT per-endpoint): a request to any endpoint in the group spends the same budget. See this operation's description for the full list of endpoints sharing it.
+                     * @description Maximum number of requests allowed per window. This budget is SHARED across 11 endpoints (it is NOT per-endpoint): a request to any endpoint in the group spends the same budget. See this operation's description for the full list of endpoints sharing it. eToro Club members get a higher limit (Silver 50, Gold 50, Platinum 100, Platinum+ 100 and Diamond 200); see this operation's description.
                      * @example 20
                      */
                     "RateLimit-Limit"?: number;
@@ -20496,7 +19108,7 @@ export interface operations {
             200: {
                 headers: {
                     /**
-                     * @description Maximum number of requests allowed per window. This budget is SHARED across 11 endpoints (it is NOT per-endpoint): a request to any endpoint in the group spends the same budget. See this operation's description for the full list of endpoints sharing it.
+                     * @description Maximum number of requests allowed per window. This budget is SHARED across 11 endpoints (it is NOT per-endpoint): a request to any endpoint in the group spends the same budget. See this operation's description for the full list of endpoints sharing it. eToro Club members get a higher limit (Silver 50, Gold 50, Platinum 100, Platinum+ 100 and Diamond 200); see this operation's description.
                      * @example 20
                      */
                     "RateLimit-Limit"?: number;
@@ -20526,11 +19138,11 @@ export interface operations {
                     };
                 };
             };
-            /** @description Too Many Requests — the shared rate limit (20 requests / 60s) was exceeded. */
+            /** @description Too Many Requests — the shared rate limit (20 requests / 60s, higher for eToro Club members) was exceeded. */
             429: {
                 headers: {
                     /**
-                     * @description Maximum number of requests allowed per window. This budget is SHARED across 11 endpoints (it is NOT per-endpoint): a request to any endpoint in the group spends the same budget. See this operation's description for the full list of endpoints sharing it.
+                     * @description Maximum number of requests allowed per window. This budget is SHARED across 11 endpoints (it is NOT per-endpoint): a request to any endpoint in the group spends the same budget. See this operation's description for the full list of endpoints sharing it. eToro Club members get a higher limit (Silver 50, Gold 50, Platinum 100, Platinum+ 100 and Diamond 200); see this operation's description.
                      * @example 20
                      */
                     "RateLimit-Limit"?: number;
@@ -20625,7 +19237,7 @@ export interface operations {
             200: {
                 headers: {
                     /**
-                     * @description Maximum number of requests allowed per window. This budget is SHARED across 11 endpoints (it is NOT per-endpoint): a request to any endpoint in the group spends the same budget. See this operation's description for the full list of endpoints sharing it.
+                     * @description Maximum number of requests allowed per window. This budget is SHARED across 11 endpoints (it is NOT per-endpoint): a request to any endpoint in the group spends the same budget. See this operation's description for the full list of endpoints sharing it. eToro Club members get a higher limit (Silver 50, Gold 50, Platinum 100, Platinum+ 100 and Diamond 200); see this operation's description.
                      * @example 20
                      */
                     "RateLimit-Limit"?: number;
@@ -20661,11 +19273,11 @@ export interface operations {
                     };
                 };
             };
-            /** @description Too Many Requests — the shared rate limit (20 requests / 60s) was exceeded. */
+            /** @description Too Many Requests — the shared rate limit (20 requests / 60s, higher for eToro Club members) was exceeded. */
             429: {
                 headers: {
                     /**
-                     * @description Maximum number of requests allowed per window. This budget is SHARED across 11 endpoints (it is NOT per-endpoint): a request to any endpoint in the group spends the same budget. See this operation's description for the full list of endpoints sharing it.
+                     * @description Maximum number of requests allowed per window. This budget is SHARED across 11 endpoints (it is NOT per-endpoint): a request to any endpoint in the group spends the same budget. See this operation's description for the full list of endpoints sharing it. eToro Club members get a higher limit (Silver 50, Gold 50, Platinum 100, Platinum+ 100 and Diamond 200); see this operation's description.
                      * @example 20
                      */
                     "RateLimit-Limit"?: number;
@@ -20708,7 +19320,7 @@ export interface operations {
             200: {
                 headers: {
                     /**
-                     * @description Maximum number of requests allowed per window. This budget is SHARED across 11 endpoints (it is NOT per-endpoint): a request to any endpoint in the group spends the same budget. See this operation's description for the full list of endpoints sharing it.
+                     * @description Maximum number of requests allowed per window. This budget is SHARED across 11 endpoints (it is NOT per-endpoint): a request to any endpoint in the group spends the same budget. See this operation's description for the full list of endpoints sharing it. eToro Club members get a higher limit (Silver 50, Gold 50, Platinum 100, Platinum+ 100 and Diamond 200); see this operation's description.
                      * @example 20
                      */
                     "RateLimit-Limit"?: number;
@@ -20738,11 +19350,11 @@ export interface operations {
                     };
                 };
             };
-            /** @description Too Many Requests — the shared rate limit (20 requests / 60s) was exceeded. */
+            /** @description Too Many Requests — the shared rate limit (20 requests / 60s, higher for eToro Club members) was exceeded. */
             429: {
                 headers: {
                     /**
-                     * @description Maximum number of requests allowed per window. This budget is SHARED across 11 endpoints (it is NOT per-endpoint): a request to any endpoint in the group spends the same budget. See this operation's description for the full list of endpoints sharing it.
+                     * @description Maximum number of requests allowed per window. This budget is SHARED across 11 endpoints (it is NOT per-endpoint): a request to any endpoint in the group spends the same budget. See this operation's description for the full list of endpoints sharing it. eToro Club members get a higher limit (Silver 50, Gold 50, Platinum 100, Platinum+ 100 and Diamond 200); see this operation's description.
                      * @example 20
                      */
                     "RateLimit-Limit"?: number;
@@ -20800,7 +19412,7 @@ export interface operations {
             200: {
                 headers: {
                     /**
-                     * @description Maximum number of requests allowed per window. This budget is SHARED across 11 endpoints (it is NOT per-endpoint): a request to any endpoint in the group spends the same budget. See this operation's description for the full list of endpoints sharing it.
+                     * @description Maximum number of requests allowed per window. This budget is SHARED across 11 endpoints (it is NOT per-endpoint): a request to any endpoint in the group spends the same budget. See this operation's description for the full list of endpoints sharing it. eToro Club members get a higher limit (Silver 50, Gold 50, Platinum 100, Platinum+ 100 and Diamond 200); see this operation's description.
                      * @example 20
                      */
                     "RateLimit-Limit"?: number;
@@ -20870,11 +19482,11 @@ export interface operations {
                     };
                 };
             };
-            /** @description Too Many Requests — the shared rate limit (20 requests / 60s) was exceeded. */
+            /** @description Too Many Requests — the shared rate limit (20 requests / 60s, higher for eToro Club members) was exceeded. */
             429: {
                 headers: {
                     /**
-                     * @description Maximum number of requests allowed per window. This budget is SHARED across 11 endpoints (it is NOT per-endpoint): a request to any endpoint in the group spends the same budget. See this operation's description for the full list of endpoints sharing it.
+                     * @description Maximum number of requests allowed per window. This budget is SHARED across 11 endpoints (it is NOT per-endpoint): a request to any endpoint in the group spends the same budget. See this operation's description for the full list of endpoints sharing it. eToro Club members get a higher limit (Silver 50, Gold 50, Platinum 100, Platinum+ 100 and Diamond 200); see this operation's description.
                      * @example 20
                      */
                     "RateLimit-Limit"?: number;
@@ -20917,7 +19529,7 @@ export interface operations {
             200: {
                 headers: {
                     /**
-                     * @description Maximum number of requests allowed per window. This budget is SHARED across 11 endpoints (it is NOT per-endpoint): a request to any endpoint in the group spends the same budget. See this operation's description for the full list of endpoints sharing it.
+                     * @description Maximum number of requests allowed per window. This budget is SHARED across 11 endpoints (it is NOT per-endpoint): a request to any endpoint in the group spends the same budget. See this operation's description for the full list of endpoints sharing it. eToro Club members get a higher limit (Silver 50, Gold 50, Platinum 100, Platinum+ 100 and Diamond 200); see this operation's description.
                      * @example 20
                      */
                     "RateLimit-Limit"?: number;
@@ -20947,11 +19559,11 @@ export interface operations {
                     };
                 };
             };
-            /** @description Too Many Requests — the shared rate limit (20 requests / 60s) was exceeded. */
+            /** @description Too Many Requests — the shared rate limit (20 requests / 60s, higher for eToro Club members) was exceeded. */
             429: {
                 headers: {
                     /**
-                     * @description Maximum number of requests allowed per window. This budget is SHARED across 11 endpoints (it is NOT per-endpoint): a request to any endpoint in the group spends the same budget. See this operation's description for the full list of endpoints sharing it.
+                     * @description Maximum number of requests allowed per window. This budget is SHARED across 11 endpoints (it is NOT per-endpoint): a request to any endpoint in the group spends the same budget. See this operation's description for the full list of endpoints sharing it. eToro Club members get a higher limit (Silver 50, Gold 50, Platinum 100, Platinum+ 100 and Diamond 200); see this operation's description.
                      * @example 20
                      */
                     "RateLimit-Limit"?: number;
@@ -21029,7 +19641,7 @@ export interface operations {
             200: {
                 headers: {
                     /**
-                     * @description Maximum number of requests allowed per window. This budget is SHARED across 11 endpoints (it is NOT per-endpoint): a request to any endpoint in the group spends the same budget. See this operation's description for the full list of endpoints sharing it.
+                     * @description Maximum number of requests allowed per window. This budget is SHARED across 11 endpoints (it is NOT per-endpoint): a request to any endpoint in the group spends the same budget. See this operation's description for the full list of endpoints sharing it. eToro Club members get a higher limit (Silver 50, Gold 50, Platinum 100, Platinum+ 100 and Diamond 200); see this operation's description.
                      * @example 20
                      */
                     "RateLimit-Limit"?: number;
@@ -21114,11 +19726,11 @@ export interface operations {
                     };
                 };
             };
-            /** @description Too Many Requests — the shared rate limit (20 requests / 60s) was exceeded. */
+            /** @description Too Many Requests — the shared rate limit (20 requests / 60s, higher for eToro Club members) was exceeded. */
             429: {
                 headers: {
                     /**
-                     * @description Maximum number of requests allowed per window. This budget is SHARED across 11 endpoints (it is NOT per-endpoint): a request to any endpoint in the group spends the same budget. See this operation's description for the full list of endpoints sharing it.
+                     * @description Maximum number of requests allowed per window. This budget is SHARED across 11 endpoints (it is NOT per-endpoint): a request to any endpoint in the group spends the same budget. See this operation's description for the full list of endpoints sharing it. eToro Club members get a higher limit (Silver 50, Gold 50, Platinum 100, Platinum+ 100 and Diamond 200); see this operation's description.
                      * @example 20
                      */
                     "RateLimit-Limit"?: number;
@@ -21196,7 +19808,7 @@ export interface operations {
             200: {
                 headers: {
                     /**
-                     * @description Maximum number of requests allowed per window. This budget is SHARED across 11 endpoints (it is NOT per-endpoint): a request to any endpoint in the group spends the same budget. See this operation's description for the full list of endpoints sharing it.
+                     * @description Maximum number of requests allowed per window. This budget is SHARED across 11 endpoints (it is NOT per-endpoint): a request to any endpoint in the group spends the same budget. See this operation's description for the full list of endpoints sharing it. eToro Club members get a higher limit (Silver 50, Gold 50, Platinum 100, Platinum+ 100 and Diamond 200); see this operation's description.
                      * @example 20
                      */
                     "RateLimit-Limit"?: number;
@@ -21290,11 +19902,11 @@ export interface operations {
                     };
                 };
             };
-            /** @description Too Many Requests — the shared rate limit (20 requests / 60s) was exceeded. */
+            /** @description Too Many Requests — the shared rate limit (20 requests / 60s, higher for eToro Club members) was exceeded. */
             429: {
                 headers: {
                     /**
-                     * @description Maximum number of requests allowed per window. This budget is SHARED across 11 endpoints (it is NOT per-endpoint): a request to any endpoint in the group spends the same budget. See this operation's description for the full list of endpoints sharing it.
+                     * @description Maximum number of requests allowed per window. This budget is SHARED across 11 endpoints (it is NOT per-endpoint): a request to any endpoint in the group spends the same budget. See this operation's description for the full list of endpoints sharing it. eToro Club members get a higher limit (Silver 50, Gold 50, Platinum 100, Platinum+ 100 and Diamond 200); see this operation's description.
                      * @example 20
                      */
                     "RateLimit-Limit"?: number;
@@ -21337,7 +19949,7 @@ export interface operations {
             200: {
                 headers: {
                     /**
-                     * @description Maximum number of requests allowed per window. This budget is SHARED across 11 endpoints (it is NOT per-endpoint): a request to any endpoint in the group spends the same budget. See this operation's description for the full list of endpoints sharing it.
+                     * @description Maximum number of requests allowed per window. This budget is SHARED across 11 endpoints (it is NOT per-endpoint): a request to any endpoint in the group spends the same budget. See this operation's description for the full list of endpoints sharing it. eToro Club members get a higher limit (Silver 50, Gold 50, Platinum 100, Platinum+ 100 and Diamond 200); see this operation's description.
                      * @example 20
                      */
                     "RateLimit-Limit"?: number;
@@ -21367,11 +19979,11 @@ export interface operations {
                     };
                 };
             };
-            /** @description Too Many Requests — the shared rate limit (20 requests / 60s) was exceeded. */
+            /** @description Too Many Requests — the shared rate limit (20 requests / 60s, higher for eToro Club members) was exceeded. */
             429: {
                 headers: {
                     /**
-                     * @description Maximum number of requests allowed per window. This budget is SHARED across 11 endpoints (it is NOT per-endpoint): a request to any endpoint in the group spends the same budget. See this operation's description for the full list of endpoints sharing it.
+                     * @description Maximum number of requests allowed per window. This budget is SHARED across 11 endpoints (it is NOT per-endpoint): a request to any endpoint in the group spends the same budget. See this operation's description for the full list of endpoints sharing it. eToro Club members get a higher limit (Silver 50, Gold 50, Platinum 100, Platinum+ 100 and Diamond 200); see this operation's description.
                      * @example 20
                      */
                     "RateLimit-Limit"?: number;
@@ -23747,28 +22359,13 @@ export interface operations {
                  * @example LastYear
                  */
                 period: "CurrMonth" | "CurrQuarter" | "CurrYear" | "LastYear" | "LastTwoYears" | "OneMonthAgo" | "TwoMonthsAgo" | "ThreeMonthsAgo" | "SixMonthsAgo" | "OneYearAgo";
-                /**
-                 * @description When set to true, filters results to include only test/demo accounts. When false, shows only live accounts. Optional filter.
-                 * @example false
-                 */
-                isTestAccount?: boolean;
-                /**
-                 * @description Filter for users who have explicitly opted in to specific features or programs. Used for compliance and feature-specific filtering.
-                 * @example true
-                 */
-                optIn?: boolean;
-                /**
-                 * @description When true, includes only blocked accounts in the results. Used for compliance and risk management purposes.
-                 * @example false
-                 */
-                blocked?: boolean;
                 /** @description Page number for pagination. */
                 page?: number;
                 /** @description Number of results per page. */
                 pageSize?: number;
                 /** @description Sort results by specific field (e.g., -copiers). */
                 sort?: string;
-                /** @description Filter for popular investors. */
+                /** @description Set to true to return only Popular Investors, false to leave them out. */
                 popularInvestor?: boolean;
                 /** @description Max gain value filter. */
                 gainMax?: number;
@@ -23790,6 +22387,22 @@ export interface operations {
                 instrumentPctMin?: number;
                 /** @description Maximum percentage of investment in the requested instrument ID. */
                 instrumentPctMax?: number;
+                /** @description Minimum gain (%) in the requested period. */
+                gainMin?: number;
+                /** @description Minimum current risk score (1-10). */
+                riskScoreMin?: number;
+                /** @description Maximum current risk score (1-10). */
+                riskScoreMax?: number;
+                /** @description Minimum current number of copiers. */
+                copiersMin?: number;
+                /** @description Maximum current number of copiers. */
+                copiersMax?: number;
+                /** @description Minimum percentage of winning closed trades in the requested period. */
+                winRatioMin?: number;
+                /** @description Minimum percentage of profitable months in the requested period. */
+                profitableMonthsPctMin?: number;
+                /** @description Minimum number of trades in the requested period. */
+                tradesMin?: number;
             };
             header: {
                 /** @description A unique request identifier. */
@@ -23822,38 +22435,28 @@ export interface operations {
                 content: {
                     "application/json": {
                         items: {
-                            activeWeeks?: number;
                             /** Format: float */
                             activeWeeksPct?: number;
                             affiliateId?: number;
                             aumTier?: number;
                             aumTierDesc?: string | null;
-                            aumTierV2?: number;
                             /** Format: float */
                             avgPosSize?: number;
                             baseLineCopiers?: number;
-                            blocked?: boolean;
-                            bonusOnly?: boolean;
                             copiedTrades?: number;
                             copiers?: number;
                             /** Format: float */
                             copiersGain?: number;
-                            copyBlock?: boolean;
                             /** Format: float */
                             copyInvestmentPct?: number;
                             /** Format: float */
                             copyTradesPct?: number;
-                            country?: string;
                             /** @description The registered country ID of the user */
                             countryId?: number;
-                            customerId?: number;
                             /** Format: float */
                             dailyDd?: number;
                             /** Format: float */
                             dailyGain?: number;
-                            displayFullName?: boolean;
-                            /** Format: float */
-                            exposure?: number;
                             /** @description Number of days since the beginning of the interval of a user's first trading activity */
                             firstActivity?: number;
                             fullName?: string;
@@ -23865,16 +22468,11 @@ export interface operations {
                             highLeveragePct?: number;
                             /** Format: float */
                             instrumentPct?: number;
-                            isBronze?: boolean;
                             isFund?: boolean;
                             /** @description Indicates if the user is a popular investor */
                             isPopularInvestor?: boolean;
-                            isSocialConnected?: boolean;
-                            isTestAccount?: boolean;
                             /** @description Number of days from the last trading activity till the end of the interval */
                             lastActivity?: number;
-                            /** Format: float */
-                            longPosPct?: number;
                             /** Format: float */
                             lowLeveragePct?: number;
                             maxDailyRiskScore?: number;
@@ -23882,34 +22480,19 @@ export interface operations {
                             /** Format: float */
                             mediumLeveragePct?: number;
                             /** Format: float */
-                            optimalCopyPosSize?: number;
-                            /** Format: float */
                             peakToValley?: number;
-                            /** Format: date-time */
-                            peakToValleyEnd?: string;
-                            /** Format: date-time */
-                            peakToValleyStart?: string;
-                            popularInvestor?: boolean;
                             /** Format: float */
                             profitableMonthsPct?: number;
                             /** Format: float */
                             profitableWeeksPct?: number;
                             riskScore?: number;
-                            tags?: number[];
                             /** Format: float */
                             thisWeekGain?: number;
-                            topTradedAssetClassId?: number;
                             /** @description Top traded asset class ID in this interval */
                             topTradedAssetId?: number;
                             topTradedInstrumentId?: number;
-                            /** Format: float */
-                            topTradedInstrumentPct?: number;
-                            totalTradedInstruments?: number;
                             trades?: number;
                             userName?: string;
-                            /** Format: float */
-                            velocity?: number;
-                            verified?: boolean;
                             virtualCopiers?: number;
                             /** Format: float */
                             weeklyDd?: number;
@@ -29199,7 +27782,7 @@ export interface operations {
             200: {
                 headers: {
                     /**
-                     * @description Maximum number of requests allowed per window. This budget is SHARED across 11 endpoints (it is NOT per-endpoint): a request to any endpoint in the group spends the same budget. See this operation's description for the full list of endpoints sharing it.
+                     * @description Maximum number of requests allowed per window. This budget is SHARED across 11 endpoints (it is NOT per-endpoint): a request to any endpoint in the group spends the same budget. See this operation's description for the full list of endpoints sharing it. eToro Club members get a higher limit (Silver 50, Gold 50, Platinum 100, Platinum+ 100 and Diamond 200); see this operation's description.
                      * @example 20
                      */
                     "RateLimit-Limit"?: number;
@@ -29252,11 +27835,11 @@ export interface operations {
                     "application/json": components["schemas"]["ProblemDetails"];
                 };
             };
-            /** @description Too Many Requests — the shared rate limit (20 requests / 60s) was exceeded. */
+            /** @description Too Many Requests — the shared rate limit (20 requests / 60s, higher for eToro Club members) was exceeded. */
             429: {
                 headers: {
                     /**
-                     * @description Maximum number of requests allowed per window. This budget is SHARED across 11 endpoints (it is NOT per-endpoint): a request to any endpoint in the group spends the same budget. See this operation's description for the full list of endpoints sharing it.
+                     * @description Maximum number of requests allowed per window. This budget is SHARED across 11 endpoints (it is NOT per-endpoint): a request to any endpoint in the group spends the same budget. See this operation's description for the full list of endpoints sharing it. eToro Club members get a higher limit (Silver 50, Gold 50, Platinum 100, Platinum+ 100 and Diamond 200); see this operation's description.
                      * @example 20
                      */
                     "RateLimit-Limit"?: number;
@@ -29309,7 +27892,7 @@ export interface operations {
             200: {
                 headers: {
                     /**
-                     * @description Maximum number of requests allowed per window. This budget is SHARED across 11 endpoints (it is NOT per-endpoint): a request to any endpoint in the group spends the same budget. See this operation's description for the full list of endpoints sharing it.
+                     * @description Maximum number of requests allowed per window. This budget is SHARED across 11 endpoints (it is NOT per-endpoint): a request to any endpoint in the group spends the same budget. See this operation's description for the full list of endpoints sharing it. eToro Club members get a higher limit (Silver 50, Gold 50, Platinum 100, Platinum+ 100 and Diamond 200); see this operation's description.
                      * @example 20
                      */
                     "RateLimit-Limit"?: number;
@@ -29366,11 +27949,11 @@ export interface operations {
                     "application/json": components["schemas"]["ProblemDetails"];
                 };
             };
-            /** @description Too Many Requests — the shared rate limit (20 requests / 60s) was exceeded. */
+            /** @description Too Many Requests — the shared rate limit (20 requests / 60s, higher for eToro Club members) was exceeded. */
             429: {
                 headers: {
                     /**
-                     * @description Maximum number of requests allowed per window. This budget is SHARED across 11 endpoints (it is NOT per-endpoint): a request to any endpoint in the group spends the same budget. See this operation's description for the full list of endpoints sharing it.
+                     * @description Maximum number of requests allowed per window. This budget is SHARED across 11 endpoints (it is NOT per-endpoint): a request to any endpoint in the group spends the same budget. See this operation's description for the full list of endpoints sharing it. eToro Club members get a higher limit (Silver 50, Gold 50, Platinum 100, Platinum+ 100 and Diamond 200); see this operation's description.
                      * @example 20
                      */
                     "RateLimit-Limit"?: number;
@@ -29442,7 +28025,7 @@ export interface operations {
             200: {
                 headers: {
                     /**
-                     * @description Maximum number of requests allowed per window. This budget is SHARED across 11 endpoints (it is NOT per-endpoint): a request to any endpoint in the group spends the same budget. See this operation's description for the full list of endpoints sharing it.
+                     * @description Maximum number of requests allowed per window. This budget is SHARED across 11 endpoints (it is NOT per-endpoint): a request to any endpoint in the group spends the same budget. See this operation's description for the full list of endpoints sharing it. eToro Club members get a higher limit (Silver 50, Gold 50, Platinum 100, Platinum+ 100 and Diamond 200); see this operation's description.
                      * @example 20
                      */
                     "RateLimit-Limit"?: number;
@@ -29495,11 +28078,11 @@ export interface operations {
                     "application/json": components["schemas"]["ProblemDetails"];
                 };
             };
-            /** @description Too Many Requests — the shared rate limit (20 requests / 60s) was exceeded. */
+            /** @description Too Many Requests — the shared rate limit (20 requests / 60s, higher for eToro Club members) was exceeded. */
             429: {
                 headers: {
                     /**
-                     * @description Maximum number of requests allowed per window. This budget is SHARED across 11 endpoints (it is NOT per-endpoint): a request to any endpoint in the group spends the same budget. See this operation's description for the full list of endpoints sharing it.
+                     * @description Maximum number of requests allowed per window. This budget is SHARED across 11 endpoints (it is NOT per-endpoint): a request to any endpoint in the group spends the same budget. See this operation's description for the full list of endpoints sharing it. eToro Club members get a higher limit (Silver 50, Gold 50, Platinum 100, Platinum+ 100 and Diamond 200); see this operation's description.
                      * @example 20
                      */
                     "RateLimit-Limit"?: number;
@@ -29552,7 +28135,7 @@ export interface operations {
             200: {
                 headers: {
                     /**
-                     * @description Maximum number of requests allowed per window. This budget is SHARED across 11 endpoints (it is NOT per-endpoint): a request to any endpoint in the group spends the same budget. See this operation's description for the full list of endpoints sharing it.
+                     * @description Maximum number of requests allowed per window. This budget is SHARED across 11 endpoints (it is NOT per-endpoint): a request to any endpoint in the group spends the same budget. See this operation's description for the full list of endpoints sharing it. eToro Club members get a higher limit (Silver 50, Gold 50, Platinum 100, Platinum+ 100 and Diamond 200); see this operation's description.
                      * @example 20
                      */
                     "RateLimit-Limit"?: number;
@@ -29609,11 +28192,11 @@ export interface operations {
                     "application/json": components["schemas"]["ProblemDetails"];
                 };
             };
-            /** @description Too Many Requests — the shared rate limit (20 requests / 60s) was exceeded. */
+            /** @description Too Many Requests — the shared rate limit (20 requests / 60s, higher for eToro Club members) was exceeded. */
             429: {
                 headers: {
                     /**
-                     * @description Maximum number of requests allowed per window. This budget is SHARED across 11 endpoints (it is NOT per-endpoint): a request to any endpoint in the group spends the same budget. See this operation's description for the full list of endpoints sharing it.
+                     * @description Maximum number of requests allowed per window. This budget is SHARED across 11 endpoints (it is NOT per-endpoint): a request to any endpoint in the group spends the same budget. See this operation's description for the full list of endpoints sharing it. eToro Club members get a higher limit (Silver 50, Gold 50, Platinum 100, Platinum+ 100 and Diamond 200); see this operation's description.
                      * @example 20
                      */
                     "RateLimit-Limit"?: number;
@@ -29951,7 +28534,7 @@ export interface operations {
             200: {
                 headers: {
                     /**
-                     * @description Maximum number of requests allowed per window. This limit is dedicated to this endpoint — it is not shared with (pooled across) any other endpoint.
+                     * @description Maximum number of requests allowed per window. This limit is dedicated to this endpoint — it is not shared with (pooled across) any other endpoint. eToro Club members get a higher limit (Silver 50, Gold 50, Platinum 100, Platinum+ 100 and Diamond 200); see this operation's description.
                      * @example 20
                      */
                     "RateLimit-Limit"?: number;
@@ -30040,11 +28623,11 @@ export interface operations {
                     "application/json": components["schemas"]["ProblemDetails"];
                 };
             };
-            /** @description Too Many Requests — the rate limit (20 requests / 60s) was exceeded. */
+            /** @description Too Many Requests — the rate limit (20 requests / 60s, higher for eToro Club members) was exceeded. */
             429: {
                 headers: {
                     /**
-                     * @description Maximum number of requests allowed per window. This limit is dedicated to this endpoint — it is not shared with (pooled across) any other endpoint.
+                     * @description Maximum number of requests allowed per window. This limit is dedicated to this endpoint — it is not shared with (pooled across) any other endpoint. eToro Club members get a higher limit (Silver 50, Gold 50, Platinum 100, Platinum+ 100 and Diamond 200); see this operation's description.
                      * @example 20
                      */
                     "RateLimit-Limit"?: number;
@@ -30471,7 +29054,7 @@ export interface operations {
             200: {
                 headers: {
                     /**
-                     * @description Maximum number of requests allowed per window. This limit is dedicated to this endpoint — it is not shared with (pooled across) any other endpoint.
+                     * @description Maximum number of requests allowed per window. This limit is dedicated to this endpoint — it is not shared with (pooled across) any other endpoint. eToro Club members get a higher limit (Silver 50, Gold 50, Platinum 100, Platinum+ 100 and Diamond 200); see this operation's description.
                      * @example 20
                      */
                     "RateLimit-Limit"?: number;
@@ -30560,11 +29143,11 @@ export interface operations {
                     "application/json": components["schemas"]["ProblemDetails"];
                 };
             };
-            /** @description Too Many Requests — the rate limit (20 requests / 60s) was exceeded. */
+            /** @description Too Many Requests — the rate limit (20 requests / 60s, higher for eToro Club members) was exceeded. */
             429: {
                 headers: {
                     /**
-                     * @description Maximum number of requests allowed per window. This limit is dedicated to this endpoint — it is not shared with (pooled across) any other endpoint.
+                     * @description Maximum number of requests allowed per window. This limit is dedicated to this endpoint — it is not shared with (pooled across) any other endpoint. eToro Club members get a higher limit (Silver 50, Gold 50, Platinum 100, Platinum+ 100 and Diamond 200); see this operation's description.
                      * @example 20
                      */
                     "RateLimit-Limit"?: number;
@@ -31222,7 +29805,7 @@ export interface operations {
             202: {
                 headers: {
                     /**
-                     * @description Maximum number of requests allowed per window. This budget is SHARED across 11 endpoints (it is NOT per-endpoint): a request to any endpoint in the group spends the same budget. See this operation's description for the full list of endpoints sharing it.
+                     * @description Maximum number of requests allowed per window. This budget is SHARED across 11 endpoints (it is NOT per-endpoint): a request to any endpoint in the group spends the same budget. See this operation's description for the full list of endpoints sharing it. eToro Club members get a higher limit (Silver 50, Gold 50, Platinum 100, Platinum+ 100 and Diamond 200); see this operation's description.
                      * @example 20
                      */
                     "RateLimit-Limit"?: number;
@@ -31284,11 +29867,11 @@ export interface operations {
                     "application/json": components["schemas"]["ProblemDetails"];
                 };
             };
-            /** @description Too Many Requests — the shared rate limit (20 requests / 60s) was exceeded. */
+            /** @description Too Many Requests — the shared rate limit (20 requests / 60s, higher for eToro Club members) was exceeded. */
             429: {
                 headers: {
                     /**
-                     * @description Maximum number of requests allowed per window. This budget is SHARED across 11 endpoints (it is NOT per-endpoint): a request to any endpoint in the group spends the same budget. See this operation's description for the full list of endpoints sharing it.
+                     * @description Maximum number of requests allowed per window. This budget is SHARED across 11 endpoints (it is NOT per-endpoint): a request to any endpoint in the group spends the same budget. See this operation's description for the full list of endpoints sharing it. eToro Club members get a higher limit (Silver 50, Gold 50, Platinum 100, Platinum+ 100 and Diamond 200); see this operation's description.
                      * @example 20
                      */
                     "RateLimit-Limit"?: number;
@@ -31341,7 +29924,7 @@ export interface operations {
             202: {
                 headers: {
                     /**
-                     * @description Maximum number of requests allowed per window. This budget is SHARED across 11 endpoints (it is NOT per-endpoint): a request to any endpoint in the group spends the same budget. See this operation's description for the full list of endpoints sharing it.
+                     * @description Maximum number of requests allowed per window. This budget is SHARED across 11 endpoints (it is NOT per-endpoint): a request to any endpoint in the group spends the same budget. See this operation's description for the full list of endpoints sharing it. eToro Club members get a higher limit (Silver 50, Gold 50, Platinum 100, Platinum+ 100 and Diamond 200); see this operation's description.
                      * @example 20
                      */
                     "RateLimit-Limit"?: number;
@@ -31402,11 +29985,11 @@ export interface operations {
                     "application/json": components["schemas"]["ProblemDetails"];
                 };
             };
-            /** @description Too Many Requests — the shared rate limit (20 requests / 60s) was exceeded. */
+            /** @description Too Many Requests — the shared rate limit (20 requests / 60s, higher for eToro Club members) was exceeded. */
             429: {
                 headers: {
                     /**
-                     * @description Maximum number of requests allowed per window. This budget is SHARED across 11 endpoints (it is NOT per-endpoint): a request to any endpoint in the group spends the same budget. See this operation's description for the full list of endpoints sharing it.
+                     * @description Maximum number of requests allowed per window. This budget is SHARED across 11 endpoints (it is NOT per-endpoint): a request to any endpoint in the group spends the same budget. See this operation's description for the full list of endpoints sharing it. eToro Club members get a higher limit (Silver 50, Gold 50, Platinum 100, Platinum+ 100 and Diamond 200); see this operation's description.
                      * @example 20
                      */
                     "RateLimit-Limit"?: number;
@@ -31478,7 +30061,7 @@ export interface operations {
             202: {
                 headers: {
                     /**
-                     * @description Maximum number of requests allowed per window. This budget is SHARED across 11 endpoints (it is NOT per-endpoint): a request to any endpoint in the group spends the same budget. See this operation's description for the full list of endpoints sharing it.
+                     * @description Maximum number of requests allowed per window. This budget is SHARED across 11 endpoints (it is NOT per-endpoint): a request to any endpoint in the group spends the same budget. See this operation's description for the full list of endpoints sharing it. eToro Club members get a higher limit (Silver 50, Gold 50, Platinum 100, Platinum+ 100 and Diamond 200); see this operation's description.
                      * @example 20
                      */
                     "RateLimit-Limit"?: number;
@@ -31540,11 +30123,11 @@ export interface operations {
                     "application/json": components["schemas"]["ProblemDetails"];
                 };
             };
-            /** @description Too Many Requests — the shared rate limit (20 requests / 60s) was exceeded. */
+            /** @description Too Many Requests — the shared rate limit (20 requests / 60s, higher for eToro Club members) was exceeded. */
             429: {
                 headers: {
                     /**
-                     * @description Maximum number of requests allowed per window. This budget is SHARED across 11 endpoints (it is NOT per-endpoint): a request to any endpoint in the group spends the same budget. See this operation's description for the full list of endpoints sharing it.
+                     * @description Maximum number of requests allowed per window. This budget is SHARED across 11 endpoints (it is NOT per-endpoint): a request to any endpoint in the group spends the same budget. See this operation's description for the full list of endpoints sharing it. eToro Club members get a higher limit (Silver 50, Gold 50, Platinum 100, Platinum+ 100 and Diamond 200); see this operation's description.
                      * @example 20
                      */
                     "RateLimit-Limit"?: number;
@@ -31597,7 +30180,7 @@ export interface operations {
             202: {
                 headers: {
                     /**
-                     * @description Maximum number of requests allowed per window. This budget is SHARED across 11 endpoints (it is NOT per-endpoint): a request to any endpoint in the group spends the same budget. See this operation's description for the full list of endpoints sharing it.
+                     * @description Maximum number of requests allowed per window. This budget is SHARED across 11 endpoints (it is NOT per-endpoint): a request to any endpoint in the group spends the same budget. See this operation's description for the full list of endpoints sharing it. eToro Club members get a higher limit (Silver 50, Gold 50, Platinum 100, Platinum+ 100 and Diamond 200); see this operation's description.
                      * @example 20
                      */
                     "RateLimit-Limit"?: number;
@@ -31658,11 +30241,11 @@ export interface operations {
                     "application/json": components["schemas"]["ProblemDetails"];
                 };
             };
-            /** @description Too Many Requests — the shared rate limit (20 requests / 60s) was exceeded. */
+            /** @description Too Many Requests — the shared rate limit (20 requests / 60s, higher for eToro Club members) was exceeded. */
             429: {
                 headers: {
                     /**
-                     * @description Maximum number of requests allowed per window. This budget is SHARED across 11 endpoints (it is NOT per-endpoint): a request to any endpoint in the group spends the same budget. See this operation's description for the full list of endpoints sharing it.
+                     * @description Maximum number of requests allowed per window. This budget is SHARED across 11 endpoints (it is NOT per-endpoint): a request to any endpoint in the group spends the same budget. See this operation's description for the full list of endpoints sharing it. eToro Club members get a higher limit (Silver 50, Gold 50, Platinum 100, Platinum+ 100 and Diamond 200); see this operation's description.
                      * @example 20
                      */
                     "RateLimit-Limit"?: number;

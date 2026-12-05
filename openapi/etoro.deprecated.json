@@ -801,7 +801,7 @@
   "info": {
     "description": "etoro’s public API provides access to real-time financial data, trading insights, and account management features, allowing developers to integrate etoro’s services into their applications. With access to market prices, historical data, and social trading information, the API empowers users to enhance their trading strategies. Designed for security and scalability, the etoro API ensures smooth and reliable integration for a variety of financial applications.\n\nFor more details on integrating with etoro's public WebSocket service, please refer to the dedicated [WebSocket documentation](./websocket/websocket-doc.html).\n\n## Authentication\n\nEvery request must be authenticated with exactly one of two options: an OAuth 2.0 access token (`Authorization: Bearer <token>`), or the non-interactive credential pair (`x-api-key` + `x-user-key` headers). The two options are mutually exclusive — a request carrying both is rejected. Each operation lists the OAuth scopes that grant access as alternative security requirements: a bearer token needs only ONE of them, and the same permissions govern the credential pair.",
     "title": "etoro Api",
-    "version": "v1.427.0"
+    "version": "v1.441.0"
   },
   "openapi": "3.0.1",
   "paths": {
@@ -813,12 +813,12 @@
         "parameters": [
           {
             "description": "A unique request identifier.",
-            "example": "6028b56d-3ed6-4a12-a7b9-09cdfb01cdfd",
+            "example": "14339b0d-9e3a-47a6-90f1-96528aab3716",
             "in": "header",
             "name": "x-request-id",
             "required": true,
             "schema": {
-              "example": "6028b56d-3ed6-4a12-a7b9-09cdfb01cdfd",
+              "example": "14339b0d-9e3a-47a6-90f1-96528aab3716",
               "format": "uuid",
               "type": "string"
             }
@@ -1051,12 +1051,12 @@
         "parameters": [
           {
             "description": "A unique request identifier.",
-            "example": "1cdf3cd0-f3bd-44fe-9b63-d23b15cd6a8b",
+            "example": "dde5cc6a-2de8-4abb-92af-4a00aab329d0",
             "in": "header",
             "name": "x-request-id",
             "required": true,
             "schema": {
-              "example": "1cdf3cd0-f3bd-44fe-9b63-d23b15cd6a8b",
+              "example": "dde5cc6a-2de8-4abb-92af-4a00aab329d0",
               "format": "uuid",
               "type": "string"
             }
@@ -1289,12 +1289,12 @@
         "parameters": [
           {
             "description": "A unique request identifier.",
-            "example": "602ca8a0-fa55-4008-9211-14aa413107e7",
+            "example": "be4eff6b-7fcd-4ce0-99ac-c432ab60bde6",
             "in": "header",
             "name": "x-request-id",
             "required": true,
             "schema": {
-              "example": "602ca8a0-fa55-4008-9211-14aa413107e7",
+              "example": "be4eff6b-7fcd-4ce0-99ac-c432ab60bde6",
               "format": "uuid",
               "type": "string"
             }
@@ -1523,17 +1523,17 @@
     "/api/v1/trading/execution/demo/limit-orders": {
       "post": {
         "deprecated": true,
-        "description": "Deprecated: This endpoint is marked deprecated in the etoro Public API Swagger. Prefer the current replacement endpoints where available.\n\n**Rate limit:** 20 requests per 60 seconds. This is a **shared quota** — the same budget is consumed by a group of related endpoints, so calling any of them reduces what is left for the others (you cannot call each at the full rate independently). Endpoints sharing this quota:\n- `DELETE /api/v1/trading/execution/demo/limit-orders/{orderId}`\n- `DELETE /api/v1/trading/execution/demo/market-close-orders/{orderId}`\n- `DELETE /api/v1/trading/execution/demo/market-open-orders/{orderId}`\n- `DELETE /api/v2/trading/execution/demo/orders/{orderId}`\n- `DELETE /api/v3/trading/execution/demo/orders/{orderId}`\n- `POST /api/v1/trading/execution/demo/market-close-orders/positions/{positionId}`\n- `POST /api/v1/trading/execution/demo/market-open-orders/by-amount`\n- `POST /api/v1/trading/execution/demo/market-open-orders/by-units`\n- `POST /api/v2/trading/execution/demo/orders`\n- `POST /api/v3/trading/execution/demo/orders`\n\n---\n\nA Market-if-touched order is an order to open a new long or short position when a specific price or better appears in the Market. The price threshold is used to trigger a Market Order. This endpoint allows traders to set up Market-if-touched orders with parameters like leverage, stop-loss, and take-profit settings. A 200 response means the order was submitted successfully, not that it was created successfully, triggered, or executed: a market-if-touched order rests until the threshold rate is reached. Confirm the outcome with GET /api/v1/trading/info/demo/orders/{orderId}, using the returned orderId.",
+        "description": "Deprecated: This endpoint is marked deprecated in the etoro Public API Swagger. Prefer the current replacement endpoints where available.\n\n**Rate limit:** 20 requests per 60 seconds. This is a **shared quota** — the same budget is consumed by a group of related endpoints, so calling any of them reduces what is left for the others (you cannot call each at the full rate independently). Endpoints sharing this quota:\n- `DELETE /api/v1/trading/execution/demo/limit-orders/{orderId}`\n- `DELETE /api/v1/trading/execution/demo/market-close-orders/{orderId}`\n- `DELETE /api/v1/trading/execution/demo/market-open-orders/{orderId}`\n- `DELETE /api/v2/trading/execution/demo/orders/{orderId}`\n- `DELETE /api/v3/trading/execution/demo/orders/{orderId}`\n- `POST /api/v1/trading/execution/demo/market-close-orders/positions/{positionId}`\n- `POST /api/v1/trading/execution/demo/market-open-orders/by-amount`\n- `POST /api/v1/trading/execution/demo/market-open-orders/by-units`\n- `POST /api/v2/trading/execution/demo/orders`\n- `POST /api/v3/trading/execution/demo/orders`\n\n**Higher limits for etoro Club members:** Silver 50, Gold 50, Platinum 100, Platinum+ 100 and Diamond 200 requests per 60 seconds, based on the etoro Club of the user the request is made for.\n\n---\n\nA Market-if-touched order is an order to open a new long or short position when a specific price or better appears in the Market. The price threshold is used to trigger a Market Order. This endpoint allows traders to set up Market-if-touched orders with parameters like leverage, stop-loss, and take-profit settings. A 200 response means the order was submitted successfully, not that it was created successfully, triggered, or executed: a market-if-touched order rests until the threshold rate is reached. Confirm the outcome with GET /api/v1/trading/info/demo/orders/{orderId}, using the returned orderId.",
         "operationId": "createTradingExecutionDemoLimitOrders",
         "parameters": [
           {
             "description": "A unique request identifier.",
-            "example": "8e495dfa-7137-4c73-b312-e11c7e9a8471",
+            "example": "aeaf2c6f-50ce-4349-adcd-b45462b7cc26",
             "in": "header",
             "name": "x-request-id",
             "required": true,
             "schema": {
-              "example": "8e495dfa-7137-4c73-b312-e11c7e9a8471",
+              "example": "aeaf2c6f-50ce-4349-adcd-b45462b7cc26",
               "format": "uuid",
               "type": "string"
             }
@@ -1649,7 +1649,7 @@
             "description": "Order submitted successfully. The response includes a confirmation token and the created orderId. A 200 indicates submission succeeded, not that the order was created successfully, triggered, or executed.",
             "headers": {
               "RateLimit-Limit": {
-                "description": "Maximum number of requests allowed per window. This budget is SHARED across 11 endpoints (it is NOT per-endpoint): a request to any endpoint in the group spends the same budget. See this operation's description for the full list of endpoints sharing it.",
+                "description": "Maximum number of requests allowed per window. This budget is SHARED across 11 endpoints (it is NOT per-endpoint): a request to any endpoint in the group spends the same budget. See this operation's description for the full list of endpoints sharing it. etoro Club members get a higher limit (Silver 50, Gold 50, Platinum 100, Platinum+ 100 and Diamond 200); see this operation's description.",
                 "example": 20,
                 "schema": {
                   "type": "integer"
@@ -1677,10 +1677,10 @@
             }
           },
           "429": {
-            "description": "Too Many Requests — the shared rate limit (20 requests / 60s) was exceeded.",
+            "description": "Too Many Requests — the shared rate limit (20 requests / 60s, higher for etoro Club members) was exceeded.",
             "headers": {
               "RateLimit-Limit": {
-                "description": "Maximum number of requests allowed per window. This budget is SHARED across 11 endpoints (it is NOT per-endpoint): a request to any endpoint in the group spends the same budget. See this operation's description for the full list of endpoints sharing it.",
+                "description": "Maximum number of requests allowed per window. This budget is SHARED across 11 endpoints (it is NOT per-endpoint): a request to any endpoint in the group spends the same budget. See this operation's description for the full list of endpoints sharing it. etoro Club members get a higher limit (Silver 50, Gold 50, Platinum 100, Platinum+ 100 and Diamond 200); see this operation's description.",
                 "example": 20,
                 "schema": {
                   "type": "integer"
@@ -1736,6 +1736,28 @@
           "Trading - Demo"
         ],
         "x-ratelimit": {
+          "clubLimits": [
+            {
+              "club": "Silver",
+              "limit": 50
+            },
+            {
+              "club": "Gold",
+              "limit": 50
+            },
+            {
+              "club": "Platinum",
+              "limit": 100
+            },
+            {
+              "club": "PlatinumPlus",
+              "limit": 100
+            },
+            {
+              "club": "Diamond",
+              "limit": 200
+            }
+          ],
           "defaultPool": false,
           "limit": 20,
           "shared": true,
@@ -1759,17 +1781,17 @@
     "/api/v1/trading/execution/demo/limit-orders/{orderId}": {
       "delete": {
         "deprecated": true,
-        "description": "Deprecated: This endpoint is marked deprecated in the etoro Public API Swagger. Prefer the current replacement endpoints where available.\n\n**Rate limit:** 20 requests per 60 seconds. This is a **shared quota** — the same budget is consumed by a group of related endpoints, so calling any of them reduces what is left for the others (you cannot call each at the full rate independently). Endpoints sharing this quota:\n- `DELETE /api/v1/trading/execution/demo/market-close-orders/{orderId}`\n- `DELETE /api/v1/trading/execution/demo/market-open-orders/{orderId}`\n- `DELETE /api/v2/trading/execution/demo/orders/{orderId}`\n- `DELETE /api/v3/trading/execution/demo/orders/{orderId}`\n- `POST /api/v1/trading/execution/demo/limit-orders`\n- `POST /api/v1/trading/execution/demo/market-close-orders/positions/{positionId}`\n- `POST /api/v1/trading/execution/demo/market-open-orders/by-amount`\n- `POST /api/v1/trading/execution/demo/market-open-orders/by-units`\n- `POST /api/v2/trading/execution/demo/orders`\n- `POST /api/v3/trading/execution/demo/orders`\n\n---\n\nThis endpoint allows traders to cancel a Market-if-touched order before it is executed. Once canceled, the order will no longer be processed. A 200 response confirms the cancellation request was received, not that the order was cancelled. Confirm with GET /api/v1/trading/info/demo/orders/{orderId}, using the orderId you tried to cancel.",
+        "description": "Deprecated: This endpoint is marked deprecated in the etoro Public API Swagger. Prefer the current replacement endpoints where available.\n\n**Rate limit:** 20 requests per 60 seconds. This is a **shared quota** — the same budget is consumed by a group of related endpoints, so calling any of them reduces what is left for the others (you cannot call each at the full rate independently). Endpoints sharing this quota:\n- `DELETE /api/v1/trading/execution/demo/market-close-orders/{orderId}`\n- `DELETE /api/v1/trading/execution/demo/market-open-orders/{orderId}`\n- `DELETE /api/v2/trading/execution/demo/orders/{orderId}`\n- `DELETE /api/v3/trading/execution/demo/orders/{orderId}`\n- `POST /api/v1/trading/execution/demo/limit-orders`\n- `POST /api/v1/trading/execution/demo/market-close-orders/positions/{positionId}`\n- `POST /api/v1/trading/execution/demo/market-open-orders/by-amount`\n- `POST /api/v1/trading/execution/demo/market-open-orders/by-units`\n- `POST /api/v2/trading/execution/demo/orders`\n- `POST /api/v3/trading/execution/demo/orders`\n\n**Higher limits for etoro Club members:** Silver 50, Gold 50, Platinum 100, Platinum+ 100 and Diamond 200 requests per 60 seconds, based on the etoro Club of the user the request is made for.\n\n---\n\nThis endpoint allows traders to cancel a Market-if-touched order before it is executed. Once canceled, the order will no longer be processed. A 200 response confirms the cancellation request was received, not that the order was cancelled. Confirm with GET /api/v1/trading/info/demo/orders/{orderId}, using the orderId you tried to cancel.",
         "operationId": "deleteTradingExecutionDemoLimitOrdersByOrderId",
         "parameters": [
           {
             "description": "A unique request identifier.",
-            "example": "21a59bc3-c0c1-4e86-8140-4540b7e0cb0b",
+            "example": "22b75cfb-d365-4b9c-890a-3b6a68c16456",
             "in": "header",
             "name": "x-request-id",
             "required": true,
             "schema": {
-              "example": "21a59bc3-c0c1-4e86-8140-4540b7e0cb0b",
+              "example": "22b75cfb-d365-4b9c-890a-3b6a68c16456",
               "format": "uuid",
               "type": "string"
             }
@@ -1810,7 +1832,7 @@
             "description": "Successfully canceled the Market-if-touched order. The response includes a confirmation token.",
             "headers": {
               "RateLimit-Limit": {
-                "description": "Maximum number of requests allowed per window. This budget is SHARED across 11 endpoints (it is NOT per-endpoint): a request to any endpoint in the group spends the same budget. See this operation's description for the full list of endpoints sharing it.",
+                "description": "Maximum number of requests allowed per window. This budget is SHARED across 11 endpoints (it is NOT per-endpoint): a request to any endpoint in the group spends the same budget. See this operation's description for the full list of endpoints sharing it. etoro Club members get a higher limit (Silver 50, Gold 50, Platinum 100, Platinum+ 100 and Diamond 200); see this operation's description.",
                 "example": 20,
                 "schema": {
                   "type": "integer"
@@ -1838,10 +1860,10 @@
             }
           },
           "429": {
-            "description": "Too Many Requests — the shared rate limit (20 requests / 60s) was exceeded.",
+            "description": "Too Many Requests — the shared rate limit (20 requests / 60s, higher for etoro Club members) was exceeded.",
             "headers": {
               "RateLimit-Limit": {
-                "description": "Maximum number of requests allowed per window. This budget is SHARED across 11 endpoints (it is NOT per-endpoint): a request to any endpoint in the group spends the same budget. See this operation's description for the full list of endpoints sharing it.",
+                "description": "Maximum number of requests allowed per window. This budget is SHARED across 11 endpoints (it is NOT per-endpoint): a request to any endpoint in the group spends the same budget. See this operation's description for the full list of endpoints sharing it. etoro Club members get a higher limit (Silver 50, Gold 50, Platinum 100, Platinum+ 100 and Diamond 200); see this operation's description.",
                 "example": 20,
                 "schema": {
                   "type": "integer"
@@ -1897,6 +1919,28 @@
           "Trading - Demo"
         ],
         "x-ratelimit": {
+          "clubLimits": [
+            {
+              "club": "Silver",
+              "limit": 50
+            },
+            {
+              "club": "Gold",
+              "limit": 50
+            },
+            {
+              "club": "Platinum",
+              "limit": 100
+            },
+            {
+              "club": "PlatinumPlus",
+              "limit": 100
+            },
+            {
+              "club": "Diamond",
+              "limit": 200
+            }
+          ],
           "defaultPool": false,
           "limit": 20,
           "shared": true,
@@ -1920,17 +1964,17 @@
     "/api/v1/trading/execution/demo/market-open-orders/by-amount": {
       "post": {
         "deprecated": true,
-        "description": "Deprecated: This endpoint is marked deprecated in the etoro Public API Swagger. Prefer the current replacement endpoints where available.\n\n**Rate limit:** 20 requests per 60 seconds. This is a **shared quota** — the same budget is consumed by a group of related endpoints, so calling any of them reduces what is left for the others (you cannot call each at the full rate independently). Endpoints sharing this quota:\n- `DELETE /api/v1/trading/execution/demo/limit-orders/{orderId}`\n- `DELETE /api/v1/trading/execution/demo/market-close-orders/{orderId}`\n- `DELETE /api/v1/trading/execution/demo/market-open-orders/{orderId}`\n- `DELETE /api/v2/trading/execution/demo/orders/{orderId}`\n- `DELETE /api/v3/trading/execution/demo/orders/{orderId}`\n- `POST /api/v1/trading/execution/demo/limit-orders`\n- `POST /api/v1/trading/execution/demo/market-close-orders/positions/{positionId}`\n- `POST /api/v1/trading/execution/demo/market-open-orders/by-units`\n- `POST /api/v2/trading/execution/demo/orders`\n- `POST /api/v3/trading/execution/demo/orders`\n\n---\n\nThis endpoint allows traders to place a market order to open a position by specifying the investment amount instead of specifying the number of units. The trade will be executed at the market price, and leverage, stop-loss, and take-profit settings can be applied. A 200 response means the order was submitted, not that the position was opened. Confirm the outcome with GET /api/v1/trading/info/demo/orders/{orderId}, using the orderID returned under orderForOpen.",
+        "description": "Deprecated: This endpoint is marked deprecated in the etoro Public API Swagger. Prefer the current replacement endpoints where available.\n\n**Rate limit:** 20 requests per 60 seconds. This is a **shared quota** — the same budget is consumed by a group of related endpoints, so calling any of them reduces what is left for the others (you cannot call each at the full rate independently). Endpoints sharing this quota:\n- `DELETE /api/v1/trading/execution/demo/limit-orders/{orderId}`\n- `DELETE /api/v1/trading/execution/demo/market-close-orders/{orderId}`\n- `DELETE /api/v1/trading/execution/demo/market-open-orders/{orderId}`\n- `DELETE /api/v2/trading/execution/demo/orders/{orderId}`\n- `DELETE /api/v3/trading/execution/demo/orders/{orderId}`\n- `POST /api/v1/trading/execution/demo/limit-orders`\n- `POST /api/v1/trading/execution/demo/market-close-orders/positions/{positionId}`\n- `POST /api/v1/trading/execution/demo/market-open-orders/by-units`\n- `POST /api/v2/trading/execution/demo/orders`\n- `POST /api/v3/trading/execution/demo/orders`\n\n**Higher limits for etoro Club members:** Silver 50, Gold 50, Platinum 100, Platinum+ 100 and Diamond 200 requests per 60 seconds, based on the etoro Club of the user the request is made for.\n\n---\n\nThis endpoint allows traders to place a market order to open a position by specifying the investment amount instead of specifying the number of units. The trade will be executed at the market price, and leverage, stop-loss, and take-profit settings can be applied. A 200 response means the order was submitted, not that the position was opened. Confirm the outcome with GET /api/v1/trading/info/demo/orders/{orderId}, using the orderID returned under orderForOpen.",
         "operationId": "createTradingExecutionDemoMarketOpenOrdersByAmount",
         "parameters": [
           {
             "description": "A unique request identifier.",
-            "example": "03209691-c821-4b8a-bda4-5b72610e19d1",
+            "example": "c1bf4158-df56-4e13-a193-40e129a67605",
             "in": "header",
             "name": "x-request-id",
             "required": true,
             "schema": {
-              "example": "03209691-c821-4b8a-bda4-5b72610e19d1",
+              "example": "c1bf4158-df56-4e13-a193-40e129a67605",
               "format": "uuid",
               "type": "string"
             }
@@ -2105,7 +2149,7 @@
             "description": "Successfully opened a market order.",
             "headers": {
               "RateLimit-Limit": {
-                "description": "Maximum number of requests allowed per window. This budget is SHARED across 11 endpoints (it is NOT per-endpoint): a request to any endpoint in the group spends the same budget. See this operation's description for the full list of endpoints sharing it.",
+                "description": "Maximum number of requests allowed per window. This budget is SHARED across 11 endpoints (it is NOT per-endpoint): a request to any endpoint in the group spends the same budget. See this operation's description for the full list of endpoints sharing it. etoro Club members get a higher limit (Silver 50, Gold 50, Platinum 100, Platinum+ 100 and Diamond 200); see this operation's description.",
                 "example": 20,
                 "schema": {
                   "type": "integer"
@@ -2133,10 +2177,10 @@
             }
           },
           "429": {
-            "description": "Too Many Requests — the shared rate limit (20 requests / 60s) was exceeded.",
+            "description": "Too Many Requests — the shared rate limit (20 requests / 60s, higher for etoro Club members) was exceeded.",
             "headers": {
               "RateLimit-Limit": {
-                "description": "Maximum number of requests allowed per window. This budget is SHARED across 11 endpoints (it is NOT per-endpoint): a request to any endpoint in the group spends the same budget. See this operation's description for the full list of endpoints sharing it.",
+                "description": "Maximum number of requests allowed per window. This budget is SHARED across 11 endpoints (it is NOT per-endpoint): a request to any endpoint in the group spends the same budget. See this operation's description for the full list of endpoints sharing it. etoro Club members get a higher limit (Silver 50, Gold 50, Platinum 100, Platinum+ 100 and Diamond 200); see this operation's description.",
                 "example": 20,
                 "schema": {
                   "type": "integer"
@@ -2192,6 +2236,28 @@
           "Trading - Demo"
         ],
         "x-ratelimit": {
+          "clubLimits": [
+            {
+              "club": "Silver",
+              "limit": 50
+            },
+            {
+              "club": "Gold",
+              "limit": 50
+            },
+            {
+              "club": "Platinum",
+              "limit": 100
+            },
+            {
+              "club": "PlatinumPlus",
+              "limit": 100
+            },
+            {
+              "club": "Diamond",
+              "limit": 200
+            }
+          ],
           "defaultPool": false,
           "limit": 20,
           "shared": true,
@@ -2215,17 +2281,17 @@
     "/api/v1/trading/execution/demo/market-open-orders/by-units": {
       "post": {
         "deprecated": true,
-        "description": "Deprecated: This endpoint is marked deprecated in the etoro Public API Swagger. Prefer the current replacement endpoints where available.\n\n**Rate limit:** 20 requests per 60 seconds. This is a **shared quota** — the same budget is consumed by a group of related endpoints, so calling any of them reduces what is left for the others (you cannot call each at the full rate independently). Endpoints sharing this quota:\n- `DELETE /api/v1/trading/execution/demo/limit-orders/{orderId}`\n- `DELETE /api/v1/trading/execution/demo/market-close-orders/{orderId}`\n- `DELETE /api/v1/trading/execution/demo/market-open-orders/{orderId}`\n- `DELETE /api/v2/trading/execution/demo/orders/{orderId}`\n- `DELETE /api/v3/trading/execution/demo/orders/{orderId}`\n- `POST /api/v1/trading/execution/demo/limit-orders`\n- `POST /api/v1/trading/execution/demo/market-close-orders/positions/{positionId}`\n- `POST /api/v1/trading/execution/demo/market-open-orders/by-amount`\n- `POST /api/v2/trading/execution/demo/orders`\n- `POST /api/v3/trading/execution/demo/orders`\n\n---\n\nThis endpoint allows traders to place a market order to open a position by specifying the number of units (rather than an amount in cash). The trade is executed at the current market price, and optional settings like leverage, stop-loss, and take-profit can be applied. A 200 response means the order was submitted, not that the position was opened. Confirm the outcome with GET /api/v1/trading/info/demo/orders/{orderId}, using the orderID returned under orderForOpen.",
+        "description": "Deprecated: This endpoint is marked deprecated in the etoro Public API Swagger. Prefer the current replacement endpoints where available.\n\n**Rate limit:** 20 requests per 60 seconds. This is a **shared quota** — the same budget is consumed by a group of related endpoints, so calling any of them reduces what is left for the others (you cannot call each at the full rate independently). Endpoints sharing this quota:\n- `DELETE /api/v1/trading/execution/demo/limit-orders/{orderId}`\n- `DELETE /api/v1/trading/execution/demo/market-close-orders/{orderId}`\n- `DELETE /api/v1/trading/execution/demo/market-open-orders/{orderId}`\n- `DELETE /api/v2/trading/execution/demo/orders/{orderId}`\n- `DELETE /api/v3/trading/execution/demo/orders/{orderId}`\n- `POST /api/v1/trading/execution/demo/limit-orders`\n- `POST /api/v1/trading/execution/demo/market-close-orders/positions/{positionId}`\n- `POST /api/v1/trading/execution/demo/market-open-orders/by-amount`\n- `POST /api/v2/trading/execution/demo/orders`\n- `POST /api/v3/trading/execution/demo/orders`\n\n**Higher limits for etoro Club members:** Silver 50, Gold 50, Platinum 100, Platinum+ 100 and Diamond 200 requests per 60 seconds, based on the etoro Club of the user the request is made for.\n\n---\n\nThis endpoint allows traders to place a market order to open a position by specifying the number of units (rather than an amount in cash). The trade is executed at the current market price, and optional settings like leverage, stop-loss, and take-profit can be applied. A 200 response means the order was submitted, not that the position was opened. Confirm the outcome with GET /api/v1/trading/info/demo/orders/{orderId}, using the orderID returned under orderForOpen.",
         "operationId": "createTradingExecutionDemoMarketOpenOrdersByUnits",
         "parameters": [
           {
             "description": "A unique request identifier.",
-            "example": "c000b0a3-45c9-417a-8366-8da766798394",
+            "example": "96f0fd82-2973-4849-bf72-d968cfbbd30b",
             "in": "header",
             "name": "x-request-id",
             "required": true,
             "schema": {
-              "example": "c000b0a3-45c9-417a-8366-8da766798394",
+              "example": "96f0fd82-2973-4849-bf72-d968cfbbd30b",
               "format": "uuid",
               "type": "string"
             }
@@ -2411,7 +2477,7 @@
             "description": "Successfully opened a market order.",
             "headers": {
               "RateLimit-Limit": {
-                "description": "Maximum number of requests allowed per window. This budget is SHARED across 11 endpoints (it is NOT per-endpoint): a request to any endpoint in the group spends the same budget. See this operation's description for the full list of endpoints sharing it.",
+                "description": "Maximum number of requests allowed per window. This budget is SHARED across 11 endpoints (it is NOT per-endpoint): a request to any endpoint in the group spends the same budget. See this operation's description for the full list of endpoints sharing it. etoro Club members get a higher limit (Silver 50, Gold 50, Platinum 100, Platinum+ 100 and Diamond 200); see this operation's description.",
                 "example": 20,
                 "schema": {
                   "type": "integer"
@@ -2439,10 +2505,10 @@
             }
           },
           "429": {
-            "description": "Too Many Requests — the shared rate limit (20 requests / 60s) was exceeded.",
+            "description": "Too Many Requests — the shared rate limit (20 requests / 60s, higher for etoro Club members) was exceeded.",
             "headers": {
               "RateLimit-Limit": {
-                "description": "Maximum number of requests allowed per window. This budget is SHARED across 11 endpoints (it is NOT per-endpoint): a request to any endpoint in the group spends the same budget. See this operation's description for the full list of endpoints sharing it.",
+                "description": "Maximum number of requests allowed per window. This budget is SHARED across 11 endpoints (it is NOT per-endpoint): a request to any endpoint in the group spends the same budget. See this operation's description for the full list of endpoints sharing it. etoro Club members get a higher limit (Silver 50, Gold 50, Platinum 100, Platinum+ 100 and Diamond 200); see this operation's description.",
                 "example": 20,
                 "schema": {
                   "type": "integer"
@@ -2498,6 +2564,28 @@
           "Trading - Demo"
         ],
         "x-ratelimit": {
+          "clubLimits": [
+            {
+              "club": "Silver",
+              "limit": 50
+            },
+            {
+              "club": "Gold",
+              "limit": 50
+            },
+            {
+              "club": "Platinum",
+              "limit": 100
+            },
+            {
+              "club": "PlatinumPlus",
+              "limit": 100
+            },
+            {
+              "club": "Diamond",
+              "limit": 200
+            }
+          ],
           "defaultPool": false,
           "limit": 20,
           "shared": true,
@@ -2521,17 +2609,17 @@
     "/api/v1/trading/execution/demo/market-open-orders/{orderId}": {
       "delete": {
         "deprecated": true,
-        "description": "Deprecated: This endpoint is marked deprecated in the etoro Public API Swagger. Prefer the current replacement endpoints where available.\n\n**Rate limit:** 20 requests per 60 seconds. This is a **shared quota** — the same budget is consumed by a group of related endpoints, so calling any of them reduces what is left for the others (you cannot call each at the full rate independently). Endpoints sharing this quota:\n- `DELETE /api/v1/trading/execution/demo/limit-orders/{orderId}`\n- `DELETE /api/v1/trading/execution/demo/market-close-orders/{orderId}`\n- `DELETE /api/v2/trading/execution/demo/orders/{orderId}`\n- `DELETE /api/v3/trading/execution/demo/orders/{orderId}`\n- `POST /api/v1/trading/execution/demo/limit-orders`\n- `POST /api/v1/trading/execution/demo/market-close-orders/positions/{positionId}`\n- `POST /api/v1/trading/execution/demo/market-open-orders/by-amount`\n- `POST /api/v1/trading/execution/demo/market-open-orders/by-units`\n- `POST /api/v2/trading/execution/demo/orders`\n- `POST /api/v3/trading/execution/demo/orders`\n\n---\n\nThis endpoint allows traders to cancel a market order for open before execution. If the order has already been processed, cancellation will not be possible. A 200 response confirms the cancellation request was received, not that the order was cancelled - it may already have been executed. Confirm with GET /api/v1/trading/info/demo/orders/{orderId}, using the orderId you tried to cancel.",
+        "description": "Deprecated: This endpoint is marked deprecated in the etoro Public API Swagger. Prefer the current replacement endpoints where available.\n\n**Rate limit:** 20 requests per 60 seconds. This is a **shared quota** — the same budget is consumed by a group of related endpoints, so calling any of them reduces what is left for the others (you cannot call each at the full rate independently). Endpoints sharing this quota:\n- `DELETE /api/v1/trading/execution/demo/limit-orders/{orderId}`\n- `DELETE /api/v1/trading/execution/demo/market-close-orders/{orderId}`\n- `DELETE /api/v2/trading/execution/demo/orders/{orderId}`\n- `DELETE /api/v3/trading/execution/demo/orders/{orderId}`\n- `POST /api/v1/trading/execution/demo/limit-orders`\n- `POST /api/v1/trading/execution/demo/market-close-orders/positions/{positionId}`\n- `POST /api/v1/trading/execution/demo/market-open-orders/by-amount`\n- `POST /api/v1/trading/execution/demo/market-open-orders/by-units`\n- `POST /api/v2/trading/execution/demo/orders`\n- `POST /api/v3/trading/execution/demo/orders`\n\n**Higher limits for etoro Club members:** Silver 50, Gold 50, Platinum 100, Platinum+ 100 and Diamond 200 requests per 60 seconds, based on the etoro Club of the user the request is made for.\n\n---\n\nThis endpoint allows traders to cancel a market order for open before execution. If the order has already been processed, cancellation will not be possible. A 200 response confirms the cancellation request was received, not that the order was cancelled - it may already have been executed. Confirm with GET /api/v1/trading/info/demo/orders/{orderId}, using the orderId you tried to cancel.",
         "operationId": "deleteTradingExecutionDemoMarketOpenOrdersByOrderId",
         "parameters": [
           {
             "description": "A unique request identifier.",
-            "example": "bb7851ae-b15e-4eb5-af58-22b15f05641e",
+            "example": "b1f4c4ea-8b76-4d2e-8c50-480f893bc7bc",
             "in": "header",
             "name": "x-request-id",
             "required": true,
             "schema": {
-              "example": "bb7851ae-b15e-4eb5-af58-22b15f05641e",
+              "example": "b1f4c4ea-8b76-4d2e-8c50-480f893bc7bc",
               "format": "uuid",
               "type": "string"
             }
@@ -2572,7 +2660,7 @@
             "description": "Successfully canceled the pending market order. The response includes a confirmation token.",
             "headers": {
               "RateLimit-Limit": {
-                "description": "Maximum number of requests allowed per window. This budget is SHARED across 11 endpoints (it is NOT per-endpoint): a request to any endpoint in the group spends the same budget. See this operation's description for the full list of endpoints sharing it.",
+                "description": "Maximum number of requests allowed per window. This budget is SHARED across 11 endpoints (it is NOT per-endpoint): a request to any endpoint in the group spends the same budget. See this operation's description for the full list of endpoints sharing it. etoro Club members get a higher limit (Silver 50, Gold 50, Platinum 100, Platinum+ 100 and Diamond 200); see this operation's description.",
                 "example": 20,
                 "schema": {
                   "type": "integer"
@@ -2600,10 +2688,10 @@
             }
           },
           "429": {
-            "description": "Too Many Requests — the shared rate limit (20 requests / 60s) was exceeded.",
+            "description": "Too Many Requests — the shared rate limit (20 requests / 60s, higher for etoro Club members) was exceeded.",
             "headers": {
               "RateLimit-Limit": {
-                "description": "Maximum number of requests allowed per window. This budget is SHARED across 11 endpoints (it is NOT per-endpoint): a request to any endpoint in the group spends the same budget. See this operation's description for the full list of endpoints sharing it.",
+                "description": "Maximum number of requests allowed per window. This budget is SHARED across 11 endpoints (it is NOT per-endpoint): a request to any endpoint in the group spends the same budget. See this operation's description for the full list of endpoints sharing it. etoro Club members get a higher limit (Silver 50, Gold 50, Platinum 100, Platinum+ 100 and Diamond 200); see this operation's description.",
                 "example": 20,
                 "schema": {
                   "type": "integer"
@@ -2659,6 +2747,28 @@
           "Trading - Demo"
         ],
         "x-ratelimit": {
+          "clubLimits": [
+            {
+              "club": "Silver",
+              "limit": 50
+            },
+            {
+              "club": "Gold",
+              "limit": 50
+            },
+            {
+              "club": "Platinum",
+              "limit": 100
+            },
+            {
+              "club": "PlatinumPlus",
+              "limit": 100
+            },
+            {
+              "club": "Diamond",
+              "limit": 200
+            }
+          ],
           "defaultPool": false,
           "limit": 20,
           "shared": true,
@@ -2682,17 +2792,17 @@
     "/api/v1/trading/execution/limit-orders": {
       "post": {
         "deprecated": true,
-        "description": "Deprecated: This endpoint is marked deprecated in the etoro Public API Swagger. Prefer the current replacement endpoints where available.\n\n**Rate limit:** 20 requests per 60 seconds. This is a **shared quota** — the same budget is consumed by a group of related endpoints, so calling any of them reduces what is left for the others (you cannot call each at the full rate independently). Endpoints sharing this quota:\n- `DELETE /api/v1/trading/execution/limit-orders/{orderId}`\n- `DELETE /api/v1/trading/execution/market-close-orders/{orderId}`\n- `DELETE /api/v1/trading/execution/market-open-orders/{orderId}`\n- `DELETE /api/v2/trading/execution/orders/{orderId}`\n- `DELETE /api/v3/trading/execution/orders/{orderId}`\n- `POST /api/v1/trading/execution/market-close-orders/positions/{positionId}`\n- `POST /api/v1/trading/execution/market-open-orders/by-amount`\n- `POST /api/v1/trading/execution/market-open-orders/by-units`\n- `POST /api/v2/trading/execution/orders`\n- `POST /api/v3/trading/execution/orders`\n\n---\n\nA Market-if-touched order is an order to open a new long or short position when a specific price or better appears in the Market. The price threshold is used to trigger a Market Order. This endpoint allows traders to set up Market-if-touched orders with parameters like leverage, stop-loss, and take-profit settings. A 200 response means the order was submitted successfully, not that it was created successfully, triggered, or executed: a market-if-touched order rests until the threshold rate is reached. Confirm the outcome with GET /api/v1/trading/info/real/orders/{orderId}, using the returned orderId.",
+        "description": "Deprecated: This endpoint is marked deprecated in the etoro Public API Swagger. Prefer the current replacement endpoints where available.\n\n**Rate limit:** 20 requests per 60 seconds. This is a **shared quota** — the same budget is consumed by a group of related endpoints, so calling any of them reduces what is left for the others (you cannot call each at the full rate independently). Endpoints sharing this quota:\n- `DELETE /api/v1/trading/execution/limit-orders/{orderId}`\n- `DELETE /api/v1/trading/execution/market-close-orders/{orderId}`\n- `DELETE /api/v1/trading/execution/market-open-orders/{orderId}`\n- `DELETE /api/v2/trading/execution/orders/{orderId}`\n- `DELETE /api/v3/trading/execution/orders/{orderId}`\n- `POST /api/v1/trading/execution/market-close-orders/positions/{positionId}`\n- `POST /api/v1/trading/execution/market-open-orders/by-amount`\n- `POST /api/v1/trading/execution/market-open-orders/by-units`\n- `POST /api/v2/trading/execution/orders`\n- `POST /api/v3/trading/execution/orders`\n\n**Higher limits for etoro Club members:** Silver 50, Gold 50, Platinum 100, Platinum+ 100 and Diamond 200 requests per 60 seconds, based on the etoro Club of the user the request is made for.\n\n---\n\nA Market-if-touched order is an order to open a new long or short position when a specific price or better appears in the Market. The price threshold is used to trigger a Market Order. This endpoint allows traders to set up Market-if-touched orders with parameters like leverage, stop-loss, and take-profit settings. A 200 response means the order was submitted successfully, not that it was created successfully, triggered, or executed: a market-if-touched order rests until the threshold rate is reached. Confirm the outcome with GET /api/v1/trading/info/real/orders/{orderId}, using the returned orderId.",
         "operationId": "createTradingExecutionLimitOrders",
         "parameters": [
           {
             "description": "A unique request identifier.",
-            "example": "2345c332-ad03-49e1-806c-8e295be1d551",
+            "example": "63b7a67d-e304-4780-ba9f-1806c3a86624",
             "in": "header",
             "name": "x-request-id",
             "required": true,
             "schema": {
-              "example": "2345c332-ad03-49e1-806c-8e295be1d551",
+              "example": "63b7a67d-e304-4780-ba9f-1806c3a86624",
               "format": "uuid",
               "type": "string"
             }
@@ -2808,7 +2918,7 @@
             "description": "Order submitted successfully. The response includes a confirmation token and the created orderId. A 200 indicates submission succeeded, not that the order was created successfully, triggered, or executed.",
             "headers": {
               "RateLimit-Limit": {
-                "description": "Maximum number of requests allowed per window. This budget is SHARED across 11 endpoints (it is NOT per-endpoint): a request to any endpoint in the group spends the same budget. See this operation's description for the full list of endpoints sharing it.",
+                "description": "Maximum number of requests allowed per window. This budget is SHARED across 11 endpoints (it is NOT per-endpoint): a request to any endpoint in the group spends the same budget. See this operation's description for the full list of endpoints sharing it. etoro Club members get a higher limit (Silver 50, Gold 50, Platinum 100, Platinum+ 100 and Diamond 200); see this operation's description.",
                 "example": 20,
                 "schema": {
                   "type": "integer"
@@ -2836,10 +2946,10 @@
             }
           },
           "429": {
-            "description": "Too Many Requests — the shared rate limit (20 requests / 60s) was exceeded.",
+            "description": "Too Many Requests — the shared rate limit (20 requests / 60s, higher for etoro Club members) was exceeded.",
             "headers": {
               "RateLimit-Limit": {
-                "description": "Maximum number of requests allowed per window. This budget is SHARED across 11 endpoints (it is NOT per-endpoint): a request to any endpoint in the group spends the same budget. See this operation's description for the full list of endpoints sharing it.",
+                "description": "Maximum number of requests allowed per window. This budget is SHARED across 11 endpoints (it is NOT per-endpoint): a request to any endpoint in the group spends the same budget. See this operation's description for the full list of endpoints sharing it. etoro Club members get a higher limit (Silver 50, Gold 50, Platinum 100, Platinum+ 100 and Diamond 200); see this operation's description.",
                 "example": 20,
                 "schema": {
                   "type": "integer"
@@ -2895,6 +3005,28 @@
           "Trading - Real"
         ],
         "x-ratelimit": {
+          "clubLimits": [
+            {
+              "club": "Silver",
+              "limit": 50
+            },
+            {
+              "club": "Gold",
+              "limit": 50
+            },
+            {
+              "club": "Platinum",
+              "limit": 100
+            },
+            {
+              "club": "PlatinumPlus",
+              "limit": 100
+            },
+            {
+              "club": "Diamond",
+              "limit": 200
+            }
+          ],
           "defaultPool": false,
           "limit": 20,
           "shared": true,
@@ -2918,17 +3050,17 @@
     "/api/v1/trading/execution/limit-orders/{orderId}": {
       "delete": {
         "deprecated": true,
-        "description": "Deprecated: This endpoint is marked deprecated in the etoro Public API Swagger. Prefer the current replacement endpoints where available.\n\n**Rate limit:** 20 requests per 60 seconds. This is a **shared quota** — the same budget is consumed by a group of related endpoints, so calling any of them reduces what is left for the others (you cannot call each at the full rate independently). Endpoints sharing this quota:\n- `DELETE /api/v1/trading/execution/market-close-orders/{orderId}`\n- `DELETE /api/v1/trading/execution/market-open-orders/{orderId}`\n- `DELETE /api/v2/trading/execution/orders/{orderId}`\n- `DELETE /api/v3/trading/execution/orders/{orderId}`\n- `POST /api/v1/trading/execution/limit-orders`\n- `POST /api/v1/trading/execution/market-close-orders/positions/{positionId}`\n- `POST /api/v1/trading/execution/market-open-orders/by-amount`\n- `POST /api/v1/trading/execution/market-open-orders/by-units`\n- `POST /api/v2/trading/execution/orders`\n- `POST /api/v3/trading/execution/orders`\n\n---\n\nThis endpoint allows traders to cancel a Market-if-touched order before it is executed. Once canceled, the order will no longer be processed. A 200 response confirms the cancellation request was received, not that the order was cancelled. Confirm with GET /api/v1/trading/info/real/orders/{orderId}, using the orderId you tried to cancel.",
+        "description": "Deprecated: This endpoint is marked deprecated in the etoro Public API Swagger. Prefer the current replacement endpoints where available.\n\n**Rate limit:** 20 requests per 60 seconds. This is a **shared quota** — the same budget is consumed by a group of related endpoints, so calling any of them reduces what is left for the others (you cannot call each at the full rate independently). Endpoints sharing this quota:\n- `DELETE /api/v1/trading/execution/market-close-orders/{orderId}`\n- `DELETE /api/v1/trading/execution/market-open-orders/{orderId}`\n- `DELETE /api/v2/trading/execution/orders/{orderId}`\n- `DELETE /api/v3/trading/execution/orders/{orderId}`\n- `POST /api/v1/trading/execution/limit-orders`\n- `POST /api/v1/trading/execution/market-close-orders/positions/{positionId}`\n- `POST /api/v1/trading/execution/market-open-orders/by-amount`\n- `POST /api/v1/trading/execution/market-open-orders/by-units`\n- `POST /api/v2/trading/execution/orders`\n- `POST /api/v3/trading/execution/orders`\n\n**Higher limits for etoro Club members:** Silver 50, Gold 50, Platinum 100, Platinum+ 100 and Diamond 200 requests per 60 seconds, based on the etoro Club of the user the request is made for.\n\n---\n\nThis endpoint allows traders to cancel a Market-if-touched order before it is executed. Once canceled, the order will no longer be processed. A 200 response confirms the cancellation request was received, not that the order was cancelled. Confirm with GET /api/v1/trading/info/real/orders/{orderId}, using the orderId you tried to cancel.",
         "operationId": "deleteTradingExecutionLimitOrdersByOrderId",
         "parameters": [
           {
             "description": "A unique request identifier.",
-            "example": "13fc1d7e-7ff8-4e93-abd9-041830e39ccd",
+            "example": "c98563cd-3f82-4823-918b-d358ce749f3d",
             "in": "header",
             "name": "x-request-id",
             "required": true,
             "schema": {
-              "example": "13fc1d7e-7ff8-4e93-abd9-041830e39ccd",
+              "example": "c98563cd-3f82-4823-918b-d358ce749f3d",
               "format": "uuid",
               "type": "string"
             }
@@ -2969,7 +3101,7 @@
             "description": "Successfully canceled the Market-if-touched order. The response includes a confirmation token.",
             "headers": {
               "RateLimit-Limit": {
-                "description": "Maximum number of requests allowed per window. This budget is SHARED across 11 endpoints (it is NOT per-endpoint): a request to any endpoint in the group spends the same budget. See this operation's description for the full list of endpoints sharing it.",
+                "description": "Maximum number of requests allowed per window. This budget is SHARED across 11 endpoints (it is NOT per-endpoint): a request to any endpoint in the group spends the same budget. See this operation's description for the full list of endpoints sharing it. etoro Club members get a higher limit (Silver 50, Gold 50, Platinum 100, Platinum+ 100 and Diamond 200); see this operation's description.",
                 "example": 20,
                 "schema": {
                   "type": "integer"
@@ -2997,10 +3129,10 @@
             }
           },
           "429": {
-            "description": "Too Many Requests — the shared rate limit (20 requests / 60s) was exceeded.",
+            "description": "Too Many Requests — the shared rate limit (20 requests / 60s, higher for etoro Club members) was exceeded.",
             "headers": {
               "RateLimit-Limit": {
-                "description": "Maximum number of requests allowed per window. This budget is SHARED across 11 endpoints (it is NOT per-endpoint): a request to any endpoint in the group spends the same budget. See this operation's description for the full list of endpoints sharing it.",
+                "description": "Maximum number of requests allowed per window. This budget is SHARED across 11 endpoints (it is NOT per-endpoint): a request to any endpoint in the group spends the same budget. See this operation's description for the full list of endpoints sharing it. etoro Club members get a higher limit (Silver 50, Gold 50, Platinum 100, Platinum+ 100 and Diamond 200); see this operation's description.",
                 "example": 20,
                 "schema": {
                   "type": "integer"
@@ -3056,6 +3188,28 @@
           "Trading - Real"
         ],
         "x-ratelimit": {
+          "clubLimits": [
+            {
+              "club": "Silver",
+              "limit": 50
+            },
+            {
+              "club": "Gold",
+              "limit": 50
+            },
+            {
+              "club": "Platinum",
+              "limit": 100
+            },
+            {
+              "club": "PlatinumPlus",
+              "limit": 100
+            },
+            {
+              "club": "Diamond",
+              "limit": 200
+            }
+          ],
           "defaultPool": false,
           "limit": 20,
           "shared": true,
@@ -3079,17 +3233,17 @@
     "/api/v1/trading/execution/market-open-orders/by-amount": {
       "post": {
         "deprecated": true,
-        "description": "Deprecated: This endpoint is marked deprecated in the etoro Public API Swagger. Prefer the current replacement endpoints where available.\n\n**Rate limit:** 20 requests per 60 seconds. This is a **shared quota** — the same budget is consumed by a group of related endpoints, so calling any of them reduces what is left for the others (you cannot call each at the full rate independently). Endpoints sharing this quota:\n- `DELETE /api/v1/trading/execution/limit-orders/{orderId}`\n- `DELETE /api/v1/trading/execution/market-close-orders/{orderId}`\n- `DELETE /api/v1/trading/execution/market-open-orders/{orderId}`\n- `DELETE /api/v2/trading/execution/orders/{orderId}`\n- `DELETE /api/v3/trading/execution/orders/{orderId}`\n- `POST /api/v1/trading/execution/limit-orders`\n- `POST /api/v1/trading/execution/market-close-orders/positions/{positionId}`\n- `POST /api/v1/trading/execution/market-open-orders/by-units`\n- `POST /api/v2/trading/execution/orders`\n- `POST /api/v3/trading/execution/orders`\n\n---\n\nThis endpoint allows traders to place a market order to open a position by specifying the investment amount instead of specifying the number of units. The trade will be executed at the market price, and leverage, stop-loss, and take-profit settings can be applied. A 200 response means the order was submitted, not that the position was opened. Confirm the outcome with GET /api/v1/trading/info/real/orders/{orderId}, using the orderID returned under orderForOpen.",
+        "description": "Deprecated: This endpoint is marked deprecated in the etoro Public API Swagger. Prefer the current replacement endpoints where available.\n\n**Rate limit:** 20 requests per 60 seconds. This is a **shared quota** — the same budget is consumed by a group of related endpoints, so calling any of them reduces what is left for the others (you cannot call each at the full rate independently). Endpoints sharing this quota:\n- `DELETE /api/v1/trading/execution/limit-orders/{orderId}`\n- `DELETE /api/v1/trading/execution/market-close-orders/{orderId}`\n- `DELETE /api/v1/trading/execution/market-open-orders/{orderId}`\n- `DELETE /api/v2/trading/execution/orders/{orderId}`\n- `DELETE /api/v3/trading/execution/orders/{orderId}`\n- `POST /api/v1/trading/execution/limit-orders`\n- `POST /api/v1/trading/execution/market-close-orders/positions/{positionId}`\n- `POST /api/v1/trading/execution/market-open-orders/by-units`\n- `POST /api/v2/trading/execution/orders`\n- `POST /api/v3/trading/execution/orders`\n\n**Higher limits for etoro Club members:** Silver 50, Gold 50, Platinum 100, Platinum+ 100 and Diamond 200 requests per 60 seconds, based on the etoro Club of the user the request is made for.\n\n---\n\nThis endpoint allows traders to place a market order to open a position by specifying the investment amount instead of specifying the number of units. The trade will be executed at the market price, and leverage, stop-loss, and take-profit settings can be applied. A 200 response means the order was submitted, not that the position was opened. Confirm the outcome with GET /api/v1/trading/info/real/orders/{orderId}, using the orderID returned under orderForOpen.",
         "operationId": "createTradingExecutionMarketOpenOrdersByAmount",
         "parameters": [
           {
             "description": "A unique request identifier.",
-            "example": "5b6ce66c-10d9-458b-81de-d545631a3b3a",
+            "example": "bfe8de50-623a-40fe-b704-4dbad08dc3dc",
             "in": "header",
             "name": "x-request-id",
             "required": true,
             "schema": {
-              "example": "5b6ce66c-10d9-458b-81de-d545631a3b3a",
+              "example": "bfe8de50-623a-40fe-b704-4dbad08dc3dc",
               "format": "uuid",
               "type": "string"
             }
@@ -3264,7 +3418,7 @@
             "description": "Successfully opened a market order.",
             "headers": {
               "RateLimit-Limit": {
-                "description": "Maximum number of requests allowed per window. This budget is SHARED across 11 endpoints (it is NOT per-endpoint): a request to any endpoint in the group spends the same budget. See this operation's description for the full list of endpoints sharing it.",
+                "description": "Maximum number of requests allowed per window. This budget is SHARED across 11 endpoints (it is NOT per-endpoint): a request to any endpoint in the group spends the same budget. See this operation's description for the full list of endpoints sharing it. etoro Club members get a higher limit (Silver 50, Gold 50, Platinum 100, Platinum+ 100 and Diamond 200); see this operation's description.",
                 "example": 20,
                 "schema": {
                   "type": "integer"
@@ -3292,10 +3446,10 @@
             }
           },
           "429": {
-            "description": "Too Many Requests — the shared rate limit (20 requests / 60s) was exceeded.",
+            "description": "Too Many Requests — the shared rate limit (20 requests / 60s, higher for etoro Club members) was exceeded.",
             "headers": {
               "RateLimit-Limit": {
-                "description": "Maximum number of requests allowed per window. This budget is SHARED across 11 endpoints (it is NOT per-endpoint): a request to any endpoint in the group spends the same budget. See this operation's description for the full list of endpoints sharing it.",
+                "description": "Maximum number of requests allowed per window. This budget is SHARED across 11 endpoints (it is NOT per-endpoint): a request to any endpoint in the group spends the same budget. See this operation's description for the full list of endpoints sharing it. etoro Club members get a higher limit (Silver 50, Gold 50, Platinum 100, Platinum+ 100 and Diamond 200); see this operation's description.",
                 "example": 20,
                 "schema": {
                   "type": "integer"
@@ -3351,6 +3505,28 @@
           "Trading - Real"
         ],
         "x-ratelimit": {
+          "clubLimits": [
+            {
+              "club": "Silver",
+              "limit": 50
+            },
+            {
+              "club": "Gold",
+              "limit": 50
+            },
+            {
+              "club": "Platinum",
+              "limit": 100
+            },
+            {
+              "club": "PlatinumPlus",
+              "limit": 100
+            },
+            {
+              "club": "Diamond",
+              "limit": 200
+            }
+          ],
           "defaultPool": false,
           "limit": 20,
           "shared": true,
@@ -3374,17 +3550,17 @@
     "/api/v1/trading/execution/market-open-orders/by-units": {
       "post": {
         "deprecated": true,
-        "description": "Deprecated: This endpoint is marked deprecated in the etoro Public API Swagger. Prefer the current replacement endpoints where available.\n\n**Rate limit:** 20 requests per 60 seconds. This is a **shared quota** — the same budget is consumed by a group of related endpoints, so calling any of them reduces what is left for the others (you cannot call each at the full rate independently). Endpoints sharing this quota:\n- `DELETE /api/v1/trading/execution/limit-orders/{orderId}`\n- `DELETE /api/v1/trading/execution/market-close-orders/{orderId}`\n- `DELETE /api/v1/trading/execution/market-open-orders/{orderId}`\n- `DELETE /api/v2/trading/execution/orders/{orderId}`\n- `DELETE /api/v3/trading/execution/orders/{orderId}`\n- `POST /api/v1/trading/execution/limit-orders`\n- `POST /api/v1/trading/execution/market-close-orders/positions/{positionId}`\n- `POST /api/v1/trading/execution/market-open-orders/by-amount`\n- `POST /api/v2/trading/execution/orders`\n- `POST /api/v3/trading/execution/orders`\n\n---\n\nThis endpoint allows traders to place a market order to open a position by specifying the number of units (rather than an amount in cash). The trade is executed at the current market price, and optional settings like leverage, stop-loss, and take-profit can be applied. A 200 response means the order was submitted, not that the position was opened. Confirm the outcome with GET /api/v1/trading/info/real/orders/{orderId}, using the orderID returned under orderForOpen.",
+        "description": "Deprecated: This endpoint is marked deprecated in the etoro Public API Swagger. Prefer the current replacement endpoints where available.\n\n**Rate limit:** 20 requests per 60 seconds. This is a **shared quota** — the same budget is consumed by a group of related endpoints, so calling any of them reduces what is left for the others (you cannot call each at the full rate independently). Endpoints sharing this quota:\n- `DELETE /api/v1/trading/execution/limit-orders/{orderId}`\n- `DELETE /api/v1/trading/execution/market-close-orders/{orderId}`\n- `DELETE /api/v1/trading/execution/market-open-orders/{orderId}`\n- `DELETE /api/v2/trading/execution/orders/{orderId}`\n- `DELETE /api/v3/trading/execution/orders/{orderId}`\n- `POST /api/v1/trading/execution/limit-orders`\n- `POST /api/v1/trading/execution/market-close-orders/positions/{positionId}`\n- `POST /api/v1/trading/execution/market-open-orders/by-amount`\n- `POST /api/v2/trading/execution/orders`\n- `POST /api/v3/trading/execution/orders`\n\n**Higher limits for etoro Club members:** Silver 50, Gold 50, Platinum 100, Platinum+ 100 and Diamond 200 requests per 60 seconds, based on the etoro Club of the user the request is made for.\n\n---\n\nThis endpoint allows traders to place a market order to open a position by specifying the number of units (rather than an amount in cash). The trade is executed at the current market price, and optional settings like leverage, stop-loss, and take-profit can be applied. A 200 response means the order was submitted, not that the position was opened. Confirm the outcome with GET /api/v1/trading/info/real/orders/{orderId}, using the orderID returned under orderForOpen.",
         "operationId": "createTradingExecutionMarketOpenOrdersByUnits",
         "parameters": [
           {
             "description": "A unique request identifier.",
-            "example": "3a236b4d-bb60-4734-9d6b-c26d0da0b04b",
+            "example": "cfe02d74-b242-4946-97c2-767eec967a7e",
             "in": "header",
             "name": "x-request-id",
             "required": true,
             "schema": {
-              "example": "3a236b4d-bb60-4734-9d6b-c26d0da0b04b",
+              "example": "cfe02d74-b242-4946-97c2-767eec967a7e",
               "format": "uuid",
               "type": "string"
             }
@@ -3570,7 +3746,7 @@
             "description": "Successfully opened a market order.",
             "headers": {
               "RateLimit-Limit": {
-                "description": "Maximum number of requests allowed per window. This budget is SHARED across 11 endpoints (it is NOT per-endpoint): a request to any endpoint in the group spends the same budget. See this operation's description for the full list of endpoints sharing it.",
+                "description": "Maximum number of requests allowed per window. This budget is SHARED across 11 endpoints (it is NOT per-endpoint): a request to any endpoint in the group spends the same budget. See this operation's description for the full list of endpoints sharing it. etoro Club members get a higher limit (Silver 50, Gold 50, Platinum 100, Platinum+ 100 and Diamond 200); see this operation's description.",
                 "example": 20,
                 "schema": {
                   "type": "integer"
@@ -3598,10 +3774,10 @@
             }
           },
           "429": {
-            "description": "Too Many Requests — the shared rate limit (20 requests / 60s) was exceeded.",
+            "description": "Too Many Requests — the shared rate limit (20 requests / 60s, higher for etoro Club members) was exceeded.",
             "headers": {
               "RateLimit-Limit": {
-                "description": "Maximum number of requests allowed per window. This budget is SHARED across 11 endpoints (it is NOT per-endpoint): a request to any endpoint in the group spends the same budget. See this operation's description for the full list of endpoints sharing it.",
+                "description": "Maximum number of requests allowed per window. This budget is SHARED across 11 endpoints (it is NOT per-endpoint): a request to any endpoint in the group spends the same budget. See this operation's description for the full list of endpoints sharing it. etoro Club members get a higher limit (Silver 50, Gold 50, Platinum 100, Platinum+ 100 and Diamond 200); see this operation's description.",
                 "example": 20,
                 "schema": {
                   "type": "integer"
@@ -3657,6 +3833,28 @@
           "Trading - Real"
         ],
         "x-ratelimit": {
+          "clubLimits": [
+            {
+              "club": "Silver",
+              "limit": 50
+            },
+            {
+              "club": "Gold",
+              "limit": 50
+            },
+            {
+              "club": "Platinum",
+              "limit": 100
+            },
+            {
+              "club": "PlatinumPlus",
+              "limit": 100
+            },
+            {
+              "club": "Diamond",
+              "limit": 200
+            }
+          ],
           "defaultPool": false,
           "limit": 20,
           "shared": true,
@@ -3680,17 +3878,17 @@
     "/api/v1/trading/execution/market-open-orders/{orderId}": {
       "delete": {
         "deprecated": true,
-        "description": "Deprecated: This endpoint is marked deprecated in the etoro Public API Swagger. Prefer the current replacement endpoints where available.\n\n**Rate limit:** 20 requests per 60 seconds. This is a **shared quota** — the same budget is consumed by a group of related endpoints, so calling any of them reduces what is left for the others (you cannot call each at the full rate independently). Endpoints sharing this quota:\n- `DELETE /api/v1/trading/execution/limit-orders/{orderId}`\n- `DELETE /api/v1/trading/execution/market-close-orders/{orderId}`\n- `DELETE /api/v2/trading/execution/orders/{orderId}`\n- `DELETE /api/v3/trading/execution/orders/{orderId}`\n- `POST /api/v1/trading/execution/limit-orders`\n- `POST /api/v1/trading/execution/market-close-orders/positions/{positionId}`\n- `POST /api/v1/trading/execution/market-open-orders/by-amount`\n- `POST /api/v1/trading/execution/market-open-orders/by-units`\n- `POST /api/v2/trading/execution/orders`\n- `POST /api/v3/trading/execution/orders`\n\n---\n\nThis endpoint allows traders to cancel a market order for open before execution. If the order has already been processed, cancellation will not be possible. A 200 response confirms the cancellation request was received, not that the order was cancelled - it may already have been executed. Confirm with GET /api/v1/trading/info/real/orders/{orderId}, using the orderId you tried to cancel.",
+        "description": "Deprecated: This endpoint is marked deprecated in the etoro Public API Swagger. Prefer the current replacement endpoints where available.\n\n**Rate limit:** 20 requests per 60 seconds. This is a **shared quota** — the same budget is consumed by a group of related endpoints, so calling any of them reduces what is left for the others (you cannot call each at the full rate independently). Endpoints sharing this quota:\n- `DELETE /api/v1/trading/execution/limit-orders/{orderId}`\n- `DELETE /api/v1/trading/execution/market-close-orders/{orderId}`\n- `DELETE /api/v2/trading/execution/orders/{orderId}`\n- `DELETE /api/v3/trading/execution/orders/{orderId}`\n- `POST /api/v1/trading/execution/limit-orders`\n- `POST /api/v1/trading/execution/market-close-orders/positions/{positionId}`\n- `POST /api/v1/trading/execution/market-open-orders/by-amount`\n- `POST /api/v1/trading/execution/market-open-orders/by-units`\n- `POST /api/v2/trading/execution/orders`\n- `POST /api/v3/trading/execution/orders`\n\n**Higher limits for etoro Club members:** Silver 50, Gold 50, Platinum 100, Platinum+ 100 and Diamond 200 requests per 60 seconds, based on the etoro Club of the user the request is made for.\n\n---\n\nThis endpoint allows traders to cancel a market order for open before execution. If the order has already been processed, cancellation will not be possible. A 200 response confirms the cancellation request was received, not that the order was cancelled - it may already have been executed. Confirm with GET /api/v1/trading/info/real/orders/{orderId}, using the orderId you tried to cancel.",
         "operationId": "deleteTradingExecutionMarketOpenOrdersByOrderId",
         "parameters": [
           {
             "description": "A unique request identifier.",
-            "example": "85fcdb45-66de-4e37-b6f0-3296977d16c6",
+            "example": "8a64890e-4cc5-459b-aeea-7288b266c933",
             "in": "header",
             "name": "x-request-id",
             "required": true,
             "schema": {
-              "example": "85fcdb45-66de-4e37-b6f0-3296977d16c6",
+              "example": "8a64890e-4cc5-459b-aeea-7288b266c933",
               "format": "uuid",
               "type": "string"
             }
@@ -3731,7 +3929,7 @@
             "description": "Successfully canceled the pending market order. The response includes a confirmation token.",
             "headers": {
               "RateLimit-Limit": {
-                "description": "Maximum number of requests allowed per window. This budget is SHARED across 11 endpoints (it is NOT per-endpoint): a request to any endpoint in the group spends the same budget. See this operation's description for the full list of endpoints sharing it.",
+                "description": "Maximum number of requests allowed per window. This budget is SHARED across 11 endpoints (it is NOT per-endpoint): a request to any endpoint in the group spends the same budget. See this operation's description for the full list of endpoints sharing it. etoro Club members get a higher limit (Silver 50, Gold 50, Platinum 100, Platinum+ 100 and Diamond 200); see this operation's description.",
                 "example": 20,
                 "schema": {
                   "type": "integer"
@@ -3759,10 +3957,10 @@
             }
           },
           "429": {
-            "description": "Too Many Requests — the shared rate limit (20 requests / 60s) was exceeded.",
+            "description": "Too Many Requests — the shared rate limit (20 requests / 60s, higher for etoro Club members) was exceeded.",
             "headers": {
               "RateLimit-Limit": {
-                "description": "Maximum number of requests allowed per window. This budget is SHARED across 11 endpoints (it is NOT per-endpoint): a request to any endpoint in the group spends the same budget. See this operation's description for the full list of endpoints sharing it.",
+                "description": "Maximum number of requests allowed per window. This budget is SHARED across 11 endpoints (it is NOT per-endpoint): a request to any endpoint in the group spends the same budget. See this operation's description for the full list of endpoints sharing it. etoro Club members get a higher limit (Silver 50, Gold 50, Platinum 100, Platinum+ 100 and Diamond 200); see this operation's description.",
                 "example": 20,
                 "schema": {
                   "type": "integer"
@@ -3818,6 +4016,28 @@
           "Trading - Real"
         ],
         "x-ratelimit": {
+          "clubLimits": [
+            {
+              "club": "Silver",
+              "limit": 50
+            },
+            {
+              "club": "Gold",
+              "limit": 50
+            },
+            {
+              "club": "Platinum",
+              "limit": 100
+            },
+            {
+              "club": "PlatinumPlus",
+              "limit": 100
+            },
+            {
+              "club": "Diamond",
+              "limit": 200
+            }
+          ],
           "defaultPool": false,
           "limit": 20,
           "shared": true,
@@ -3846,12 +4066,12 @@
         "parameters": [
           {
             "description": "A unique request identifier.",
-            "example": "99f00371-84a1-44bb-8836-e38aae29cfaf",
+            "example": "54a2912c-7262-4a24-9c37-7a4f4033902c",
             "in": "header",
             "name": "x-request-id",
             "required": true,
             "schema": {
-              "example": "99f00371-84a1-44bb-8836-e38aae29cfaf",
+              "example": "54a2912c-7262-4a24-9c37-7a4f4033902c",
               "format": "uuid",
               "type": "string"
             }
@@ -4025,12 +4245,12 @@
         "parameters": [
           {
             "description": "A unique request identifier.",
-            "example": "5a30bbbe-4b9a-4c88-977d-fb1aff5f2fb4",
+            "example": "794197f1-82ef-48a0-913e-0e0ac53f451c",
             "in": "header",
             "name": "x-request-id",
             "required": true,
             "schema": {
-              "example": "5a30bbbe-4b9a-4c88-977d-fb1aff5f2fb4",
+              "example": "794197f1-82ef-48a0-913e-0e0ac53f451c",
               "format": "uuid",
               "type": "string"
             }

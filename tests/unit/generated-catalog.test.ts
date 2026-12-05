@@ -27,15 +27,15 @@ describe("generated OpenAPI and tool catalogs", () => {
       .sort();
     const source = sourceIdentities();
     expect(generated).toEqual(source);
-    expect(new Set(manifest.operations.map((operation) => operation.operationId)).size).toBe(159);
+    expect(new Set(manifest.operations.map((operation) => operation.operationId)).size).toBe(151);
     expect(Math.max(...manifest.operations.map((operation) => operation.operationId.length))).toBe(
       87,
     );
   });
 
   it("preserves the complete toolset and safety baseline", () => {
-    expect(catalog.toolsets).toHaveLength(26);
-    expect(catalog.operations).toHaveLength(159);
+    expect(catalog.toolsets).toHaveLength(24);
+    expect(catalog.operations).toHaveLength(151);
     expect(catalog.operations.filter((operation) => operation.deprecated)).toHaveLength(15);
     expect(catalog.operations.filter((operation) => operation.sourceDeprecated)).toHaveLength(3);
     expect(catalog.warnings).toEqual([]);

@@ -3,20 +3,14 @@ import type { ToolCatalog } from "../catalog/types.js";
 
 const catalog = {
   "schemaVersion": 1,
-  "sourceVersion": "v1.427.0",
-  "sourceCanonicalSha256": "772583956fb6b574ffff4b054045b55450f1f84a26d8156f2b62fa42b439b654",
+  "sourceVersion": "v1.441.0",
+  "sourceCanonicalSha256": "dc8fafd4f2a10362837d5b05e60b4d879d5c80378d03d1f5fcc152c693d21798",
   "toolsets": [
     {
       "id": "agent-portfolios",
       "sourceTag": "Agent Portfolios",
       "currentOperations": 7,
       "legacyOperations": 3
-    },
-    {
-      "id": "app-data",
-      "sourceTag": "App Data",
-      "currentOperations": 1,
-      "legacyOperations": 0
     },
     {
       "id": "balances",
@@ -46,12 +40,6 @@ const catalog = {
       "id": "copy-trading-demo",
       "sourceTag": "Copy Trading - Demo",
       "currentOperations": 5,
-      "legacyOperations": 0
-    },
-    {
-      "id": "data",
-      "sourceTag": "Data",
-      "currentOperations": 7,
       "legacyOperations": 0
     },
     {
@@ -189,7 +177,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "b32d0659-7e54-4c63-b7dd-853b5f955da4"
+              "65e00c02-ca46-41cd-8cbc-2fb9507bb4e7"
             ],
             "format": "uuid",
             "type": "string"
@@ -480,7 +468,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "b32d0659-7e54-4c63-b7dd-853b5f955da4"
+                  "65e00c02-ca46-41cd-8cbc-2fb9507bb4e7"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -574,7 +562,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "0a774fb8-9096-4321-8806-72ababb6b5ef"
+              "8bd4c221-c00f-46aa-bac6-5749e58a8e6d"
             ],
             "format": "uuid",
             "type": "string"
@@ -865,7 +853,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "0a774fb8-9096-4321-8806-72ababb6b5ef"
+                  "8bd4c221-c00f-46aa-bac6-5749e58a8e6d"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -959,7 +947,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "a65212cf-3159-4efd-8eb5-bce15adb566b"
+              "d3d5d557-06aa-449e-93bc-91e1e5b57ba2"
             ],
             "format": "uuid",
             "type": "string"
@@ -1294,7 +1282,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "a65212cf-3159-4efd-8eb5-bce15adb566b"
+                  "d3d5d557-06aa-449e-93bc-91e1e5b57ba2"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -1350,7 +1338,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "e475398c-bcb7-48f9-bfef-340edbaab2f5"
+              "bb68e5fa-22e0-40cd-bb1b-2add33bcbb66"
             ],
             "format": "uuid",
             "type": "string"
@@ -1685,7 +1673,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "e475398c-bcb7-48f9-bfef-340edbaab2f5"
+                  "bb68e5fa-22e0-40cd-bb1b-2add33bcbb66"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -1741,7 +1729,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "891f1d00-6c70-47f4-957c-3d225ef5f54c"
+              "cb346b75-775b-4157-b751-b6fcfc85fef4"
             ],
             "format": "uuid",
             "type": "string"
@@ -1969,7 +1957,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "891f1d00-6c70-47f4-957c-3d225ef5f54c"
+                  "cb346b75-775b-4157-b751-b6fcfc85fef4"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -2073,7 +2061,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "a12789f6-0c2f-4405-a710-f530040c333d"
+              "b5d2bb54-0d73-41c2-8702-e51ae7465c9b"
             ],
             "format": "uuid",
             "type": "string"
@@ -2301,7 +2289,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "a12789f6-0c2f-4405-a710-f530040c333d"
+                  "b5d2bb54-0d73-41c2-8702-e51ae7465c9b"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -2405,7 +2393,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "6028b56d-3ed6-4a12-a7b9-09cdfb01cdfd"
+              "14339b0d-9e3a-47a6-90f1-96528aab3716"
             ],
             "format": "uuid",
             "type": "string"
@@ -2738,7 +2726,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "6028b56d-3ed6-4a12-a7b9-09cdfb01cdfd"
+                  "14339b0d-9e3a-47a6-90f1-96528aab3716"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -2887,7 +2875,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "1cdf3cd0-f3bd-44fe-9b63-d23b15cd6a8b"
+              "dde5cc6a-2de8-4abb-92af-4a00aab329d0"
             ],
             "format": "uuid",
             "type": "string"
@@ -3180,7 +3168,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "1cdf3cd0-f3bd-44fe-9b63-d23b15cd6a8b"
+                  "dde5cc6a-2de8-4abb-92af-4a00aab329d0"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -3307,7 +3295,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "11afead8-d285-4246-97e4-07e637953812"
+              "7ccd9154-744b-493d-9e9e-f65c46f555da"
             ],
             "format": "uuid",
             "type": "string"
@@ -3616,7 +3604,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "11afead8-d285-4246-97e4-07e637953812"
+                  "7ccd9154-744b-493d-9e9e-f65c46f555da"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -3727,7 +3715,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "e621584f-5647-46a0-ba4d-d2cf3fd3e8b2"
+              "980bba20-ff92-4e49-92e4-fa2e0d826a8c"
             ],
             "format": "uuid",
             "type": "string"
@@ -4054,7 +4042,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "e621584f-5647-46a0-ba4d-d2cf3fd3e8b2"
+                  "980bba20-ff92-4e49-92e4-fa2e0d826a8c"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -4187,7 +4175,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "8186a79b-b5cb-45d8-9307-6d10a231d37c"
+              "49c9be9c-2a20-4b75-821e-bff8af11737b"
             ],
             "format": "uuid",
             "type": "string"
@@ -4468,7 +4456,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "8186a79b-b5cb-45d8-9307-6d10a231d37c"
+                  "49c9be9c-2a20-4b75-821e-bff8af11737b"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -4608,7 +4596,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "6682bc58-f7c1-45f4-a55e-8ea7f365534d"
+              "b74f7384-b6ad-443d-9399-ad42009d652b"
             ],
             "format": "uuid",
             "type": "string"
@@ -4688,7 +4676,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "6682bc58-f7c1-45f4-a55e-8ea7f365534d"
+                  "b74f7384-b6ad-443d-9399-ad42009d652b"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -4745,7 +4733,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "43eed68e-df4a-40d0-9e65-be6bf18f14d8"
+              "2825f617-6b8c-4edb-89ff-ba5d6f2b952f"
             ],
             "format": "uuid",
             "type": "string"
@@ -4916,7 +4904,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "43eed68e-df4a-40d0-9e65-be6bf18f14d8"
+                  "2825f617-6b8c-4edb-89ff-ba5d6f2b952f"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -5011,7 +4999,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "283b58e5-464f-4421-80ac-775e0bfb79f6"
+              "9bb01847-73b3-4a31-aedb-00960473f4d8"
             ],
             "format": "uuid",
             "type": "string"
@@ -5292,7 +5280,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "283b58e5-464f-4421-80ac-775e0bfb79f6"
+                  "9bb01847-73b3-4a31-aedb-00960473f4d8"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -5392,7 +5380,7 @@ const catalog = {
         "Trading - Demo"
       ],
       "summary": "Place demo limit order (market-if-touched)",
-      "description": "**Rate limit:** 20 requests per 60 seconds. This is a **shared quota** — the same budget is consumed by a group of related endpoints, so calling any of them reduces what is left for the others (you cannot call each at the full rate independently). Endpoints sharing this quota:\n- `DELETE /api/v1/trading/execution/demo/limit-orders/{orderId}`\n- `DELETE /api/v1/trading/execution/demo/market-close-orders/{orderId}`\n- `DELETE /api/v1/trading/execution/demo/market-open-orders/{orderId}`\n- `DELETE /api/v2/trading/execution/demo/orders/{orderId}`\n- `DELETE /api/v3/trading/execution/demo/orders/{orderId}`\n- `POST /api/v1/trading/execution/demo/market-close-orders/positions/{positionId}`\n- `POST /api/v1/trading/execution/demo/market-open-orders/by-amount`\n- `POST /api/v1/trading/execution/demo/market-open-orders/by-units`\n- `POST /api/v2/trading/execution/demo/orders`\n- `POST /api/v3/trading/execution/demo/orders`\n\n---\n\nA Market-if-touched order is an order to open a new long or short position when a specific price or better appears in the Market. The price threshold is used to trigger a Market Order. This endpoint allows traders to set up Market-if-touched orders with parameters like leverage, stop-loss, and take-profit settings. A 200 response means the order was submitted successfully, not that it was created successfully, triggered, or executed: a market-if-touched order rests until the threshold rate is reached. Confirm the outcome with GET /api/v1/trading/info/demo/orders/{orderId}, using the returned orderId.",
+      "description": "**Rate limit:** 20 requests per 60 seconds. This is a **shared quota** — the same budget is consumed by a group of related endpoints, so calling any of them reduces what is left for the others (you cannot call each at the full rate independently). Endpoints sharing this quota:\n- `DELETE /api/v1/trading/execution/demo/limit-orders/{orderId}`\n- `DELETE /api/v1/trading/execution/demo/market-close-orders/{orderId}`\n- `DELETE /api/v1/trading/execution/demo/market-open-orders/{orderId}`\n- `DELETE /api/v2/trading/execution/demo/orders/{orderId}`\n- `DELETE /api/v3/trading/execution/demo/orders/{orderId}`\n- `POST /api/v1/trading/execution/demo/market-close-orders/positions/{positionId}`\n- `POST /api/v1/trading/execution/demo/market-open-orders/by-amount`\n- `POST /api/v1/trading/execution/demo/market-open-orders/by-units`\n- `POST /api/v2/trading/execution/demo/orders`\n- `POST /api/v3/trading/execution/demo/orders`\n\n**Higher limits for eToro Club members:** Silver 50, Gold 50, Platinum 100, Platinum+ 100 and Diamond 200 requests per 60 seconds, based on the eToro Club of the user the request is made for.\n\n---\n\nA Market-if-touched order is an order to open a new long or short position when a specific price or better appears in the Market. The price threshold is used to trigger a Market Order. This endpoint allows traders to set up Market-if-touched orders with parameters like leverage, stop-loss, and take-profit settings. A 200 response means the order was submitted successfully, not that it was created successfully, triggered, or executed: a market-if-touched order rests until the threshold rate is reached. Confirm the outcome with GET /api/v1/trading/info/demo/orders/{orderId}, using the returned orderId.",
       "sourceDeprecated": false,
       "readOnlyExtension": false,
       "realMoneyExtension": false,
@@ -5409,7 +5397,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "8e495dfa-7137-4c73-b312-e11c7e9a8471"
+              "aeaf2c6f-50ce-4349-adcd-b45462b7cc26"
             ],
             "format": "uuid",
             "type": "string"
@@ -5533,7 +5521,7 @@ const catalog = {
         },
         {
           "status": "429",
-          "description": "Too Many Requests — the shared rate limit (20 requests / 60s) was exceeded.",
+          "description": "Too Many Requests — the shared rate limit (20 requests / 60s, higher for eToro Club members) was exceeded.",
           "mediaType": null,
           "schema": null
         }
@@ -5582,7 +5570,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "8e495dfa-7137-4c73-b312-e11c7e9a8471"
+                  "aeaf2c6f-50ce-4349-adcd-b45462b7cc26"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -5688,7 +5676,7 @@ const catalog = {
           "etoro-public:trade.demo:write"
         ]
       ],
-      "descriptionForTool": "Place demo limit order (market-if-touched)\n\nPOST /api/v1/trading/execution/demo/limit-orders\n\n**Rate limit:** 20 requests per 60 seconds. This is a **shared quota** — the same budget is consumed by a group of related endpoints, so calling any of them reduces what is left for the others (you cannot call each at the full rate independently). Endpoints sharing this quota:\n- `DELETE /api/v1/trading/execution/demo/limit-orders/{orderId}`\n- `DELETE /api/v1/trading/execution/demo/market-close-orders/{orderId}`\n- `DELETE /api/v1/trading/execution/demo/market-open-orders/{orderId}`\n- `DELETE /api/v2/trading/execution/demo/orders/{orderId}`\n- `DELETE /api/v3/trading/execution/demo/orders/{orderId}`\n- `POST /api/v1/trading/execution/demo/market-close-orders/positions/{positionId}`\n- `POST /api/v1/trading/execution/demo/market-open-orders/by-amount`\n- `POST /api/v1/trading/execution/demo/market-open-orders/by-units`\n- `POST /api/v2/trading/execution/demo/orders`\n- `POST /api/v3/trading/execution/demo/orders`\n\n---\n\nA Market-if-touched order is an order to open a new long or short position when a specific price or better appears in the Market. The price threshold is used to trigger a Market Order. This endpoint allows traders to set up Market-if-touched orders with parameters like leverage, stop-loss, and take-profit settings. A 200 response means the order was submitted successfully, not that it was created successfully, triggered, or executed: a market-if-touched order rests until the threshold rate is reached. Confirm the outcome with GET /api/v1/trading/info/demo/orders/{orderId}, using the returned orderId.\n\nToolset source tag: Trading - Demo.\n\nLEGACY operation. Enable legacy tools explicitly.\n\nDemo operation: changes virtual/demo state only; it is not a real-money trade.\n\nOAuth scope alternatives (any one listed alternative): etoro-public:demo:write OR etoro-public:trade.demo:write.\n\nRate limit: 20 requests per 60 seconds in a shared pool.\n\nx-request-id is generated when omitted. Reuse the returned request ID when checking an ambiguous outcome; non-idempotent mutations are not automatically retried.",
+      "descriptionForTool": "Place demo limit order (market-if-touched)\n\nPOST /api/v1/trading/execution/demo/limit-orders\n\n**Rate limit:** 20 requests per 60 seconds. This is a **shared quota** — the same budget is consumed by a group of related endpoints, so calling any of them reduces what is left for the others (you cannot call each at the full rate independently). Endpoints sharing this quota:\n- `DELETE /api/v1/trading/execution/demo/limit-orders/{orderId}`\n- `DELETE /api/v1/trading/execution/demo/market-close-orders/{orderId}`\n- `DELETE /api/v1/trading/execution/demo/market-open-orders/{orderId}`\n- `DELETE /api/v2/trading/execution/demo/orders/{orderId}`\n- `DELETE /api/v3/trading/execution/demo/orders/{orderId}`\n- `POST /api/v1/trading/execution/demo/market-close-orders/positions/{positionId}`\n- `POST /api/v1/trading/execution/demo/market-open-orders/by-amount`\n- `POST /api/v1/trading/execution/demo/market-open-orders/by-units`\n- `POST /api/v2/trading/execution/demo/orders`\n- `POST /api/v3/trading/execution/demo/orders`\n\n**Higher limits for eToro Club members:** Silver 50, Gold 50, Platinum 100, Platinum+ 100 and Diamond 200 requests per 60 seconds, based on the eToro Club of the user the request is made for.\n\n---\n\nA Market-if-touched order is an order to open a new long or short position when a specific price or better appears in the Market. The price threshold is used to trigger a Market Order. This endpoint allows traders to set up Market-if-touched orders with parameters like leverage, stop-loss, and take-profit settings. A 200 response means the order was submitted successfully, not that it was created successfully, triggered, or executed: a market-if-touched order rests until the threshold rate is reached. Confirm the outcome with GET /api/v1/trading/info/demo/orders/{orderId}, using the returned orderId.\n\nToolset source tag: Trading - Demo.\n\nLEGACY operation. Enable legacy tools explicitly.\n\nDemo operation: changes virtual/demo state only; it is not a real-money trade.\n\nOAuth scope alternatives (any one listed alternative): etoro-public:demo:write OR etoro-public:trade.demo:write.\n\nRate limit: 20 requests per 60 seconds in a shared pool.\n\nx-request-id is generated when omitted. Reuse the returned request ID when checking an ambiguous outcome; non-idempotent mutations are not automatically retried.",
       "annotations": {
         "title": "Place demo limit order (market-if-touched)",
         "readOnlyHint": false,
@@ -5705,7 +5693,7 @@ const catalog = {
         "Trading - Demo"
       ],
       "summary": "Close demo position by units",
-      "description": "**Rate limit:** 20 requests per 60 seconds. This is a **shared quota** — the same budget is consumed by a group of related endpoints, so calling any of them reduces what is left for the others (you cannot call each at the full rate independently). Endpoints sharing this quota:\n- `DELETE /api/v1/trading/execution/demo/limit-orders/{orderId}`\n- `DELETE /api/v1/trading/execution/demo/market-close-orders/{orderId}`\n- `DELETE /api/v1/trading/execution/demo/market-open-orders/{orderId}`\n- `DELETE /api/v2/trading/execution/demo/orders/{orderId}`\n- `DELETE /api/v3/trading/execution/demo/orders/{orderId}`\n- `POST /api/v1/trading/execution/demo/limit-orders`\n- `POST /api/v1/trading/execution/demo/market-open-orders/by-amount`\n- `POST /api/v1/trading/execution/demo/market-open-orders/by-units`\n- `POST /api/v2/trading/execution/demo/orders`\n- `POST /api/v3/trading/execution/demo/orders`\n\n---\n\nThis endpoint allows traders to close an entire position or a portion of it at the current market rate. If `UnitsToDeduct` is provided, only the specified portion will be closed. If `UnitsToDeduct` is omitted or set to null, the full position will be closed. A 200 response means the close order was submitted, not that the position was closed. Confirm the outcome with GET /api/v1/trading/info/demo/close-orders/{orderId}, using the orderID returned under orderForClose.",
+      "description": "**Rate limit:** 20 requests per 60 seconds. This is a **shared quota** — the same budget is consumed by a group of related endpoints, so calling any of them reduces what is left for the others (you cannot call each at the full rate independently). Endpoints sharing this quota:\n- `DELETE /api/v1/trading/execution/demo/limit-orders/{orderId}`\n- `DELETE /api/v1/trading/execution/demo/market-close-orders/{orderId}`\n- `DELETE /api/v1/trading/execution/demo/market-open-orders/{orderId}`\n- `DELETE /api/v2/trading/execution/demo/orders/{orderId}`\n- `DELETE /api/v3/trading/execution/demo/orders/{orderId}`\n- `POST /api/v1/trading/execution/demo/limit-orders`\n- `POST /api/v1/trading/execution/demo/market-open-orders/by-amount`\n- `POST /api/v1/trading/execution/demo/market-open-orders/by-units`\n- `POST /api/v2/trading/execution/demo/orders`\n- `POST /api/v3/trading/execution/demo/orders`\n\n**Higher limits for eToro Club members:** Silver 50, Gold 50, Platinum 100, Platinum+ 100 and Diamond 200 requests per 60 seconds, based on the eToro Club of the user the request is made for.\n\n---\n\nThis endpoint allows traders to close an entire position or a portion of it at the current market rate. If `UnitsToDeduct` is provided, only the specified portion will be closed. If `UnitsToDeduct` is omitted or set to null, the full position will be closed. A 200 response means the close order was submitted, not that the position was closed. Confirm the outcome with GET /api/v1/trading/info/demo/close-orders/{orderId}, using the orderID returned under orderForClose.",
       "sourceDeprecated": false,
       "readOnlyExtension": false,
       "realMoneyExtension": false,
@@ -5722,7 +5710,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "007da953-7443-4042-8335-bf99582d1888"
+              "30dd1326-08d7-4b67-93d5-65ab8619ad75"
             ],
             "format": "uuid",
             "type": "string"
@@ -5833,7 +5821,7 @@ const catalog = {
         },
         {
           "status": "429",
-          "description": "Too Many Requests — the shared rate limit (20 requests / 60s) was exceeded.",
+          "description": "Too Many Requests — the shared rate limit (20 requests / 60s, higher for eToro Club members) was exceeded.",
           "mediaType": null,
           "schema": null
         }
@@ -5895,7 +5883,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "007da953-7443-4042-8335-bf99582d1888"
+                  "30dd1326-08d7-4b67-93d5-65ab8619ad75"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -5941,7 +5929,7 @@ const catalog = {
           "etoro-public:trade.demo:write"
         ]
       ],
-      "descriptionForTool": "Close demo position by units\n\nPOST /api/v1/trading/execution/demo/market-close-orders/positions/{positionId}\n\n**Rate limit:** 20 requests per 60 seconds. This is a **shared quota** — the same budget is consumed by a group of related endpoints, so calling any of them reduces what is left for the others (you cannot call each at the full rate independently). Endpoints sharing this quota:\n- `DELETE /api/v1/trading/execution/demo/limit-orders/{orderId}`\n- `DELETE /api/v1/trading/execution/demo/market-close-orders/{orderId}`\n- `DELETE /api/v1/trading/execution/demo/market-open-orders/{orderId}`\n- `DELETE /api/v2/trading/execution/demo/orders/{orderId}`\n- `DELETE /api/v3/trading/execution/demo/orders/{orderId}`\n- `POST /api/v1/trading/execution/demo/limit-orders`\n- `POST /api/v1/trading/execution/demo/market-open-orders/by-amount`\n- `POST /api/v1/trading/execution/demo/market-open-orders/by-units`\n- `POST /api/v2/trading/execution/demo/orders`\n- `POST /api/v3/trading/execution/demo/orders`\n\n---\n\nThis endpoint allows traders to close an entire position or a portion of it at the current market rate. If `UnitsToDeduct` is provided, only the specified portion will be closed. If `UnitsToDeduct` is omitted or set to null, the full position will be closed. A 200 response means the close order was submitted, not that the position was closed. Confirm the outcome with GET /api/v1/trading/info/demo/close-orders/{orderId}, using the orderID returned under orderForClose.\n\nToolset source tag: Trading - Demo.\n\nDemo operation: changes virtual/demo state only; it is not a real-money trade.\n\nOAuth scope alternatives (any one listed alternative): etoro-public:demo:write OR etoro-public:trade.demo:write.\n\nRate limit: 20 requests per 60 seconds in a shared pool.\n\nx-request-id is generated when omitted. Reuse the returned request ID when checking an ambiguous outcome; non-idempotent mutations are not automatically retried.",
+      "descriptionForTool": "Close demo position by units\n\nPOST /api/v1/trading/execution/demo/market-close-orders/positions/{positionId}\n\n**Rate limit:** 20 requests per 60 seconds. This is a **shared quota** — the same budget is consumed by a group of related endpoints, so calling any of them reduces what is left for the others (you cannot call each at the full rate independently). Endpoints sharing this quota:\n- `DELETE /api/v1/trading/execution/demo/limit-orders/{orderId}`\n- `DELETE /api/v1/trading/execution/demo/market-close-orders/{orderId}`\n- `DELETE /api/v1/trading/execution/demo/market-open-orders/{orderId}`\n- `DELETE /api/v2/trading/execution/demo/orders/{orderId}`\n- `DELETE /api/v3/trading/execution/demo/orders/{orderId}`\n- `POST /api/v1/trading/execution/demo/limit-orders`\n- `POST /api/v1/trading/execution/demo/market-open-orders/by-amount`\n- `POST /api/v1/trading/execution/demo/market-open-orders/by-units`\n- `POST /api/v2/trading/execution/demo/orders`\n- `POST /api/v3/trading/execution/demo/orders`\n\n**Higher limits for eToro Club members:** Silver 50, Gold 50, Platinum 100, Platinum+ 100 and Diamond 200 requests per 60 seconds, based on the eToro Club of the user the request is made for.\n\n---\n\nThis endpoint allows traders to close an entire position or a portion of it at the current market rate. If `UnitsToDeduct` is provided, only the specified portion will be closed. If `UnitsToDeduct` is omitted or set to null, the full position will be closed. A 200 response means the close order was submitted, not that the position was closed. Confirm the outcome with GET /api/v1/trading/info/demo/close-orders/{orderId}, using the orderID returned under orderForClose.\n\nToolset source tag: Trading - Demo.\n\nDemo operation: changes virtual/demo state only; it is not a real-money trade.\n\nOAuth scope alternatives (any one listed alternative): etoro-public:demo:write OR etoro-public:trade.demo:write.\n\nRate limit: 20 requests per 60 seconds in a shared pool.\n\nx-request-id is generated when omitted. Reuse the returned request ID when checking an ambiguous outcome; non-idempotent mutations are not automatically retried.",
       "annotations": {
         "title": "Close demo position by units",
         "readOnlyHint": false,
@@ -5958,7 +5946,7 @@ const catalog = {
         "Trading - Demo"
       ],
       "summary": "Open demo order by amount",
-      "description": "**Rate limit:** 20 requests per 60 seconds. This is a **shared quota** — the same budget is consumed by a group of related endpoints, so calling any of them reduces what is left for the others (you cannot call each at the full rate independently). Endpoints sharing this quota:\n- `DELETE /api/v1/trading/execution/demo/limit-orders/{orderId}`\n- `DELETE /api/v1/trading/execution/demo/market-close-orders/{orderId}`\n- `DELETE /api/v1/trading/execution/demo/market-open-orders/{orderId}`\n- `DELETE /api/v2/trading/execution/demo/orders/{orderId}`\n- `DELETE /api/v3/trading/execution/demo/orders/{orderId}`\n- `POST /api/v1/trading/execution/demo/limit-orders`\n- `POST /api/v1/trading/execution/demo/market-close-orders/positions/{positionId}`\n- `POST /api/v1/trading/execution/demo/market-open-orders/by-units`\n- `POST /api/v2/trading/execution/demo/orders`\n- `POST /api/v3/trading/execution/demo/orders`\n\n---\n\nThis endpoint allows traders to place a market order to open a position by specifying the investment amount instead of specifying the number of units. The trade will be executed at the market price, and leverage, stop-loss, and take-profit settings can be applied. A 200 response means the order was submitted, not that the position was opened. Confirm the outcome with GET /api/v1/trading/info/demo/orders/{orderId}, using the orderID returned under orderForOpen.",
+      "description": "**Rate limit:** 20 requests per 60 seconds. This is a **shared quota** — the same budget is consumed by a group of related endpoints, so calling any of them reduces what is left for the others (you cannot call each at the full rate independently). Endpoints sharing this quota:\n- `DELETE /api/v1/trading/execution/demo/limit-orders/{orderId}`\n- `DELETE /api/v1/trading/execution/demo/market-close-orders/{orderId}`\n- `DELETE /api/v1/trading/execution/demo/market-open-orders/{orderId}`\n- `DELETE /api/v2/trading/execution/demo/orders/{orderId}`\n- `DELETE /api/v3/trading/execution/demo/orders/{orderId}`\n- `POST /api/v1/trading/execution/demo/limit-orders`\n- `POST /api/v1/trading/execution/demo/market-close-orders/positions/{positionId}`\n- `POST /api/v1/trading/execution/demo/market-open-orders/by-units`\n- `POST /api/v2/trading/execution/demo/orders`\n- `POST /api/v3/trading/execution/demo/orders`\n\n**Higher limits for eToro Club members:** Silver 50, Gold 50, Platinum 100, Platinum+ 100 and Diamond 200 requests per 60 seconds, based on the eToro Club of the user the request is made for.\n\n---\n\nThis endpoint allows traders to place a market order to open a position by specifying the investment amount instead of specifying the number of units. The trade will be executed at the market price, and leverage, stop-loss, and take-profit settings can be applied. A 200 response means the order was submitted, not that the position was opened. Confirm the outcome with GET /api/v1/trading/info/demo/orders/{orderId}, using the orderID returned under orderForOpen.",
       "sourceDeprecated": false,
       "readOnlyExtension": false,
       "realMoneyExtension": false,
@@ -5975,7 +5963,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "03209691-c821-4b8a-bda4-5b72610e19d1"
+              "c1bf4158-df56-4e13-a193-40e129a67605"
             ],
             "format": "uuid",
             "type": "string"
@@ -6140,7 +6128,7 @@ const catalog = {
         },
         {
           "status": "429",
-          "description": "Too Many Requests — the shared rate limit (20 requests / 60s) was exceeded.",
+          "description": "Too Many Requests — the shared rate limit (20 requests / 60s, higher for eToro Club members) was exceeded.",
           "mediaType": null,
           "schema": null
         }
@@ -6189,7 +6177,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "03209691-c821-4b8a-bda4-5b72610e19d1"
+                  "c1bf4158-df56-4e13-a193-40e129a67605"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -6278,7 +6266,7 @@ const catalog = {
           "etoro-public:trade.demo:write"
         ]
       ],
-      "descriptionForTool": "Open demo order by amount\n\nPOST /api/v1/trading/execution/demo/market-open-orders/by-amount\n\n**Rate limit:** 20 requests per 60 seconds. This is a **shared quota** — the same budget is consumed by a group of related endpoints, so calling any of them reduces what is left for the others (you cannot call each at the full rate independently). Endpoints sharing this quota:\n- `DELETE /api/v1/trading/execution/demo/limit-orders/{orderId}`\n- `DELETE /api/v1/trading/execution/demo/market-close-orders/{orderId}`\n- `DELETE /api/v1/trading/execution/demo/market-open-orders/{orderId}`\n- `DELETE /api/v2/trading/execution/demo/orders/{orderId}`\n- `DELETE /api/v3/trading/execution/demo/orders/{orderId}`\n- `POST /api/v1/trading/execution/demo/limit-orders`\n- `POST /api/v1/trading/execution/demo/market-close-orders/positions/{positionId}`\n- `POST /api/v1/trading/execution/demo/market-open-orders/by-units`\n- `POST /api/v2/trading/execution/demo/orders`\n- `POST /api/v3/trading/execution/demo/orders`\n\n---\n\nThis endpoint allows traders to place a market order to open a position by specifying the investment amount instead of specifying the number of units. The trade will be executed at the market price, and leverage, stop-loss, and take-profit settings can be applied. A 200 response means the order was submitted, not that the position was opened. Confirm the outcome with GET /api/v1/trading/info/demo/orders/{orderId}, using the orderID returned under orderForOpen.\n\nToolset source tag: Trading - Demo.\n\nLEGACY operation. Enable legacy tools explicitly.\n\nDemo operation: changes virtual/demo state only; it is not a real-money trade.\n\nOAuth scope alternatives (any one listed alternative): etoro-public:demo:write OR etoro-public:trade.demo:write.\n\nRate limit: 20 requests per 60 seconds in a shared pool.\n\nx-request-id is generated when omitted. Reuse the returned request ID when checking an ambiguous outcome; non-idempotent mutations are not automatically retried.",
+      "descriptionForTool": "Open demo order by amount\n\nPOST /api/v1/trading/execution/demo/market-open-orders/by-amount\n\n**Rate limit:** 20 requests per 60 seconds. This is a **shared quota** — the same budget is consumed by a group of related endpoints, so calling any of them reduces what is left for the others (you cannot call each at the full rate independently). Endpoints sharing this quota:\n- `DELETE /api/v1/trading/execution/demo/limit-orders/{orderId}`\n- `DELETE /api/v1/trading/execution/demo/market-close-orders/{orderId}`\n- `DELETE /api/v1/trading/execution/demo/market-open-orders/{orderId}`\n- `DELETE /api/v2/trading/execution/demo/orders/{orderId}`\n- `DELETE /api/v3/trading/execution/demo/orders/{orderId}`\n- `POST /api/v1/trading/execution/demo/limit-orders`\n- `POST /api/v1/trading/execution/demo/market-close-orders/positions/{positionId}`\n- `POST /api/v1/trading/execution/demo/market-open-orders/by-units`\n- `POST /api/v2/trading/execution/demo/orders`\n- `POST /api/v3/trading/execution/demo/orders`\n\n**Higher limits for eToro Club members:** Silver 50, Gold 50, Platinum 100, Platinum+ 100 and Diamond 200 requests per 60 seconds, based on the eToro Club of the user the request is made for.\n\n---\n\nThis endpoint allows traders to place a market order to open a position by specifying the investment amount instead of specifying the number of units. The trade will be executed at the market price, and leverage, stop-loss, and take-profit settings can be applied. A 200 response means the order was submitted, not that the position was opened. Confirm the outcome with GET /api/v1/trading/info/demo/orders/{orderId}, using the orderID returned under orderForOpen.\n\nToolset source tag: Trading - Demo.\n\nLEGACY operation. Enable legacy tools explicitly.\n\nDemo operation: changes virtual/demo state only; it is not a real-money trade.\n\nOAuth scope alternatives (any one listed alternative): etoro-public:demo:write OR etoro-public:trade.demo:write.\n\nRate limit: 20 requests per 60 seconds in a shared pool.\n\nx-request-id is generated when omitted. Reuse the returned request ID when checking an ambiguous outcome; non-idempotent mutations are not automatically retried.",
       "annotations": {
         "title": "Open demo order by amount",
         "readOnlyHint": false,
@@ -6295,7 +6283,7 @@ const catalog = {
         "Trading - Demo"
       ],
       "summary": "Open demo market order by units",
-      "description": "**Rate limit:** 20 requests per 60 seconds. This is a **shared quota** — the same budget is consumed by a group of related endpoints, so calling any of them reduces what is left for the others (you cannot call each at the full rate independently). Endpoints sharing this quota:\n- `DELETE /api/v1/trading/execution/demo/limit-orders/{orderId}`\n- `DELETE /api/v1/trading/execution/demo/market-close-orders/{orderId}`\n- `DELETE /api/v1/trading/execution/demo/market-open-orders/{orderId}`\n- `DELETE /api/v2/trading/execution/demo/orders/{orderId}`\n- `DELETE /api/v3/trading/execution/demo/orders/{orderId}`\n- `POST /api/v1/trading/execution/demo/limit-orders`\n- `POST /api/v1/trading/execution/demo/market-close-orders/positions/{positionId}`\n- `POST /api/v1/trading/execution/demo/market-open-orders/by-amount`\n- `POST /api/v2/trading/execution/demo/orders`\n- `POST /api/v3/trading/execution/demo/orders`\n\n---\n\nThis endpoint allows traders to place a market order to open a position by specifying the number of units (rather than an amount in cash). The trade is executed at the current market price, and optional settings like leverage, stop-loss, and take-profit can be applied. A 200 response means the order was submitted, not that the position was opened. Confirm the outcome with GET /api/v1/trading/info/demo/orders/{orderId}, using the orderID returned under orderForOpen.",
+      "description": "**Rate limit:** 20 requests per 60 seconds. This is a **shared quota** — the same budget is consumed by a group of related endpoints, so calling any of them reduces what is left for the others (you cannot call each at the full rate independently). Endpoints sharing this quota:\n- `DELETE /api/v1/trading/execution/demo/limit-orders/{orderId}`\n- `DELETE /api/v1/trading/execution/demo/market-close-orders/{orderId}`\n- `DELETE /api/v1/trading/execution/demo/market-open-orders/{orderId}`\n- `DELETE /api/v2/trading/execution/demo/orders/{orderId}`\n- `DELETE /api/v3/trading/execution/demo/orders/{orderId}`\n- `POST /api/v1/trading/execution/demo/limit-orders`\n- `POST /api/v1/trading/execution/demo/market-close-orders/positions/{positionId}`\n- `POST /api/v1/trading/execution/demo/market-open-orders/by-amount`\n- `POST /api/v2/trading/execution/demo/orders`\n- `POST /api/v3/trading/execution/demo/orders`\n\n**Higher limits for eToro Club members:** Silver 50, Gold 50, Platinum 100, Platinum+ 100 and Diamond 200 requests per 60 seconds, based on the eToro Club of the user the request is made for.\n\n---\n\nThis endpoint allows traders to place a market order to open a position by specifying the number of units (rather than an amount in cash). The trade is executed at the current market price, and optional settings like leverage, stop-loss, and take-profit can be applied. A 200 response means the order was submitted, not that the position was opened. Confirm the outcome with GET /api/v1/trading/info/demo/orders/{orderId}, using the orderID returned under orderForOpen.",
       "sourceDeprecated": false,
       "readOnlyExtension": false,
       "realMoneyExtension": false,
@@ -6312,7 +6300,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "c000b0a3-45c9-417a-8366-8da766798394"
+              "96f0fd82-2973-4849-bf72-d968cfbbd30b"
             ],
             "format": "uuid",
             "type": "string"
@@ -6486,7 +6474,7 @@ const catalog = {
         },
         {
           "status": "429",
-          "description": "Too Many Requests — the shared rate limit (20 requests / 60s) was exceeded.",
+          "description": "Too Many Requests — the shared rate limit (20 requests / 60s, higher for eToro Club members) was exceeded.",
           "mediaType": null,
           "schema": null
         }
@@ -6535,7 +6523,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "c000b0a3-45c9-417a-8366-8da766798394"
+                  "96f0fd82-2973-4849-bf72-d968cfbbd30b"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -6624,7 +6612,7 @@ const catalog = {
           "etoro-public:trade.demo:write"
         ]
       ],
-      "descriptionForTool": "Open demo market order by units\n\nPOST /api/v1/trading/execution/demo/market-open-orders/by-units\n\n**Rate limit:** 20 requests per 60 seconds. This is a **shared quota** — the same budget is consumed by a group of related endpoints, so calling any of them reduces what is left for the others (you cannot call each at the full rate independently). Endpoints sharing this quota:\n- `DELETE /api/v1/trading/execution/demo/limit-orders/{orderId}`\n- `DELETE /api/v1/trading/execution/demo/market-close-orders/{orderId}`\n- `DELETE /api/v1/trading/execution/demo/market-open-orders/{orderId}`\n- `DELETE /api/v2/trading/execution/demo/orders/{orderId}`\n- `DELETE /api/v3/trading/execution/demo/orders/{orderId}`\n- `POST /api/v1/trading/execution/demo/limit-orders`\n- `POST /api/v1/trading/execution/demo/market-close-orders/positions/{positionId}`\n- `POST /api/v1/trading/execution/demo/market-open-orders/by-amount`\n- `POST /api/v2/trading/execution/demo/orders`\n- `POST /api/v3/trading/execution/demo/orders`\n\n---\n\nThis endpoint allows traders to place a market order to open a position by specifying the number of units (rather than an amount in cash). The trade is executed at the current market price, and optional settings like leverage, stop-loss, and take-profit can be applied. A 200 response means the order was submitted, not that the position was opened. Confirm the outcome with GET /api/v1/trading/info/demo/orders/{orderId}, using the orderID returned under orderForOpen.\n\nToolset source tag: Trading - Demo.\n\nLEGACY operation. Enable legacy tools explicitly.\n\nDemo operation: changes virtual/demo state only; it is not a real-money trade.\n\nOAuth scope alternatives (any one listed alternative): etoro-public:demo:write OR etoro-public:trade.demo:write.\n\nRate limit: 20 requests per 60 seconds in a shared pool.\n\nx-request-id is generated when omitted. Reuse the returned request ID when checking an ambiguous outcome; non-idempotent mutations are not automatically retried.",
+      "descriptionForTool": "Open demo market order by units\n\nPOST /api/v1/trading/execution/demo/market-open-orders/by-units\n\n**Rate limit:** 20 requests per 60 seconds. This is a **shared quota** — the same budget is consumed by a group of related endpoints, so calling any of them reduces what is left for the others (you cannot call each at the full rate independently). Endpoints sharing this quota:\n- `DELETE /api/v1/trading/execution/demo/limit-orders/{orderId}`\n- `DELETE /api/v1/trading/execution/demo/market-close-orders/{orderId}`\n- `DELETE /api/v1/trading/execution/demo/market-open-orders/{orderId}`\n- `DELETE /api/v2/trading/execution/demo/orders/{orderId}`\n- `DELETE /api/v3/trading/execution/demo/orders/{orderId}`\n- `POST /api/v1/trading/execution/demo/limit-orders`\n- `POST /api/v1/trading/execution/demo/market-close-orders/positions/{positionId}`\n- `POST /api/v1/trading/execution/demo/market-open-orders/by-amount`\n- `POST /api/v2/trading/execution/demo/orders`\n- `POST /api/v3/trading/execution/demo/orders`\n\n**Higher limits for eToro Club members:** Silver 50, Gold 50, Platinum 100, Platinum+ 100 and Diamond 200 requests per 60 seconds, based on the eToro Club of the user the request is made for.\n\n---\n\nThis endpoint allows traders to place a market order to open a position by specifying the number of units (rather than an amount in cash). The trade is executed at the current market price, and optional settings like leverage, stop-loss, and take-profit can be applied. A 200 response means the order was submitted, not that the position was opened. Confirm the outcome with GET /api/v1/trading/info/demo/orders/{orderId}, using the orderID returned under orderForOpen.\n\nToolset source tag: Trading - Demo.\n\nLEGACY operation. Enable legacy tools explicitly.\n\nDemo operation: changes virtual/demo state only; it is not a real-money trade.\n\nOAuth scope alternatives (any one listed alternative): etoro-public:demo:write OR etoro-public:trade.demo:write.\n\nRate limit: 20 requests per 60 seconds in a shared pool.\n\nx-request-id is generated when omitted. Reuse the returned request ID when checking an ambiguous outcome; non-idempotent mutations are not automatically retried.",
       "annotations": {
         "title": "Open demo market order by units",
         "readOnlyHint": false,
@@ -6641,7 +6629,7 @@ const catalog = {
         "Trading - Demo"
       ],
       "summary": "Create an order",
-      "description": "**Rate limit:** 20 requests per 60 seconds. This is a **shared quota** — the same budget is consumed by a group of related endpoints, so calling any of them reduces what is left for the others (you cannot call each at the full rate independently). Endpoints sharing this quota:\n- `DELETE /api/v1/trading/execution/demo/limit-orders/{orderId}`\n- `DELETE /api/v1/trading/execution/demo/market-close-orders/{orderId}`\n- `DELETE /api/v1/trading/execution/demo/market-open-orders/{orderId}`\n- `DELETE /api/v2/trading/execution/demo/orders/{orderId}`\n- `DELETE /api/v3/trading/execution/demo/orders/{orderId}`\n- `POST /api/v1/trading/execution/demo/limit-orders`\n- `POST /api/v1/trading/execution/demo/market-close-orders/positions/{positionId}`\n- `POST /api/v1/trading/execution/demo/market-open-orders/by-amount`\n- `POST /api/v1/trading/execution/demo/market-open-orders/by-units`\n- `POST /api/v3/trading/execution/demo/orders`\n\n---\n\nThis endpoint allows traders to place an order. Leverage, stop-loss, and take-profit settings can be applied. Order size must use exactly one of amount, units, or contracts. For open orders the instrument must be identified by exactly one of symbol or instrumentId - providing both is rejected. A stopLossRate is required when leverage is greater than 1, when transaction is sellShort, when settlementType is realFutures, or when stopLossType is trailing. Only the buy and sellShort transactions are currently supported. A unique X-Request-Id header (GUID) is required for idempotency. Currently only orders to open a position are supported. On this v2 create path, settlementType remains optional (stricter settlementType rules apply only on v3). A 200 response means the order was accepted for processing, not that it was executed. Confirm the outcome with GET /api/v2/trading/info/demo/orders:lookup, passing the returned orderId - or referenceId, which echoes your X-Request-Id and is the only handle you have if this response is lost. In that response, status.id 3 (Filled) and 5 (PartiallyFilled) mean the order executed; 4 (Rejected) and 10 (RejectedPartiallyFilled) carry the reason in status.errorCode and status.errorMessage; 1 (Received), 2 (Placed), 11 (WaitingForMarket) and 12 (PendingTriggeredRate) are still in flight and should be polled again. positionExecutions lists the positionId values the order produced.",
+      "description": "**Rate limit:** 20 requests per 60 seconds. This is a **shared quota** — the same budget is consumed by a group of related endpoints, so calling any of them reduces what is left for the others (you cannot call each at the full rate independently). Endpoints sharing this quota:\n- `DELETE /api/v1/trading/execution/demo/limit-orders/{orderId}`\n- `DELETE /api/v1/trading/execution/demo/market-close-orders/{orderId}`\n- `DELETE /api/v1/trading/execution/demo/market-open-orders/{orderId}`\n- `DELETE /api/v2/trading/execution/demo/orders/{orderId}`\n- `DELETE /api/v3/trading/execution/demo/orders/{orderId}`\n- `POST /api/v1/trading/execution/demo/limit-orders`\n- `POST /api/v1/trading/execution/demo/market-close-orders/positions/{positionId}`\n- `POST /api/v1/trading/execution/demo/market-open-orders/by-amount`\n- `POST /api/v1/trading/execution/demo/market-open-orders/by-units`\n- `POST /api/v3/trading/execution/demo/orders`\n\n**Higher limits for eToro Club members:** Silver 50, Gold 50, Platinum 100, Platinum+ 100 and Diamond 200 requests per 60 seconds, based on the eToro Club of the user the request is made for.\n\n---\n\nThis endpoint allows traders to place an order. Leverage, stop-loss, and take-profit settings can be applied. Order size must use exactly one of amount, units, or contracts. For open orders the instrument must be identified by exactly one of symbol or instrumentId - providing both is rejected. A stopLossRate is required when leverage is greater than 1, when transaction is sellShort, when settlementType is realFutures, or when stopLossType is trailing. Only the buy and sellShort transactions are currently supported. A unique X-Request-Id header (GUID) is required for idempotency. Currently only orders to open a position are supported. On this v2 create path, settlementType remains optional (stricter settlementType rules apply only on v3). A 200 response means the order was accepted for processing, not that it was executed. Confirm the outcome with GET /api/v2/trading/info/demo/orders:lookup, passing the returned orderId - or referenceId, which echoes your X-Request-Id and is the only handle you have if this response is lost. In that response, status.id 3 (Filled) and 5 (PartiallyFilled) mean the order executed; 4 (Rejected) and 10 (RejectedPartiallyFilled) carry the reason in status.errorCode and status.errorMessage; 1 (Received), 2 (Placed), 11 (WaitingForMarket) and 12 (PendingTriggeredRate) are still in flight and should be polled again. positionExecutions lists the positionId values the order produced.",
       "sourceDeprecated": false,
       "readOnlyExtension": false,
       "realMoneyExtension": false,
@@ -6658,7 +6646,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "775cd604-28f5-44c1-981f-330eb81fb596"
+              "26779196-ae7e-4e42-8e2f-1529470257dc"
             ],
             "format": "uuid",
             "type": "string"
@@ -6858,7 +6846,7 @@ const catalog = {
         },
         {
           "status": "429",
-          "description": "Too Many Requests — the shared rate limit (20 requests / 60s) was exceeded.",
+          "description": "Too Many Requests — the shared rate limit (20 requests / 60s, higher for eToro Club members) was exceeded.",
           "mediaType": null,
           "schema": null
         },
@@ -6913,7 +6901,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "775cd604-28f5-44c1-981f-330eb81fb596"
+                  "26779196-ae7e-4e42-8e2f-1529470257dc"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -7147,7 +7135,7 @@ const catalog = {
           "etoro-public:trade.demo:write"
         ]
       ],
-      "descriptionForTool": "Create an order\n\nPOST /api/v2/trading/execution/demo/orders\n\n**Rate limit:** 20 requests per 60 seconds. This is a **shared quota** — the same budget is consumed by a group of related endpoints, so calling any of them reduces what is left for the others (you cannot call each at the full rate independently). Endpoints sharing this quota:\n- `DELETE /api/v1/trading/execution/demo/limit-orders/{orderId}`\n- `DELETE /api/v1/trading/execution/demo/market-close-orders/{orderId}`\n- `DELETE /api/v1/trading/execution/demo/market-open-orders/{orderId}`\n- `DELETE /api/v2/trading/execution/demo/orders/{orderId}`\n- `DELETE /api/v3/trading/execution/demo/orders/{orderId}`\n- `POST /api/v1/trading/execution/demo/limit-orders`\n- `POST /api/v1/trading/execution/demo/market-close-orders/positions/{positionId}`\n- `POST /api/v1/trading/execution/demo/market-open-orders/by-amount`\n- `POST /api/v1/trading/execution/demo/market-open-orders/by-units`\n- `POST /api/v3/trading/execution/demo/orders`\n\n---\n\nThis endpoint allows traders to place an order. Leverage, stop-loss, and take-profit settings can be applied. Order size must use exactly one of amount, units, or contracts. For open orders the instrument must be identified by exactly one of symbol or instrumentId - providing both is rejected. A stopLossRate is required when leverage is greater than 1, when transaction is sellShort, when settlementType is realFutures, or when stopLossType is trailing. Only the buy and sellShort transactions are currently supported. A unique X-Request-Id header (GUID) is required for idempotency. Currently only orders to open a position are supported. On this v2 create path, settlementType remains optional (stricter settlementType rules apply only on v3). A 200 response means the order was accepted for processing, not that it was executed. Confirm the outcome with GET /api/v2/trading/info/demo/orders:lookup, passing the returned orderId - or referenceId, which echoes your X-Request-Id and is the only handle you have if this response is lost. In that response, status.id 3 (Filled) and 5 (PartiallyFilled) mean the order executed; 4 (Rejected) and 10 (RejectedPartiallyFilled) carry the reason in status.errorCode and status.errorMessage; 1 (Received), 2 (Placed), 11 (WaitingForMarket) and 12 (PendingTriggeredRate) are still in flight and should be polled again. positionExecutions lists the positionId values the order produced.\n\nToolset source tag: Trading - Demo.\n\nDemo operation: changes virtual/demo state only; it is not a real-money trade.\n\nOAuth scope alternatives (any one listed alternative): etoro-public:demo:write OR etoro-public:trade.demo:write.\n\nRate limit: 20 requests per 60 seconds in a shared pool.\n\nx-request-id is generated when omitted. Reuse the returned request ID when checking an ambiguous outcome; non-idempotent mutations are not automatically retried.",
+      "descriptionForTool": "Create an order\n\nPOST /api/v2/trading/execution/demo/orders\n\n**Rate limit:** 20 requests per 60 seconds. This is a **shared quota** — the same budget is consumed by a group of related endpoints, so calling any of them reduces what is left for the others (you cannot call each at the full rate independently). Endpoints sharing this quota:\n- `DELETE /api/v1/trading/execution/demo/limit-orders/{orderId}`\n- `DELETE /api/v1/trading/execution/demo/market-close-orders/{orderId}`\n- `DELETE /api/v1/trading/execution/demo/market-open-orders/{orderId}`\n- `DELETE /api/v2/trading/execution/demo/orders/{orderId}`\n- `DELETE /api/v3/trading/execution/demo/orders/{orderId}`\n- `POST /api/v1/trading/execution/demo/limit-orders`\n- `POST /api/v1/trading/execution/demo/market-close-orders/positions/{positionId}`\n- `POST /api/v1/trading/execution/demo/market-open-orders/by-amount`\n- `POST /api/v1/trading/execution/demo/market-open-orders/by-units`\n- `POST /api/v3/trading/execution/demo/orders`\n\n**Higher limits for eToro Club members:** Silver 50, Gold 50, Platinum 100, Platinum+ 100 and Diamond 200 requests per 60 seconds, based on the eToro Club of the user the request is made for.\n\n---\n\nThis endpoint allows traders to place an order. Leverage, stop-loss, and take-profit settings can be applied. Order size must use exactly one of amount, units, or contracts. For open orders the instrument must be identified by exactly one of symbol or instrumentId - providing both is rejected. A stopLossRate is required when leverage is greater than 1, when transaction is sellShort, when settlementType is realFutures, or when stopLossType is trailing. Only the buy and sellShort transactions are currently supported. A unique X-Request-Id header (GUID) is required for idempotency. Currently only orders to open a position are supported. On this v2 create path, settlementType remains optional (stricter settlementType rules apply only on v3). A 200 response means the order was accepted for processing, not that it was executed. Confirm the outcome with GET /api/v2/trading/info/demo/orders:lookup, passing the returned orderId - or referenceId, which echoes your X-Request-Id and is the only handle you have if this response is lost. In that response, status.id 3 (Filled) and 5 (PartiallyFilled) mean the order executed; 4 (Rejected) and 10 (RejectedPartiallyFilled) carry the reason in status.errorCode and status.errorMessage; 1 (Received), 2 (Placed), 11 (WaitingForMarket) and 12 (PendingTriggeredRate) are still in flight and should be polled again. positionExecutions lists the positionId values the order produced.\n\nToolset source tag: Trading - Demo.\n\nDemo operation: changes virtual/demo state only; it is not a real-money trade.\n\nOAuth scope alternatives (any one listed alternative): etoro-public:demo:write OR etoro-public:trade.demo:write.\n\nRate limit: 20 requests per 60 seconds in a shared pool.\n\nx-request-id is generated when omitted. Reuse the returned request ID when checking an ambiguous outcome; non-idempotent mutations are not automatically retried.",
       "annotations": {
         "title": "Create an order",
         "readOnlyHint": false,
@@ -7164,7 +7152,7 @@ const catalog = {
         "Trading - Demo"
       ],
       "summary": "Submit an order for asynchronous processing",
-      "description": "**Rate limit:** 20 requests per 60 seconds. This is a **shared quota** — the same budget is consumed by a group of related endpoints, so calling any of them reduces what is left for the others (you cannot call each at the full rate independently). Endpoints sharing this quota:\n- `DELETE /api/v1/trading/execution/demo/limit-orders/{orderId}`\n- `DELETE /api/v1/trading/execution/demo/market-close-orders/{orderId}`\n- `DELETE /api/v1/trading/execution/demo/market-open-orders/{orderId}`\n- `DELETE /api/v2/trading/execution/demo/orders/{orderId}`\n- `DELETE /api/v3/trading/execution/demo/orders/{orderId}`\n- `POST /api/v1/trading/execution/demo/limit-orders`\n- `POST /api/v1/trading/execution/demo/market-close-orders/positions/{positionId}`\n- `POST /api/v1/trading/execution/demo/market-open-orders/by-amount`\n- `POST /api/v1/trading/execution/demo/market-open-orders/by-units`\n- `POST /api/v2/trading/execution/demo/orders`\n\n---\n\nThis endpoint allows traders to place an order. Leverage, stop-loss, and take-profit settings can be applied. Order size must use exactly one of amount, units, or contracts. For open orders the instrument must be identified by exactly one of symbol or instrumentId - providing both is rejected. A stopLossRate is required when leverage is greater than 1, when transaction is sellShort, when settlementType is realFutures, or when stopLossType is trailing. Only the buy and sellShort transactions are currently supported. A unique X-Request-Id header (GUID) is required for idempotency. Currently only orders to open a position are supported. On this v3 create path, settlementType is mandatory for non-MIT orders and must be omitted for MIT orders. A 202 response means the order was accepted for processing, not that it was executed. Confirm the outcome with GET /api/v2/trading/info/demo/orders:lookup, passing the returned orderId - or referenceId, which echoes your X-Request-Id and is the only handle you have if this response is lost. In that response, status.id 3 (Filled) and 5 (PartiallyFilled) mean the order executed; 4 (Rejected) and 10 (RejectedPartiallyFilled) carry the reason in status.errorCode and status.errorMessage; 1 (Received), 2 (Placed), 11 (WaitingForMarket) and 12 (PendingTriggeredRate) are still in flight and should be polled again. positionExecutions lists the positionId values the order produced.",
+      "description": "**Rate limit:** 20 requests per 60 seconds. This is a **shared quota** — the same budget is consumed by a group of related endpoints, so calling any of them reduces what is left for the others (you cannot call each at the full rate independently). Endpoints sharing this quota:\n- `DELETE /api/v1/trading/execution/demo/limit-orders/{orderId}`\n- `DELETE /api/v1/trading/execution/demo/market-close-orders/{orderId}`\n- `DELETE /api/v1/trading/execution/demo/market-open-orders/{orderId}`\n- `DELETE /api/v2/trading/execution/demo/orders/{orderId}`\n- `DELETE /api/v3/trading/execution/demo/orders/{orderId}`\n- `POST /api/v1/trading/execution/demo/limit-orders`\n- `POST /api/v1/trading/execution/demo/market-close-orders/positions/{positionId}`\n- `POST /api/v1/trading/execution/demo/market-open-orders/by-amount`\n- `POST /api/v1/trading/execution/demo/market-open-orders/by-units`\n- `POST /api/v2/trading/execution/demo/orders`\n\n**Higher limits for eToro Club members:** Silver 50, Gold 50, Platinum 100, Platinum+ 100 and Diamond 200 requests per 60 seconds, based on the eToro Club of the user the request is made for.\n\n---\n\nThis endpoint allows traders to place an order. Leverage, stop-loss, and take-profit settings can be applied. Order size must use exactly one of amount, units, or contracts. For open orders the instrument must be identified by exactly one of symbol or instrumentId - providing both is rejected. A stopLossRate is required when leverage is greater than 1, when transaction is sellShort, when settlementType is realFutures, or when stopLossType is trailing. Only the buy and sellShort transactions are currently supported. A unique X-Request-Id header (GUID) is required for idempotency. Currently only orders to open a position are supported. On this v3 create path, settlementType is mandatory for non-MIT orders and must be omitted for MIT orders. A 202 response means the order was accepted for processing, not that it was executed. Confirm the outcome with GET /api/v2/trading/info/demo/orders:lookup, passing the returned orderId - or referenceId, which echoes your X-Request-Id and is the only handle you have if this response is lost. In that response, status.id 3 (Filled) and 5 (PartiallyFilled) mean the order executed; 4 (Rejected) and 10 (RejectedPartiallyFilled) carry the reason in status.errorCode and status.errorMessage; 1 (Received), 2 (Placed), 11 (WaitingForMarket) and 12 (PendingTriggeredRate) are still in flight and should be polled again. positionExecutions lists the positionId values the order produced.",
       "sourceDeprecated": false,
       "readOnlyExtension": false,
       "realMoneyExtension": false,
@@ -7181,7 +7169,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "6ad057a0-c4e9-4958-bb85-e25289017899"
+              "837265b4-529b-48ab-ad9f-ea6bc7f06c93"
             ],
             "format": "uuid",
             "type": "string"
@@ -7428,7 +7416,7 @@ const catalog = {
         },
         {
           "status": "429",
-          "description": "Too Many Requests — the shared rate limit (20 requests / 60s) was exceeded.",
+          "description": "Too Many Requests — the shared rate limit (20 requests / 60s, higher for eToro Club members) was exceeded.",
           "mediaType": null,
           "schema": null
         },
@@ -7483,7 +7471,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "6ad057a0-c4e9-4958-bb85-e25289017899"
+                  "837265b4-529b-48ab-ad9f-ea6bc7f06c93"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -7717,7 +7705,7 @@ const catalog = {
           "etoro-public:trade.demo:write"
         ]
       ],
-      "descriptionForTool": "Submit an order for asynchronous processing\n\nPOST /api/v3/trading/execution/demo/orders\n\n**Rate limit:** 20 requests per 60 seconds. This is a **shared quota** — the same budget is consumed by a group of related endpoints, so calling any of them reduces what is left for the others (you cannot call each at the full rate independently). Endpoints sharing this quota:\n- `DELETE /api/v1/trading/execution/demo/limit-orders/{orderId}`\n- `DELETE /api/v1/trading/execution/demo/market-close-orders/{orderId}`\n- `DELETE /api/v1/trading/execution/demo/market-open-orders/{orderId}`\n- `DELETE /api/v2/trading/execution/demo/orders/{orderId}`\n- `DELETE /api/v3/trading/execution/demo/orders/{orderId}`\n- `POST /api/v1/trading/execution/demo/limit-orders`\n- `POST /api/v1/trading/execution/demo/market-close-orders/positions/{positionId}`\n- `POST /api/v1/trading/execution/demo/market-open-orders/by-amount`\n- `POST /api/v1/trading/execution/demo/market-open-orders/by-units`\n- `POST /api/v2/trading/execution/demo/orders`\n\n---\n\nThis endpoint allows traders to place an order. Leverage, stop-loss, and take-profit settings can be applied. Order size must use exactly one of amount, units, or contracts. For open orders the instrument must be identified by exactly one of symbol or instrumentId - providing both is rejected. A stopLossRate is required when leverage is greater than 1, when transaction is sellShort, when settlementType is realFutures, or when stopLossType is trailing. Only the buy and sellShort transactions are currently supported. A unique X-Request-Id header (GUID) is required for idempotency. Currently only orders to open a position are supported. On this v3 create path, settlementType is mandatory for non-MIT orders and must be omitted for MIT orders. A 202 response means the order was accepted for processing, not that it was executed. Confirm the outcome with GET /api/v2/trading/info/demo/orders:lookup, passing the returned orderId - or referenceId, which echoes your X-Request-Id and is the only handle you have if this response is lost. In that response, status.id 3 (Filled) and 5 (PartiallyFilled) mean the order executed; 4 (Rejected) and 10 (RejectedPartiallyFilled) carry the reason in status.errorCode and status.errorMessage; 1 (Received), 2 (Placed), 11 (WaitingForMarket) and 12 (PendingTriggeredRate) are still in flight and should be polled again. positionExecutions lists the positionId values the order produced.\n\nToolset source tag: Trading - Demo.\n\nDemo operation: changes virtual/demo state only; it is not a real-money trade.\n\nOAuth scope alternatives (any one listed alternative): etoro-public:demo:write OR etoro-public:trade.demo:write.\n\nRate limit: 20 requests per 60 seconds in a shared pool.\n\nx-request-id is generated when omitted. Reuse the returned request ID when checking an ambiguous outcome; non-idempotent mutations are not automatically retried.",
+      "descriptionForTool": "Submit an order for asynchronous processing\n\nPOST /api/v3/trading/execution/demo/orders\n\n**Rate limit:** 20 requests per 60 seconds. This is a **shared quota** — the same budget is consumed by a group of related endpoints, so calling any of them reduces what is left for the others (you cannot call each at the full rate independently). Endpoints sharing this quota:\n- `DELETE /api/v1/trading/execution/demo/limit-orders/{orderId}`\n- `DELETE /api/v1/trading/execution/demo/market-close-orders/{orderId}`\n- `DELETE /api/v1/trading/execution/demo/market-open-orders/{orderId}`\n- `DELETE /api/v2/trading/execution/demo/orders/{orderId}`\n- `DELETE /api/v3/trading/execution/demo/orders/{orderId}`\n- `POST /api/v1/trading/execution/demo/limit-orders`\n- `POST /api/v1/trading/execution/demo/market-close-orders/positions/{positionId}`\n- `POST /api/v1/trading/execution/demo/market-open-orders/by-amount`\n- `POST /api/v1/trading/execution/demo/market-open-orders/by-units`\n- `POST /api/v2/trading/execution/demo/orders`\n\n**Higher limits for eToro Club members:** Silver 50, Gold 50, Platinum 100, Platinum+ 100 and Diamond 200 requests per 60 seconds, based on the eToro Club of the user the request is made for.\n\n---\n\nThis endpoint allows traders to place an order. Leverage, stop-loss, and take-profit settings can be applied. Order size must use exactly one of amount, units, or contracts. For open orders the instrument must be identified by exactly one of symbol or instrumentId - providing both is rejected. A stopLossRate is required when leverage is greater than 1, when transaction is sellShort, when settlementType is realFutures, or when stopLossType is trailing. Only the buy and sellShort transactions are currently supported. A unique X-Request-Id header (GUID) is required for idempotency. Currently only orders to open a position are supported. On this v3 create path, settlementType is mandatory for non-MIT orders and must be omitted for MIT orders. A 202 response means the order was accepted for processing, not that it was executed. Confirm the outcome with GET /api/v2/trading/info/demo/orders:lookup, passing the returned orderId - or referenceId, which echoes your X-Request-Id and is the only handle you have if this response is lost. In that response, status.id 3 (Filled) and 5 (PartiallyFilled) mean the order executed; 4 (Rejected) and 10 (RejectedPartiallyFilled) carry the reason in status.errorCode and status.errorMessage; 1 (Received), 2 (Placed), 11 (WaitingForMarket) and 12 (PendingTriggeredRate) are still in flight and should be polled again. positionExecutions lists the positionId values the order produced.\n\nToolset source tag: Trading - Demo.\n\nDemo operation: changes virtual/demo state only; it is not a real-money trade.\n\nOAuth scope alternatives (any one listed alternative): etoro-public:demo:write OR etoro-public:trade.demo:write.\n\nRate limit: 20 requests per 60 seconds in a shared pool.\n\nx-request-id is generated when omitted. Reuse the returned request ID when checking an ambiguous outcome; non-idempotent mutations are not automatically retried.",
       "annotations": {
         "title": "Submit an order for asynchronous processing",
         "readOnlyHint": false,
@@ -7734,7 +7722,7 @@ const catalog = {
         "Trading - Real"
       ],
       "summary": "Place limit order (market-if-touched)",
-      "description": "**Rate limit:** 20 requests per 60 seconds. This is a **shared quota** — the same budget is consumed by a group of related endpoints, so calling any of them reduces what is left for the others (you cannot call each at the full rate independently). Endpoints sharing this quota:\n- `DELETE /api/v1/trading/execution/limit-orders/{orderId}`\n- `DELETE /api/v1/trading/execution/market-close-orders/{orderId}`\n- `DELETE /api/v1/trading/execution/market-open-orders/{orderId}`\n- `DELETE /api/v2/trading/execution/orders/{orderId}`\n- `DELETE /api/v3/trading/execution/orders/{orderId}`\n- `POST /api/v1/trading/execution/market-close-orders/positions/{positionId}`\n- `POST /api/v1/trading/execution/market-open-orders/by-amount`\n- `POST /api/v1/trading/execution/market-open-orders/by-units`\n- `POST /api/v2/trading/execution/orders`\n- `POST /api/v3/trading/execution/orders`\n\n---\n\nA Market-if-touched order is an order to open a new long or short position when a specific price or better appears in the Market. The price threshold is used to trigger a Market Order. This endpoint allows traders to set up Market-if-touched orders with parameters like leverage, stop-loss, and take-profit settings. A 200 response means the order was submitted successfully, not that it was created successfully, triggered, or executed: a market-if-touched order rests until the threshold rate is reached. Confirm the outcome with GET /api/v1/trading/info/real/orders/{orderId}, using the returned orderId.",
+      "description": "**Rate limit:** 20 requests per 60 seconds. This is a **shared quota** — the same budget is consumed by a group of related endpoints, so calling any of them reduces what is left for the others (you cannot call each at the full rate independently). Endpoints sharing this quota:\n- `DELETE /api/v1/trading/execution/limit-orders/{orderId}`\n- `DELETE /api/v1/trading/execution/market-close-orders/{orderId}`\n- `DELETE /api/v1/trading/execution/market-open-orders/{orderId}`\n- `DELETE /api/v2/trading/execution/orders/{orderId}`\n- `DELETE /api/v3/trading/execution/orders/{orderId}`\n- `POST /api/v1/trading/execution/market-close-orders/positions/{positionId}`\n- `POST /api/v1/trading/execution/market-open-orders/by-amount`\n- `POST /api/v1/trading/execution/market-open-orders/by-units`\n- `POST /api/v2/trading/execution/orders`\n- `POST /api/v3/trading/execution/orders`\n\n**Higher limits for eToro Club members:** Silver 50, Gold 50, Platinum 100, Platinum+ 100 and Diamond 200 requests per 60 seconds, based on the eToro Club of the user the request is made for.\n\n---\n\nA Market-if-touched order is an order to open a new long or short position when a specific price or better appears in the Market. The price threshold is used to trigger a Market Order. This endpoint allows traders to set up Market-if-touched orders with parameters like leverage, stop-loss, and take-profit settings. A 200 response means the order was submitted successfully, not that it was created successfully, triggered, or executed: a market-if-touched order rests until the threshold rate is reached. Confirm the outcome with GET /api/v1/trading/info/real/orders/{orderId}, using the returned orderId.",
       "sourceDeprecated": false,
       "readOnlyExtension": false,
       "realMoneyExtension": true,
@@ -7751,7 +7739,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "2345c332-ad03-49e1-806c-8e295be1d551"
+              "63b7a67d-e304-4780-ba9f-1806c3a86624"
             ],
             "format": "uuid",
             "type": "string"
@@ -7875,7 +7863,7 @@ const catalog = {
         },
         {
           "status": "429",
-          "description": "Too Many Requests — the shared rate limit (20 requests / 60s) was exceeded.",
+          "description": "Too Many Requests — the shared rate limit (20 requests / 60s, higher for eToro Club members) was exceeded.",
           "mediaType": null,
           "schema": null
         }
@@ -7924,7 +7912,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "2345c332-ad03-49e1-806c-8e295be1d551"
+                  "63b7a67d-e304-4780-ba9f-1806c3a86624"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -8030,7 +8018,7 @@ const catalog = {
           "etoro-public:trade.real:write"
         ]
       ],
-      "descriptionForTool": "Place limit order (market-if-touched)\n\nPOST /api/v1/trading/execution/limit-orders\n\n**Rate limit:** 20 requests per 60 seconds. This is a **shared quota** — the same budget is consumed by a group of related endpoints, so calling any of them reduces what is left for the others (you cannot call each at the full rate independently). Endpoints sharing this quota:\n- `DELETE /api/v1/trading/execution/limit-orders/{orderId}`\n- `DELETE /api/v1/trading/execution/market-close-orders/{orderId}`\n- `DELETE /api/v1/trading/execution/market-open-orders/{orderId}`\n- `DELETE /api/v2/trading/execution/orders/{orderId}`\n- `DELETE /api/v3/trading/execution/orders/{orderId}`\n- `POST /api/v1/trading/execution/market-close-orders/positions/{positionId}`\n- `POST /api/v1/trading/execution/market-open-orders/by-amount`\n- `POST /api/v1/trading/execution/market-open-orders/by-units`\n- `POST /api/v2/trading/execution/orders`\n- `POST /api/v3/trading/execution/orders`\n\n---\n\nA Market-if-touched order is an order to open a new long or short position when a specific price or better appears in the Market. The price threshold is used to trigger a Market Order. This endpoint allows traders to set up Market-if-touched orders with parameters like leverage, stop-loss, and take-profit settings. A 200 response means the order was submitted successfully, not that it was created successfully, triggered, or executed: a market-if-touched order rests until the threshold rate is reached. Confirm the outcome with GET /api/v1/trading/info/real/orders/{orderId}, using the returned orderId.\n\nToolset source tag: Trading - Real.\n\nLEGACY operation. Enable legacy tools explicitly.\n\nREAL-MONEY OPERATION. This can change real funds or positions. It requires the separate real-money opt-in and user confirmation by the MCP client.\n\nOAuth scope alternatives (any one listed alternative): etoro-public:real:write OR etoro-public:trade.real:write.\n\nRate limit: 20 requests per 60 seconds in a shared pool.\n\nx-request-id is generated when omitted. Reuse the returned request ID when checking an ambiguous outcome; non-idempotent mutations are not automatically retried.",
+      "descriptionForTool": "Place limit order (market-if-touched)\n\nPOST /api/v1/trading/execution/limit-orders\n\n**Rate limit:** 20 requests per 60 seconds. This is a **shared quota** — the same budget is consumed by a group of related endpoints, so calling any of them reduces what is left for the others (you cannot call each at the full rate independently). Endpoints sharing this quota:\n- `DELETE /api/v1/trading/execution/limit-orders/{orderId}`\n- `DELETE /api/v1/trading/execution/market-close-orders/{orderId}`\n- `DELETE /api/v1/trading/execution/market-open-orders/{orderId}`\n- `DELETE /api/v2/trading/execution/orders/{orderId}`\n- `DELETE /api/v3/trading/execution/orders/{orderId}`\n- `POST /api/v1/trading/execution/market-close-orders/positions/{positionId}`\n- `POST /api/v1/trading/execution/market-open-orders/by-amount`\n- `POST /api/v1/trading/execution/market-open-orders/by-units`\n- `POST /api/v2/trading/execution/orders`\n- `POST /api/v3/trading/execution/orders`\n\n**Higher limits for eToro Club members:** Silver 50, Gold 50, Platinum 100, Platinum+ 100 and Diamond 200 requests per 60 seconds, based on the eToro Club of the user the request is made for.\n\n---\n\nA Market-if-touched order is an order to open a new long or short position when a specific price or better appears in the Market. The price threshold is used to trigger a Market Order. This endpoint allows traders to set up Market-if-touched orders with parameters like leverage, stop-loss, and take-profit settings. A 200 response means the order was submitted successfully, not that it was created successfully, triggered, or executed: a market-if-touched order rests until the threshold rate is reached. Confirm the outcome with GET /api/v1/trading/info/real/orders/{orderId}, using the returned orderId.\n\nToolset source tag: Trading - Real.\n\nLEGACY operation. Enable legacy tools explicitly.\n\nREAL-MONEY OPERATION. This can change real funds or positions. It requires the separate real-money opt-in and user confirmation by the MCP client.\n\nOAuth scope alternatives (any one listed alternative): etoro-public:real:write OR etoro-public:trade.real:write.\n\nRate limit: 20 requests per 60 seconds in a shared pool.\n\nx-request-id is generated when omitted. Reuse the returned request ID when checking an ambiguous outcome; non-idempotent mutations are not automatically retried.",
       "annotations": {
         "title": "Place limit order (market-if-touched)",
         "readOnlyHint": false,
@@ -8047,7 +8035,7 @@ const catalog = {
         "Trading - Real"
       ],
       "summary": "Close position by units",
-      "description": "**Rate limit:** 20 requests per 60 seconds. This is a **shared quota** — the same budget is consumed by a group of related endpoints, so calling any of them reduces what is left for the others (you cannot call each at the full rate independently). Endpoints sharing this quota:\n- `DELETE /api/v1/trading/execution/limit-orders/{orderId}`\n- `DELETE /api/v1/trading/execution/market-close-orders/{orderId}`\n- `DELETE /api/v1/trading/execution/market-open-orders/{orderId}`\n- `DELETE /api/v2/trading/execution/orders/{orderId}`\n- `DELETE /api/v3/trading/execution/orders/{orderId}`\n- `POST /api/v1/trading/execution/limit-orders`\n- `POST /api/v1/trading/execution/market-open-orders/by-amount`\n- `POST /api/v1/trading/execution/market-open-orders/by-units`\n- `POST /api/v2/trading/execution/orders`\n- `POST /api/v3/trading/execution/orders`\n\n---\n\nThis endpoint allows traders to close an entire position or a portion of it at the current market rate. If `UnitsToDeduct` is provided, only the specified portion will be closed. If `UnitsToDeduct` is omitted or set to null, the full position will be closed. A 200 response means the close order was submitted, not that the position was closed. Confirm the outcome with GET /api/v1/trading/info/real/close-orders/{orderId}, using the orderID returned under orderForClose.",
+      "description": "**Rate limit:** 20 requests per 60 seconds. This is a **shared quota** — the same budget is consumed by a group of related endpoints, so calling any of them reduces what is left for the others (you cannot call each at the full rate independently). Endpoints sharing this quota:\n- `DELETE /api/v1/trading/execution/limit-orders/{orderId}`\n- `DELETE /api/v1/trading/execution/market-close-orders/{orderId}`\n- `DELETE /api/v1/trading/execution/market-open-orders/{orderId}`\n- `DELETE /api/v2/trading/execution/orders/{orderId}`\n- `DELETE /api/v3/trading/execution/orders/{orderId}`\n- `POST /api/v1/trading/execution/limit-orders`\n- `POST /api/v1/trading/execution/market-open-orders/by-amount`\n- `POST /api/v1/trading/execution/market-open-orders/by-units`\n- `POST /api/v2/trading/execution/orders`\n- `POST /api/v3/trading/execution/orders`\n\n**Higher limits for eToro Club members:** Silver 50, Gold 50, Platinum 100, Platinum+ 100 and Diamond 200 requests per 60 seconds, based on the eToro Club of the user the request is made for.\n\n---\n\nThis endpoint allows traders to close an entire position or a portion of it at the current market rate. If `UnitsToDeduct` is provided, only the specified portion will be closed. If `UnitsToDeduct` is omitted or set to null, the full position will be closed. A 200 response means the close order was submitted, not that the position was closed. Confirm the outcome with GET /api/v1/trading/info/real/close-orders/{orderId}, using the orderID returned under orderForClose.",
       "sourceDeprecated": false,
       "readOnlyExtension": false,
       "realMoneyExtension": true,
@@ -8064,7 +8052,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "b924a843-29ec-463c-b241-0bb44ec0d110"
+              "64d2db23-ea18-4b95-a853-48c3f83f23e8"
             ],
             "format": "uuid",
             "type": "string"
@@ -8175,7 +8163,7 @@ const catalog = {
         },
         {
           "status": "429",
-          "description": "Too Many Requests — the shared rate limit (20 requests / 60s) was exceeded.",
+          "description": "Too Many Requests — the shared rate limit (20 requests / 60s, higher for eToro Club members) was exceeded.",
           "mediaType": null,
           "schema": null
         }
@@ -8237,7 +8225,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "b924a843-29ec-463c-b241-0bb44ec0d110"
+                  "64d2db23-ea18-4b95-a853-48c3f83f23e8"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -8283,7 +8271,7 @@ const catalog = {
           "etoro-public:trade.real:write"
         ]
       ],
-      "descriptionForTool": "Close position by units\n\nPOST /api/v1/trading/execution/market-close-orders/positions/{positionId}\n\n**Rate limit:** 20 requests per 60 seconds. This is a **shared quota** — the same budget is consumed by a group of related endpoints, so calling any of them reduces what is left for the others (you cannot call each at the full rate independently). Endpoints sharing this quota:\n- `DELETE /api/v1/trading/execution/limit-orders/{orderId}`\n- `DELETE /api/v1/trading/execution/market-close-orders/{orderId}`\n- `DELETE /api/v1/trading/execution/market-open-orders/{orderId}`\n- `DELETE /api/v2/trading/execution/orders/{orderId}`\n- `DELETE /api/v3/trading/execution/orders/{orderId}`\n- `POST /api/v1/trading/execution/limit-orders`\n- `POST /api/v1/trading/execution/market-open-orders/by-amount`\n- `POST /api/v1/trading/execution/market-open-orders/by-units`\n- `POST /api/v2/trading/execution/orders`\n- `POST /api/v3/trading/execution/orders`\n\n---\n\nThis endpoint allows traders to close an entire position or a portion of it at the current market rate. If `UnitsToDeduct` is provided, only the specified portion will be closed. If `UnitsToDeduct` is omitted or set to null, the full position will be closed. A 200 response means the close order was submitted, not that the position was closed. Confirm the outcome with GET /api/v1/trading/info/real/close-orders/{orderId}, using the orderID returned under orderForClose.\n\nToolset source tag: Trading - Real.\n\nREAL-MONEY OPERATION. This can change real funds or positions. It requires the separate real-money opt-in and user confirmation by the MCP client.\n\nOAuth scope alternatives (any one listed alternative): etoro-public:real:write OR etoro-public:trade.real:write.\n\nRate limit: 20 requests per 60 seconds in a shared pool.\n\nx-request-id is generated when omitted. Reuse the returned request ID when checking an ambiguous outcome; non-idempotent mutations are not automatically retried.",
+      "descriptionForTool": "Close position by units\n\nPOST /api/v1/trading/execution/market-close-orders/positions/{positionId}\n\n**Rate limit:** 20 requests per 60 seconds. This is a **shared quota** — the same budget is consumed by a group of related endpoints, so calling any of them reduces what is left for the others (you cannot call each at the full rate independently). Endpoints sharing this quota:\n- `DELETE /api/v1/trading/execution/limit-orders/{orderId}`\n- `DELETE /api/v1/trading/execution/market-close-orders/{orderId}`\n- `DELETE /api/v1/trading/execution/market-open-orders/{orderId}`\n- `DELETE /api/v2/trading/execution/orders/{orderId}`\n- `DELETE /api/v3/trading/execution/orders/{orderId}`\n- `POST /api/v1/trading/execution/limit-orders`\n- `POST /api/v1/trading/execution/market-open-orders/by-amount`\n- `POST /api/v1/trading/execution/market-open-orders/by-units`\n- `POST /api/v2/trading/execution/orders`\n- `POST /api/v3/trading/execution/orders`\n\n**Higher limits for eToro Club members:** Silver 50, Gold 50, Platinum 100, Platinum+ 100 and Diamond 200 requests per 60 seconds, based on the eToro Club of the user the request is made for.\n\n---\n\nThis endpoint allows traders to close an entire position or a portion of it at the current market rate. If `UnitsToDeduct` is provided, only the specified portion will be closed. If `UnitsToDeduct` is omitted or set to null, the full position will be closed. A 200 response means the close order was submitted, not that the position was closed. Confirm the outcome with GET /api/v1/trading/info/real/close-orders/{orderId}, using the orderID returned under orderForClose.\n\nToolset source tag: Trading - Real.\n\nREAL-MONEY OPERATION. This can change real funds or positions. It requires the separate real-money opt-in and user confirmation by the MCP client.\n\nOAuth scope alternatives (any one listed alternative): etoro-public:real:write OR etoro-public:trade.real:write.\n\nRate limit: 20 requests per 60 seconds in a shared pool.\n\nx-request-id is generated when omitted. Reuse the returned request ID when checking an ambiguous outcome; non-idempotent mutations are not automatically retried.",
       "annotations": {
         "title": "Close position by units",
         "readOnlyHint": false,
@@ -8300,7 +8288,7 @@ const catalog = {
         "Trading - Real"
       ],
       "summary": "Open market order by cash amount",
-      "description": "**Rate limit:** 20 requests per 60 seconds. This is a **shared quota** — the same budget is consumed by a group of related endpoints, so calling any of them reduces what is left for the others (you cannot call each at the full rate independently). Endpoints sharing this quota:\n- `DELETE /api/v1/trading/execution/limit-orders/{orderId}`\n- `DELETE /api/v1/trading/execution/market-close-orders/{orderId}`\n- `DELETE /api/v1/trading/execution/market-open-orders/{orderId}`\n- `DELETE /api/v2/trading/execution/orders/{orderId}`\n- `DELETE /api/v3/trading/execution/orders/{orderId}`\n- `POST /api/v1/trading/execution/limit-orders`\n- `POST /api/v1/trading/execution/market-close-orders/positions/{positionId}`\n- `POST /api/v1/trading/execution/market-open-orders/by-units`\n- `POST /api/v2/trading/execution/orders`\n- `POST /api/v3/trading/execution/orders`\n\n---\n\nThis endpoint allows traders to place a market order to open a position by specifying the investment amount instead of specifying the number of units. The trade will be executed at the market price, and leverage, stop-loss, and take-profit settings can be applied. A 200 response means the order was submitted, not that the position was opened. Confirm the outcome with GET /api/v1/trading/info/real/orders/{orderId}, using the orderID returned under orderForOpen.",
+      "description": "**Rate limit:** 20 requests per 60 seconds. This is a **shared quota** — the same budget is consumed by a group of related endpoints, so calling any of them reduces what is left for the others (you cannot call each at the full rate independently). Endpoints sharing this quota:\n- `DELETE /api/v1/trading/execution/limit-orders/{orderId}`\n- `DELETE /api/v1/trading/execution/market-close-orders/{orderId}`\n- `DELETE /api/v1/trading/execution/market-open-orders/{orderId}`\n- `DELETE /api/v2/trading/execution/orders/{orderId}`\n- `DELETE /api/v3/trading/execution/orders/{orderId}`\n- `POST /api/v1/trading/execution/limit-orders`\n- `POST /api/v1/trading/execution/market-close-orders/positions/{positionId}`\n- `POST /api/v1/trading/execution/market-open-orders/by-units`\n- `POST /api/v2/trading/execution/orders`\n- `POST /api/v3/trading/execution/orders`\n\n**Higher limits for eToro Club members:** Silver 50, Gold 50, Platinum 100, Platinum+ 100 and Diamond 200 requests per 60 seconds, based on the eToro Club of the user the request is made for.\n\n---\n\nThis endpoint allows traders to place a market order to open a position by specifying the investment amount instead of specifying the number of units. The trade will be executed at the market price, and leverage, stop-loss, and take-profit settings can be applied. A 200 response means the order was submitted, not that the position was opened. Confirm the outcome with GET /api/v1/trading/info/real/orders/{orderId}, using the orderID returned under orderForOpen.",
       "sourceDeprecated": false,
       "readOnlyExtension": false,
       "realMoneyExtension": true,
@@ -8317,7 +8305,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "5b6ce66c-10d9-458b-81de-d545631a3b3a"
+              "bfe8de50-623a-40fe-b704-4dbad08dc3dc"
             ],
             "format": "uuid",
             "type": "string"
@@ -8482,7 +8470,7 @@ const catalog = {
         },
         {
           "status": "429",
-          "description": "Too Many Requests — the shared rate limit (20 requests / 60s) was exceeded.",
+          "description": "Too Many Requests — the shared rate limit (20 requests / 60s, higher for eToro Club members) was exceeded.",
           "mediaType": null,
           "schema": null
         }
@@ -8531,7 +8519,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "5b6ce66c-10d9-458b-81de-d545631a3b3a"
+                  "bfe8de50-623a-40fe-b704-4dbad08dc3dc"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -8620,7 +8608,7 @@ const catalog = {
           "etoro-public:trade.real:write"
         ]
       ],
-      "descriptionForTool": "Open market order by cash amount\n\nPOST /api/v1/trading/execution/market-open-orders/by-amount\n\n**Rate limit:** 20 requests per 60 seconds. This is a **shared quota** — the same budget is consumed by a group of related endpoints, so calling any of them reduces what is left for the others (you cannot call each at the full rate independently). Endpoints sharing this quota:\n- `DELETE /api/v1/trading/execution/limit-orders/{orderId}`\n- `DELETE /api/v1/trading/execution/market-close-orders/{orderId}`\n- `DELETE /api/v1/trading/execution/market-open-orders/{orderId}`\n- `DELETE /api/v2/trading/execution/orders/{orderId}`\n- `DELETE /api/v3/trading/execution/orders/{orderId}`\n- `POST /api/v1/trading/execution/limit-orders`\n- `POST /api/v1/trading/execution/market-close-orders/positions/{positionId}`\n- `POST /api/v1/trading/execution/market-open-orders/by-units`\n- `POST /api/v2/trading/execution/orders`\n- `POST /api/v3/trading/execution/orders`\n\n---\n\nThis endpoint allows traders to place a market order to open a position by specifying the investment amount instead of specifying the number of units. The trade will be executed at the market price, and leverage, stop-loss, and take-profit settings can be applied. A 200 response means the order was submitted, not that the position was opened. Confirm the outcome with GET /api/v1/trading/info/real/orders/{orderId}, using the orderID returned under orderForOpen.\n\nToolset source tag: Trading - Real.\n\nLEGACY operation. Enable legacy tools explicitly.\n\nREAL-MONEY OPERATION. This can change real funds or positions. It requires the separate real-money opt-in and user confirmation by the MCP client.\n\nOAuth scope alternatives (any one listed alternative): etoro-public:real:write OR etoro-public:trade.real:write.\n\nRate limit: 20 requests per 60 seconds in a shared pool.\n\nx-request-id is generated when omitted. Reuse the returned request ID when checking an ambiguous outcome; non-idempotent mutations are not automatically retried.",
+      "descriptionForTool": "Open market order by cash amount\n\nPOST /api/v1/trading/execution/market-open-orders/by-amount\n\n**Rate limit:** 20 requests per 60 seconds. This is a **shared quota** — the same budget is consumed by a group of related endpoints, so calling any of them reduces what is left for the others (you cannot call each at the full rate independently). Endpoints sharing this quota:\n- `DELETE /api/v1/trading/execution/limit-orders/{orderId}`\n- `DELETE /api/v1/trading/execution/market-close-orders/{orderId}`\n- `DELETE /api/v1/trading/execution/market-open-orders/{orderId}`\n- `DELETE /api/v2/trading/execution/orders/{orderId}`\n- `DELETE /api/v3/trading/execution/orders/{orderId}`\n- `POST /api/v1/trading/execution/limit-orders`\n- `POST /api/v1/trading/execution/market-close-orders/positions/{positionId}`\n- `POST /api/v1/trading/execution/market-open-orders/by-units`\n- `POST /api/v2/trading/execution/orders`\n- `POST /api/v3/trading/execution/orders`\n\n**Higher limits for eToro Club members:** Silver 50, Gold 50, Platinum 100, Platinum+ 100 and Diamond 200 requests per 60 seconds, based on the eToro Club of the user the request is made for.\n\n---\n\nThis endpoint allows traders to place a market order to open a position by specifying the investment amount instead of specifying the number of units. The trade will be executed at the market price, and leverage, stop-loss, and take-profit settings can be applied. A 200 response means the order was submitted, not that the position was opened. Confirm the outcome with GET /api/v1/trading/info/real/orders/{orderId}, using the orderID returned under orderForOpen.\n\nToolset source tag: Trading - Real.\n\nLEGACY operation. Enable legacy tools explicitly.\n\nREAL-MONEY OPERATION. This can change real funds or positions. It requires the separate real-money opt-in and user confirmation by the MCP client.\n\nOAuth scope alternatives (any one listed alternative): etoro-public:real:write OR etoro-public:trade.real:write.\n\nRate limit: 20 requests per 60 seconds in a shared pool.\n\nx-request-id is generated when omitted. Reuse the returned request ID when checking an ambiguous outcome; non-idempotent mutations are not automatically retried.",
       "annotations": {
         "title": "Open market order by cash amount",
         "readOnlyHint": false,
@@ -8637,7 +8625,7 @@ const catalog = {
         "Trading - Real"
       ],
       "summary": "Open market order by units",
-      "description": "**Rate limit:** 20 requests per 60 seconds. This is a **shared quota** — the same budget is consumed by a group of related endpoints, so calling any of them reduces what is left for the others (you cannot call each at the full rate independently). Endpoints sharing this quota:\n- `DELETE /api/v1/trading/execution/limit-orders/{orderId}`\n- `DELETE /api/v1/trading/execution/market-close-orders/{orderId}`\n- `DELETE /api/v1/trading/execution/market-open-orders/{orderId}`\n- `DELETE /api/v2/trading/execution/orders/{orderId}`\n- `DELETE /api/v3/trading/execution/orders/{orderId}`\n- `POST /api/v1/trading/execution/limit-orders`\n- `POST /api/v1/trading/execution/market-close-orders/positions/{positionId}`\n- `POST /api/v1/trading/execution/market-open-orders/by-amount`\n- `POST /api/v2/trading/execution/orders`\n- `POST /api/v3/trading/execution/orders`\n\n---\n\nThis endpoint allows traders to place a market order to open a position by specifying the number of units (rather than an amount in cash). The trade is executed at the current market price, and optional settings like leverage, stop-loss, and take-profit can be applied. A 200 response means the order was submitted, not that the position was opened. Confirm the outcome with GET /api/v1/trading/info/real/orders/{orderId}, using the orderID returned under orderForOpen.",
+      "description": "**Rate limit:** 20 requests per 60 seconds. This is a **shared quota** — the same budget is consumed by a group of related endpoints, so calling any of them reduces what is left for the others (you cannot call each at the full rate independently). Endpoints sharing this quota:\n- `DELETE /api/v1/trading/execution/limit-orders/{orderId}`\n- `DELETE /api/v1/trading/execution/market-close-orders/{orderId}`\n- `DELETE /api/v1/trading/execution/market-open-orders/{orderId}`\n- `DELETE /api/v2/trading/execution/orders/{orderId}`\n- `DELETE /api/v3/trading/execution/orders/{orderId}`\n- `POST /api/v1/trading/execution/limit-orders`\n- `POST /api/v1/trading/execution/market-close-orders/positions/{positionId}`\n- `POST /api/v1/trading/execution/market-open-orders/by-amount`\n- `POST /api/v2/trading/execution/orders`\n- `POST /api/v3/trading/execution/orders`\n\n**Higher limits for eToro Club members:** Silver 50, Gold 50, Platinum 100, Platinum+ 100 and Diamond 200 requests per 60 seconds, based on the eToro Club of the user the request is made for.\n\n---\n\nThis endpoint allows traders to place a market order to open a position by specifying the number of units (rather than an amount in cash). The trade is executed at the current market price, and optional settings like leverage, stop-loss, and take-profit can be applied. A 200 response means the order was submitted, not that the position was opened. Confirm the outcome with GET /api/v1/trading/info/real/orders/{orderId}, using the orderID returned under orderForOpen.",
       "sourceDeprecated": false,
       "readOnlyExtension": false,
       "realMoneyExtension": true,
@@ -8654,7 +8642,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "3a236b4d-bb60-4734-9d6b-c26d0da0b04b"
+              "cfe02d74-b242-4946-97c2-767eec967a7e"
             ],
             "format": "uuid",
             "type": "string"
@@ -8828,7 +8816,7 @@ const catalog = {
         },
         {
           "status": "429",
-          "description": "Too Many Requests — the shared rate limit (20 requests / 60s) was exceeded.",
+          "description": "Too Many Requests — the shared rate limit (20 requests / 60s, higher for eToro Club members) was exceeded.",
           "mediaType": null,
           "schema": null
         }
@@ -8877,7 +8865,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "3a236b4d-bb60-4734-9d6b-c26d0da0b04b"
+                  "cfe02d74-b242-4946-97c2-767eec967a7e"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -8966,7 +8954,7 @@ const catalog = {
           "etoro-public:trade.real:write"
         ]
       ],
-      "descriptionForTool": "Open market order by units\n\nPOST /api/v1/trading/execution/market-open-orders/by-units\n\n**Rate limit:** 20 requests per 60 seconds. This is a **shared quota** — the same budget is consumed by a group of related endpoints, so calling any of them reduces what is left for the others (you cannot call each at the full rate independently). Endpoints sharing this quota:\n- `DELETE /api/v1/trading/execution/limit-orders/{orderId}`\n- `DELETE /api/v1/trading/execution/market-close-orders/{orderId}`\n- `DELETE /api/v1/trading/execution/market-open-orders/{orderId}`\n- `DELETE /api/v2/trading/execution/orders/{orderId}`\n- `DELETE /api/v3/trading/execution/orders/{orderId}`\n- `POST /api/v1/trading/execution/limit-orders`\n- `POST /api/v1/trading/execution/market-close-orders/positions/{positionId}`\n- `POST /api/v1/trading/execution/market-open-orders/by-amount`\n- `POST /api/v2/trading/execution/orders`\n- `POST /api/v3/trading/execution/orders`\n\n---\n\nThis endpoint allows traders to place a market order to open a position by specifying the number of units (rather than an amount in cash). The trade is executed at the current market price, and optional settings like leverage, stop-loss, and take-profit can be applied. A 200 response means the order was submitted, not that the position was opened. Confirm the outcome with GET /api/v1/trading/info/real/orders/{orderId}, using the orderID returned under orderForOpen.\n\nToolset source tag: Trading - Real.\n\nLEGACY operation. Enable legacy tools explicitly.\n\nREAL-MONEY OPERATION. This can change real funds or positions. It requires the separate real-money opt-in and user confirmation by the MCP client.\n\nOAuth scope alternatives (any one listed alternative): etoro-public:real:write OR etoro-public:trade.real:write.\n\nRate limit: 20 requests per 60 seconds in a shared pool.\n\nx-request-id is generated when omitted. Reuse the returned request ID when checking an ambiguous outcome; non-idempotent mutations are not automatically retried.",
+      "descriptionForTool": "Open market order by units\n\nPOST /api/v1/trading/execution/market-open-orders/by-units\n\n**Rate limit:** 20 requests per 60 seconds. This is a **shared quota** — the same budget is consumed by a group of related endpoints, so calling any of them reduces what is left for the others (you cannot call each at the full rate independently). Endpoints sharing this quota:\n- `DELETE /api/v1/trading/execution/limit-orders/{orderId}`\n- `DELETE /api/v1/trading/execution/market-close-orders/{orderId}`\n- `DELETE /api/v1/trading/execution/market-open-orders/{orderId}`\n- `DELETE /api/v2/trading/execution/orders/{orderId}`\n- `DELETE /api/v3/trading/execution/orders/{orderId}`\n- `POST /api/v1/trading/execution/limit-orders`\n- `POST /api/v1/trading/execution/market-close-orders/positions/{positionId}`\n- `POST /api/v1/trading/execution/market-open-orders/by-amount`\n- `POST /api/v2/trading/execution/orders`\n- `POST /api/v3/trading/execution/orders`\n\n**Higher limits for eToro Club members:** Silver 50, Gold 50, Platinum 100, Platinum+ 100 and Diamond 200 requests per 60 seconds, based on the eToro Club of the user the request is made for.\n\n---\n\nThis endpoint allows traders to place a market order to open a position by specifying the number of units (rather than an amount in cash). The trade is executed at the current market price, and optional settings like leverage, stop-loss, and take-profit can be applied. A 200 response means the order was submitted, not that the position was opened. Confirm the outcome with GET /api/v1/trading/info/real/orders/{orderId}, using the orderID returned under orderForOpen.\n\nToolset source tag: Trading - Real.\n\nLEGACY operation. Enable legacy tools explicitly.\n\nREAL-MONEY OPERATION. This can change real funds or positions. It requires the separate real-money opt-in and user confirmation by the MCP client.\n\nOAuth scope alternatives (any one listed alternative): etoro-public:real:write OR etoro-public:trade.real:write.\n\nRate limit: 20 requests per 60 seconds in a shared pool.\n\nx-request-id is generated when omitted. Reuse the returned request ID when checking an ambiguous outcome; non-idempotent mutations are not automatically retried.",
       "annotations": {
         "title": "Open market order by units",
         "readOnlyHint": false,
@@ -8983,7 +8971,7 @@ const catalog = {
         "Trading - Real"
       ],
       "summary": "Create an order",
-      "description": "**Rate limit:** 20 requests per 60 seconds. This is a **shared quota** — the same budget is consumed by a group of related endpoints, so calling any of them reduces what is left for the others (you cannot call each at the full rate independently). Endpoints sharing this quota:\n- `DELETE /api/v1/trading/execution/limit-orders/{orderId}`\n- `DELETE /api/v1/trading/execution/market-close-orders/{orderId}`\n- `DELETE /api/v1/trading/execution/market-open-orders/{orderId}`\n- `DELETE /api/v2/trading/execution/orders/{orderId}`\n- `DELETE /api/v3/trading/execution/orders/{orderId}`\n- `POST /api/v1/trading/execution/limit-orders`\n- `POST /api/v1/trading/execution/market-close-orders/positions/{positionId}`\n- `POST /api/v1/trading/execution/market-open-orders/by-amount`\n- `POST /api/v1/trading/execution/market-open-orders/by-units`\n- `POST /api/v3/trading/execution/orders`\n\n---\n\nThis endpoint allows traders to place an order. Leverage, stop-loss, and take-profit settings can be applied. Order size must use exactly one of amount, units, or contracts. For open orders the instrument must be identified by exactly one of symbol or instrumentId - providing both is rejected. A stopLossRate is required when leverage is greater than 1, when transaction is sellShort, when settlementType is realFutures, or when stopLossType is trailing. Only the buy and sellShort transactions are currently supported. A unique X-Request-Id header (GUID) is required for idempotency. Currently only orders to open a position are supported. On this v2 create path, settlementType remains optional (stricter settlementType rules apply only on v3). A 200 response means the order was accepted for processing, not that it was executed. Confirm the outcome with GET /api/v2/trading/info/orders:lookup, passing the returned orderId - or referenceId, which echoes your X-Request-Id and is the only handle you have if this response is lost. In that response, status.id 3 (Filled) and 5 (PartiallyFilled) mean the order executed; 4 (Rejected) and 10 (RejectedPartiallyFilled) carry the reason in status.errorCode and status.errorMessage; 1 (Received), 2 (Placed), 11 (WaitingForMarket) and 12 (PendingTriggeredRate) are still in flight and should be polled again. positionExecutions lists the positionId values the order produced.",
+      "description": "**Rate limit:** 20 requests per 60 seconds. This is a **shared quota** — the same budget is consumed by a group of related endpoints, so calling any of them reduces what is left for the others (you cannot call each at the full rate independently). Endpoints sharing this quota:\n- `DELETE /api/v1/trading/execution/limit-orders/{orderId}`\n- `DELETE /api/v1/trading/execution/market-close-orders/{orderId}`\n- `DELETE /api/v1/trading/execution/market-open-orders/{orderId}`\n- `DELETE /api/v2/trading/execution/orders/{orderId}`\n- `DELETE /api/v3/trading/execution/orders/{orderId}`\n- `POST /api/v1/trading/execution/limit-orders`\n- `POST /api/v1/trading/execution/market-close-orders/positions/{positionId}`\n- `POST /api/v1/trading/execution/market-open-orders/by-amount`\n- `POST /api/v1/trading/execution/market-open-orders/by-units`\n- `POST /api/v3/trading/execution/orders`\n\n**Higher limits for eToro Club members:** Silver 50, Gold 50, Platinum 100, Platinum+ 100 and Diamond 200 requests per 60 seconds, based on the eToro Club of the user the request is made for.\n\n---\n\nThis endpoint allows traders to place an order. Leverage, stop-loss, and take-profit settings can be applied. Order size must use exactly one of amount, units, or contracts. For open orders the instrument must be identified by exactly one of symbol or instrumentId - providing both is rejected. A stopLossRate is required when leverage is greater than 1, when transaction is sellShort, when settlementType is realFutures, or when stopLossType is trailing. Only the buy and sellShort transactions are currently supported. A unique X-Request-Id header (GUID) is required for idempotency. Currently only orders to open a position are supported. On this v2 create path, settlementType remains optional (stricter settlementType rules apply only on v3). A 200 response means the order was accepted for processing, not that it was executed. Confirm the outcome with GET /api/v2/trading/info/orders:lookup, passing the returned orderId - or referenceId, which echoes your X-Request-Id and is the only handle you have if this response is lost. In that response, status.id 3 (Filled) and 5 (PartiallyFilled) mean the order executed; 4 (Rejected) and 10 (RejectedPartiallyFilled) carry the reason in status.errorCode and status.errorMessage; 1 (Received), 2 (Placed), 11 (WaitingForMarket) and 12 (PendingTriggeredRate) are still in flight and should be polled again. positionExecutions lists the positionId values the order produced.",
       "sourceDeprecated": false,
       "readOnlyExtension": false,
       "realMoneyExtension": true,
@@ -9000,7 +8988,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "63e0a1df-691d-4f18-8e8d-24f7f3c484f2"
+              "5c24445f-a453-4a51-a696-15547c1ac680"
             ],
             "format": "uuid",
             "type": "string"
@@ -9200,7 +9188,7 @@ const catalog = {
         },
         {
           "status": "429",
-          "description": "Too Many Requests — the shared rate limit (20 requests / 60s) was exceeded.",
+          "description": "Too Many Requests — the shared rate limit (20 requests / 60s, higher for eToro Club members) was exceeded.",
           "mediaType": null,
           "schema": null
         },
@@ -9255,7 +9243,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "63e0a1df-691d-4f18-8e8d-24f7f3c484f2"
+                  "5c24445f-a453-4a51-a696-15547c1ac680"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -9489,7 +9477,7 @@ const catalog = {
           "etoro-public:trade.real:write"
         ]
       ],
-      "descriptionForTool": "Create an order\n\nPOST /api/v2/trading/execution/orders\n\n**Rate limit:** 20 requests per 60 seconds. This is a **shared quota** — the same budget is consumed by a group of related endpoints, so calling any of them reduces what is left for the others (you cannot call each at the full rate independently). Endpoints sharing this quota:\n- `DELETE /api/v1/trading/execution/limit-orders/{orderId}`\n- `DELETE /api/v1/trading/execution/market-close-orders/{orderId}`\n- `DELETE /api/v1/trading/execution/market-open-orders/{orderId}`\n- `DELETE /api/v2/trading/execution/orders/{orderId}`\n- `DELETE /api/v3/trading/execution/orders/{orderId}`\n- `POST /api/v1/trading/execution/limit-orders`\n- `POST /api/v1/trading/execution/market-close-orders/positions/{positionId}`\n- `POST /api/v1/trading/execution/market-open-orders/by-amount`\n- `POST /api/v1/trading/execution/market-open-orders/by-units`\n- `POST /api/v3/trading/execution/orders`\n\n---\n\nThis endpoint allows traders to place an order. Leverage, stop-loss, and take-profit settings can be applied. Order size must use exactly one of amount, units, or contracts. For open orders the instrument must be identified by exactly one of symbol or instrumentId - providing both is rejected. A stopLossRate is required when leverage is greater than 1, when transaction is sellShort, when settlementType is realFutures, or when stopLossType is trailing. Only the buy and sellShort transactions are currently supported. A unique X-Request-Id header (GUID) is required for idempotency. Currently only orders to open a position are supported. On this v2 create path, settlementType remains optional (stricter settlementType rules apply only on v3). A 200 response means the order was accepted for processing, not that it was executed. Confirm the outcome with GET /api/v2/trading/info/orders:lookup, passing the returned orderId - or referenceId, which echoes your X-Request-Id and is the only handle you have if this response is lost. In that response, status.id 3 (Filled) and 5 (PartiallyFilled) mean the order executed; 4 (Rejected) and 10 (RejectedPartiallyFilled) carry the reason in status.errorCode and status.errorMessage; 1 (Received), 2 (Placed), 11 (WaitingForMarket) and 12 (PendingTriggeredRate) are still in flight and should be polled again. positionExecutions lists the positionId values the order produced.\n\nToolset source tag: Trading - Real.\n\nREAL-MONEY OPERATION. This can change real funds or positions. It requires the separate real-money opt-in and user confirmation by the MCP client.\n\nOAuth scope alternatives (any one listed alternative): etoro-public:real:write OR etoro-public:trade.real:write.\n\nRate limit: 20 requests per 60 seconds in a shared pool.\n\nx-request-id is generated when omitted. Reuse the returned request ID when checking an ambiguous outcome; non-idempotent mutations are not automatically retried.",
+      "descriptionForTool": "Create an order\n\nPOST /api/v2/trading/execution/orders\n\n**Rate limit:** 20 requests per 60 seconds. This is a **shared quota** — the same budget is consumed by a group of related endpoints, so calling any of them reduces what is left for the others (you cannot call each at the full rate independently). Endpoints sharing this quota:\n- `DELETE /api/v1/trading/execution/limit-orders/{orderId}`\n- `DELETE /api/v1/trading/execution/market-close-orders/{orderId}`\n- `DELETE /api/v1/trading/execution/market-open-orders/{orderId}`\n- `DELETE /api/v2/trading/execution/orders/{orderId}`\n- `DELETE /api/v3/trading/execution/orders/{orderId}`\n- `POST /api/v1/trading/execution/limit-orders`\n- `POST /api/v1/trading/execution/market-close-orders/positions/{positionId}`\n- `POST /api/v1/trading/execution/market-open-orders/by-amount`\n- `POST /api/v1/trading/execution/market-open-orders/by-units`\n- `POST /api/v3/trading/execution/orders`\n\n**Higher limits for eToro Club members:** Silver 50, Gold 50, Platinum 100, Platinum+ 100 and Diamond 200 requests per 60 seconds, based on the eToro Club of the user the request is made for.\n\n---\n\nThis endpoint allows traders to place an order. Leverage, stop-loss, and take-profit settings can be applied. Order size must use exactly one of amount, units, or contracts. For open orders the instrument must be identified by exactly one of symbol or instrumentId - providing both is rejected. A stopLossRate is required when leverage is greater than 1, when transaction is sellShort, when settlementType is realFutures, or when stopLossType is trailing. Only the buy and sellShort transactions are currently supported. A unique X-Request-Id header (GUID) is required for idempotency. Currently only orders to open a position are supported. On this v2 create path, settlementType remains optional (stricter settlementType rules apply only on v3). A 200 response means the order was accepted for processing, not that it was executed. Confirm the outcome with GET /api/v2/trading/info/orders:lookup, passing the returned orderId - or referenceId, which echoes your X-Request-Id and is the only handle you have if this response is lost. In that response, status.id 3 (Filled) and 5 (PartiallyFilled) mean the order executed; 4 (Rejected) and 10 (RejectedPartiallyFilled) carry the reason in status.errorCode and status.errorMessage; 1 (Received), 2 (Placed), 11 (WaitingForMarket) and 12 (PendingTriggeredRate) are still in flight and should be polled again. positionExecutions lists the positionId values the order produced.\n\nToolset source tag: Trading - Real.\n\nREAL-MONEY OPERATION. This can change real funds or positions. It requires the separate real-money opt-in and user confirmation by the MCP client.\n\nOAuth scope alternatives (any one listed alternative): etoro-public:real:write OR etoro-public:trade.real:write.\n\nRate limit: 20 requests per 60 seconds in a shared pool.\n\nx-request-id is generated when omitted. Reuse the returned request ID when checking an ambiguous outcome; non-idempotent mutations are not automatically retried.",
       "annotations": {
         "title": "Create an order",
         "readOnlyHint": false,
@@ -9506,7 +9494,7 @@ const catalog = {
         "Trading - Real"
       ],
       "summary": "Submit an order for asynchronous processing",
-      "description": "**Rate limit:** 20 requests per 60 seconds. This is a **shared quota** — the same budget is consumed by a group of related endpoints, so calling any of them reduces what is left for the others (you cannot call each at the full rate independently). Endpoints sharing this quota:\n- `DELETE /api/v1/trading/execution/limit-orders/{orderId}`\n- `DELETE /api/v1/trading/execution/market-close-orders/{orderId}`\n- `DELETE /api/v1/trading/execution/market-open-orders/{orderId}`\n- `DELETE /api/v2/trading/execution/orders/{orderId}`\n- `DELETE /api/v3/trading/execution/orders/{orderId}`\n- `POST /api/v1/trading/execution/limit-orders`\n- `POST /api/v1/trading/execution/market-close-orders/positions/{positionId}`\n- `POST /api/v1/trading/execution/market-open-orders/by-amount`\n- `POST /api/v1/trading/execution/market-open-orders/by-units`\n- `POST /api/v2/trading/execution/orders`\n\n---\n\nThis endpoint allows traders to place an order. Leverage, stop-loss, and take-profit settings can be applied. Order size must use exactly one of amount, units, or contracts. For open orders the instrument must be identified by exactly one of symbol or instrumentId - providing both is rejected. A stopLossRate is required when leverage is greater than 1, when transaction is sellShort, when settlementType is realFutures, or when stopLossType is trailing. Only the buy and sellShort transactions are currently supported. A unique X-Request-Id header (GUID) is required for idempotency. Currently only orders to open a position are supported. On this v3 create path, settlementType is mandatory for non-MIT orders and must be omitted for MIT orders. A 202 response means the order was accepted for processing, not that it was executed. Confirm the outcome with GET /api/v2/trading/info/orders:lookup, passing the returned orderId - or referenceId, which echoes your X-Request-Id and is the only handle you have if this response is lost. In that response, status.id 3 (Filled) and 5 (PartiallyFilled) mean the order executed; 4 (Rejected) and 10 (RejectedPartiallyFilled) carry the reason in status.errorCode and status.errorMessage; 1 (Received), 2 (Placed), 11 (WaitingForMarket) and 12 (PendingTriggeredRate) are still in flight and should be polled again. positionExecutions lists the positionId values the order produced.",
+      "description": "**Rate limit:** 20 requests per 60 seconds. This is a **shared quota** — the same budget is consumed by a group of related endpoints, so calling any of them reduces what is left for the others (you cannot call each at the full rate independently). Endpoints sharing this quota:\n- `DELETE /api/v1/trading/execution/limit-orders/{orderId}`\n- `DELETE /api/v1/trading/execution/market-close-orders/{orderId}`\n- `DELETE /api/v1/trading/execution/market-open-orders/{orderId}`\n- `DELETE /api/v2/trading/execution/orders/{orderId}`\n- `DELETE /api/v3/trading/execution/orders/{orderId}`\n- `POST /api/v1/trading/execution/limit-orders`\n- `POST /api/v1/trading/execution/market-close-orders/positions/{positionId}`\n- `POST /api/v1/trading/execution/market-open-orders/by-amount`\n- `POST /api/v1/trading/execution/market-open-orders/by-units`\n- `POST /api/v2/trading/execution/orders`\n\n**Higher limits for eToro Club members:** Silver 50, Gold 50, Platinum 100, Platinum+ 100 and Diamond 200 requests per 60 seconds, based on the eToro Club of the user the request is made for.\n\n---\n\nThis endpoint allows traders to place an order. Leverage, stop-loss, and take-profit settings can be applied. Order size must use exactly one of amount, units, or contracts. For open orders the instrument must be identified by exactly one of symbol or instrumentId - providing both is rejected. A stopLossRate is required when leverage is greater than 1, when transaction is sellShort, when settlementType is realFutures, or when stopLossType is trailing. Only the buy and sellShort transactions are currently supported. A unique X-Request-Id header (GUID) is required for idempotency. Currently only orders to open a position are supported. On this v3 create path, settlementType is mandatory for non-MIT orders and must be omitted for MIT orders. A 202 response means the order was accepted for processing, not that it was executed. Confirm the outcome with GET /api/v2/trading/info/orders:lookup, passing the returned orderId - or referenceId, which echoes your X-Request-Id and is the only handle you have if this response is lost. In that response, status.id 3 (Filled) and 5 (PartiallyFilled) mean the order executed; 4 (Rejected) and 10 (RejectedPartiallyFilled) carry the reason in status.errorCode and status.errorMessage; 1 (Received), 2 (Placed), 11 (WaitingForMarket) and 12 (PendingTriggeredRate) are still in flight and should be polled again. positionExecutions lists the positionId values the order produced.",
       "sourceDeprecated": false,
       "readOnlyExtension": false,
       "realMoneyExtension": false,
@@ -9523,7 +9511,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "0eebac27-47f1-49c7-879f-18263bb207db"
+              "6691793f-f51b-4afb-ac65-81efd4a90f3b"
             ],
             "format": "uuid",
             "type": "string"
@@ -9770,7 +9758,7 @@ const catalog = {
         },
         {
           "status": "429",
-          "description": "Too Many Requests — the shared rate limit (20 requests / 60s) was exceeded.",
+          "description": "Too Many Requests — the shared rate limit (20 requests / 60s, higher for eToro Club members) was exceeded.",
           "mediaType": null,
           "schema": null
         },
@@ -9825,7 +9813,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "0eebac27-47f1-49c7-879f-18263bb207db"
+                  "6691793f-f51b-4afb-ac65-81efd4a90f3b"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -10059,7 +10047,7 @@ const catalog = {
           "etoro-public:trade.real:write"
         ]
       ],
-      "descriptionForTool": "Submit an order for asynchronous processing\n\nPOST /api/v3/trading/execution/orders\n\n**Rate limit:** 20 requests per 60 seconds. This is a **shared quota** — the same budget is consumed by a group of related endpoints, so calling any of them reduces what is left for the others (you cannot call each at the full rate independently). Endpoints sharing this quota:\n- `DELETE /api/v1/trading/execution/limit-orders/{orderId}`\n- `DELETE /api/v1/trading/execution/market-close-orders/{orderId}`\n- `DELETE /api/v1/trading/execution/market-open-orders/{orderId}`\n- `DELETE /api/v2/trading/execution/orders/{orderId}`\n- `DELETE /api/v3/trading/execution/orders/{orderId}`\n- `POST /api/v1/trading/execution/limit-orders`\n- `POST /api/v1/trading/execution/market-close-orders/positions/{positionId}`\n- `POST /api/v1/trading/execution/market-open-orders/by-amount`\n- `POST /api/v1/trading/execution/market-open-orders/by-units`\n- `POST /api/v2/trading/execution/orders`\n\n---\n\nThis endpoint allows traders to place an order. Leverage, stop-loss, and take-profit settings can be applied. Order size must use exactly one of amount, units, or contracts. For open orders the instrument must be identified by exactly one of symbol or instrumentId - providing both is rejected. A stopLossRate is required when leverage is greater than 1, when transaction is sellShort, when settlementType is realFutures, or when stopLossType is trailing. Only the buy and sellShort transactions are currently supported. A unique X-Request-Id header (GUID) is required for idempotency. Currently only orders to open a position are supported. On this v3 create path, settlementType is mandatory for non-MIT orders and must be omitted for MIT orders. A 202 response means the order was accepted for processing, not that it was executed. Confirm the outcome with GET /api/v2/trading/info/orders:lookup, passing the returned orderId - or referenceId, which echoes your X-Request-Id and is the only handle you have if this response is lost. In that response, status.id 3 (Filled) and 5 (PartiallyFilled) mean the order executed; 4 (Rejected) and 10 (RejectedPartiallyFilled) carry the reason in status.errorCode and status.errorMessage; 1 (Received), 2 (Placed), 11 (WaitingForMarket) and 12 (PendingTriggeredRate) are still in flight and should be polled again. positionExecutions lists the positionId values the order produced.\n\nToolset source tag: Trading - Real.\n\nREAL-MONEY OPERATION. This can change real funds or positions. It requires the separate real-money opt-in and user confirmation by the MCP client.\n\nOAuth scope alternatives (any one listed alternative): etoro-public:real:write OR etoro-public:trade.real:write.\n\nRate limit: 20 requests per 60 seconds in a shared pool.\n\nx-request-id is generated when omitted. Reuse the returned request ID when checking an ambiguous outcome; non-idempotent mutations are not automatically retried.",
+      "descriptionForTool": "Submit an order for asynchronous processing\n\nPOST /api/v3/trading/execution/orders\n\n**Rate limit:** 20 requests per 60 seconds. This is a **shared quota** — the same budget is consumed by a group of related endpoints, so calling any of them reduces what is left for the others (you cannot call each at the full rate independently). Endpoints sharing this quota:\n- `DELETE /api/v1/trading/execution/limit-orders/{orderId}`\n- `DELETE /api/v1/trading/execution/market-close-orders/{orderId}`\n- `DELETE /api/v1/trading/execution/market-open-orders/{orderId}`\n- `DELETE /api/v2/trading/execution/orders/{orderId}`\n- `DELETE /api/v3/trading/execution/orders/{orderId}`\n- `POST /api/v1/trading/execution/limit-orders`\n- `POST /api/v1/trading/execution/market-close-orders/positions/{positionId}`\n- `POST /api/v1/trading/execution/market-open-orders/by-amount`\n- `POST /api/v1/trading/execution/market-open-orders/by-units`\n- `POST /api/v2/trading/execution/orders`\n\n**Higher limits for eToro Club members:** Silver 50, Gold 50, Platinum 100, Platinum+ 100 and Diamond 200 requests per 60 seconds, based on the eToro Club of the user the request is made for.\n\n---\n\nThis endpoint allows traders to place an order. Leverage, stop-loss, and take-profit settings can be applied. Order size must use exactly one of amount, units, or contracts. For open orders the instrument must be identified by exactly one of symbol or instrumentId - providing both is rejected. A stopLossRate is required when leverage is greater than 1, when transaction is sellShort, when settlementType is realFutures, or when stopLossType is trailing. Only the buy and sellShort transactions are currently supported. A unique X-Request-Id header (GUID) is required for idempotency. Currently only orders to open a position are supported. On this v3 create path, settlementType is mandatory for non-MIT orders and must be omitted for MIT orders. A 202 response means the order was accepted for processing, not that it was executed. Confirm the outcome with GET /api/v2/trading/info/orders:lookup, passing the returned orderId - or referenceId, which echoes your X-Request-Id and is the only handle you have if this response is lost. In that response, status.id 3 (Filled) and 5 (PartiallyFilled) mean the order executed; 4 (Rejected) and 10 (RejectedPartiallyFilled) carry the reason in status.errorCode and status.errorMessage; 1 (Received), 2 (Placed), 11 (WaitingForMarket) and 12 (PendingTriggeredRate) are still in flight and should be polled again. positionExecutions lists the positionId values the order produced.\n\nToolset source tag: Trading - Real.\n\nREAL-MONEY OPERATION. This can change real funds or positions. It requires the separate real-money opt-in and user confirmation by the MCP client.\n\nOAuth scope alternatives (any one listed alternative): etoro-public:real:write OR etoro-public:trade.real:write.\n\nRate limit: 20 requests per 60 seconds in a shared pool.\n\nx-request-id is generated when omitted. Reuse the returned request ID when checking an ambiguous outcome; non-idempotent mutations are not automatically retried.",
       "annotations": {
         "title": "Submit an order for asynchronous processing",
         "readOnlyHint": false,
@@ -10093,7 +10081,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "0a6a45a5-12b3-4d30-af43-c974b45815eb"
+              "31dc7df3-c39e-47d4-9fd3-0273ed8c2da8"
             ],
             "format": "uuid",
             "type": "string"
@@ -10275,7 +10263,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "0a6a45a5-12b3-4d30-af43-c974b45815eb"
+                  "31dc7df3-c39e-47d4-9fd3-0273ed8c2da8"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -10334,7 +10322,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "2974a05e-ee75-4d1a-a329-6b4f269b6f66"
+              "f76e8d21-1252-4a79-91f8-6d60a8277fd9"
             ],
             "format": "uuid",
             "type": "string"
@@ -10521,7 +10509,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "2974a05e-ee75-4d1a-a329-6b4f269b6f66"
+                  "f76e8d21-1252-4a79-91f8-6d60a8277fd9"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -10580,7 +10568,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "7faf5258-b9a8-4e9b-be67-a896edb961c8"
+              "232efdad-94cc-4e7b-9c62-b266a2d93788"
             ],
             "format": "uuid",
             "type": "string"
@@ -10693,7 +10681,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "7faf5258-b9a8-4e9b-be67-a896edb961c8"
+                  "232efdad-94cc-4e7b-9c62-b266a2d93788"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -10749,7 +10737,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "aee6e3ca-e93b-4631-9f88-1db91d892ddd"
+              "03ce337c-7bf0-4b3f-956b-9f483a7f9c37"
             ],
             "format": "uuid",
             "type": "string"
@@ -11051,7 +11039,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "aee6e3ca-e93b-4631-9f88-1db91d892ddd"
+                  "03ce337c-7bf0-4b3f-956b-9f483a7f9c37"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -11107,7 +11095,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "1b47a985-5ecd-4d6a-a11f-53a7e253b374"
+              "2ff9fe29-efbd-45b0-9f1b-8cffd8f36b6e"
             ],
             "format": "uuid",
             "type": "string"
@@ -11298,7 +11286,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "1b47a985-5ecd-4d6a-a11f-53a7e253b374"
+                  "2ff9fe29-efbd-45b0-9f1b-8cffd8f36b6e"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -11344,7 +11332,7 @@ const catalog = {
         "Trading - Demo"
       ],
       "summary": "Cancel pending demo limit order",
-      "description": "**Rate limit:** 20 requests per 60 seconds. This is a **shared quota** — the same budget is consumed by a group of related endpoints, so calling any of them reduces what is left for the others (you cannot call each at the full rate independently). Endpoints sharing this quota:\n- `DELETE /api/v1/trading/execution/demo/market-close-orders/{orderId}`\n- `DELETE /api/v1/trading/execution/demo/market-open-orders/{orderId}`\n- `DELETE /api/v2/trading/execution/demo/orders/{orderId}`\n- `DELETE /api/v3/trading/execution/demo/orders/{orderId}`\n- `POST /api/v1/trading/execution/demo/limit-orders`\n- `POST /api/v1/trading/execution/demo/market-close-orders/positions/{positionId}`\n- `POST /api/v1/trading/execution/demo/market-open-orders/by-amount`\n- `POST /api/v1/trading/execution/demo/market-open-orders/by-units`\n- `POST /api/v2/trading/execution/demo/orders`\n- `POST /api/v3/trading/execution/demo/orders`\n\n---\n\nThis endpoint allows traders to cancel a Market-if-touched order before it is executed. Once canceled, the order will no longer be processed. A 200 response confirms the cancellation request was received, not that the order was cancelled. Confirm with GET /api/v1/trading/info/demo/orders/{orderId}, using the orderId you tried to cancel.",
+      "description": "**Rate limit:** 20 requests per 60 seconds. This is a **shared quota** — the same budget is consumed by a group of related endpoints, so calling any of them reduces what is left for the others (you cannot call each at the full rate independently). Endpoints sharing this quota:\n- `DELETE /api/v1/trading/execution/demo/market-close-orders/{orderId}`\n- `DELETE /api/v1/trading/execution/demo/market-open-orders/{orderId}`\n- `DELETE /api/v2/trading/execution/demo/orders/{orderId}`\n- `DELETE /api/v3/trading/execution/demo/orders/{orderId}`\n- `POST /api/v1/trading/execution/demo/limit-orders`\n- `POST /api/v1/trading/execution/demo/market-close-orders/positions/{positionId}`\n- `POST /api/v1/trading/execution/demo/market-open-orders/by-amount`\n- `POST /api/v1/trading/execution/demo/market-open-orders/by-units`\n- `POST /api/v2/trading/execution/demo/orders`\n- `POST /api/v3/trading/execution/demo/orders`\n\n**Higher limits for eToro Club members:** Silver 50, Gold 50, Platinum 100, Platinum+ 100 and Diamond 200 requests per 60 seconds, based on the eToro Club of the user the request is made for.\n\n---\n\nThis endpoint allows traders to cancel a Market-if-touched order before it is executed. Once canceled, the order will no longer be processed. A 200 response confirms the cancellation request was received, not that the order was cancelled. Confirm with GET /api/v1/trading/info/demo/orders/{orderId}, using the orderId you tried to cancel.",
       "sourceDeprecated": false,
       "readOnlyExtension": false,
       "realMoneyExtension": false,
@@ -11361,7 +11349,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "21a59bc3-c0c1-4e86-8140-4540b7e0cb0b"
+              "22b75cfb-d365-4b9c-890a-3b6a68c16456"
             ],
             "format": "uuid",
             "type": "string"
@@ -11405,7 +11393,7 @@ const catalog = {
         },
         {
           "status": "429",
-          "description": "Too Many Requests — the shared rate limit (20 requests / 60s) was exceeded.",
+          "description": "Too Many Requests — the shared rate limit (20 requests / 60s, higher for eToro Club members) was exceeded.",
           "mediaType": null,
           "schema": null
         }
@@ -11467,7 +11455,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "21a59bc3-c0c1-4e86-8140-4540b7e0cb0b"
+                  "22b75cfb-d365-4b9c-890a-3b6a68c16456"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -11492,7 +11480,7 @@ const catalog = {
           "etoro-public:trade.demo:write"
         ]
       ],
-      "descriptionForTool": "Cancel pending demo limit order\n\nDELETE /api/v1/trading/execution/demo/limit-orders/{orderId}\n\n**Rate limit:** 20 requests per 60 seconds. This is a **shared quota** — the same budget is consumed by a group of related endpoints, so calling any of them reduces what is left for the others (you cannot call each at the full rate independently). Endpoints sharing this quota:\n- `DELETE /api/v1/trading/execution/demo/market-close-orders/{orderId}`\n- `DELETE /api/v1/trading/execution/demo/market-open-orders/{orderId}`\n- `DELETE /api/v2/trading/execution/demo/orders/{orderId}`\n- `DELETE /api/v3/trading/execution/demo/orders/{orderId}`\n- `POST /api/v1/trading/execution/demo/limit-orders`\n- `POST /api/v1/trading/execution/demo/market-close-orders/positions/{positionId}`\n- `POST /api/v1/trading/execution/demo/market-open-orders/by-amount`\n- `POST /api/v1/trading/execution/demo/market-open-orders/by-units`\n- `POST /api/v2/trading/execution/demo/orders`\n- `POST /api/v3/trading/execution/demo/orders`\n\n---\n\nThis endpoint allows traders to cancel a Market-if-touched order before it is executed. Once canceled, the order will no longer be processed. A 200 response confirms the cancellation request was received, not that the order was cancelled. Confirm with GET /api/v1/trading/info/demo/orders/{orderId}, using the orderId you tried to cancel.\n\nToolset source tag: Trading - Demo.\n\nLEGACY operation. Enable legacy tools explicitly.\n\nDemo operation: changes virtual/demo state only; it is not a real-money trade.\n\nOAuth scope alternatives (any one listed alternative): etoro-public:demo:write OR etoro-public:trade.demo:write.\n\nRate limit: 20 requests per 60 seconds in a shared pool.\n\nx-request-id is generated when omitted. Reuse the returned request ID when checking an ambiguous outcome; non-idempotent mutations are not automatically retried.",
+      "descriptionForTool": "Cancel pending demo limit order\n\nDELETE /api/v1/trading/execution/demo/limit-orders/{orderId}\n\n**Rate limit:** 20 requests per 60 seconds. This is a **shared quota** — the same budget is consumed by a group of related endpoints, so calling any of them reduces what is left for the others (you cannot call each at the full rate independently). Endpoints sharing this quota:\n- `DELETE /api/v1/trading/execution/demo/market-close-orders/{orderId}`\n- `DELETE /api/v1/trading/execution/demo/market-open-orders/{orderId}`\n- `DELETE /api/v2/trading/execution/demo/orders/{orderId}`\n- `DELETE /api/v3/trading/execution/demo/orders/{orderId}`\n- `POST /api/v1/trading/execution/demo/limit-orders`\n- `POST /api/v1/trading/execution/demo/market-close-orders/positions/{positionId}`\n- `POST /api/v1/trading/execution/demo/market-open-orders/by-amount`\n- `POST /api/v1/trading/execution/demo/market-open-orders/by-units`\n- `POST /api/v2/trading/execution/demo/orders`\n- `POST /api/v3/trading/execution/demo/orders`\n\n**Higher limits for eToro Club members:** Silver 50, Gold 50, Platinum 100, Platinum+ 100 and Diamond 200 requests per 60 seconds, based on the eToro Club of the user the request is made for.\n\n---\n\nThis endpoint allows traders to cancel a Market-if-touched order before it is executed. Once canceled, the order will no longer be processed. A 200 response confirms the cancellation request was received, not that the order was cancelled. Confirm with GET /api/v1/trading/info/demo/orders/{orderId}, using the orderId you tried to cancel.\n\nToolset source tag: Trading - Demo.\n\nLEGACY operation. Enable legacy tools explicitly.\n\nDemo operation: changes virtual/demo state only; it is not a real-money trade.\n\nOAuth scope alternatives (any one listed alternative): etoro-public:demo:write OR etoro-public:trade.demo:write.\n\nRate limit: 20 requests per 60 seconds in a shared pool.\n\nx-request-id is generated when omitted. Reuse the returned request ID when checking an ambiguous outcome; non-idempotent mutations are not automatically retried.",
       "annotations": {
         "title": "Cancel pending demo limit order",
         "readOnlyHint": false,
@@ -11509,7 +11497,7 @@ const catalog = {
         "Trading - Demo"
       ],
       "summary": "Cancel pending demo close order",
-      "description": "**Rate limit:** 20 requests per 60 seconds. This is a **shared quota** — the same budget is consumed by a group of related endpoints, so calling any of them reduces what is left for the others (you cannot call each at the full rate independently). Endpoints sharing this quota:\n- `DELETE /api/v1/trading/execution/demo/limit-orders/{orderId}`\n- `DELETE /api/v1/trading/execution/demo/market-open-orders/{orderId}`\n- `DELETE /api/v2/trading/execution/demo/orders/{orderId}`\n- `DELETE /api/v3/trading/execution/demo/orders/{orderId}`\n- `POST /api/v1/trading/execution/demo/limit-orders`\n- `POST /api/v1/trading/execution/demo/market-close-orders/positions/{positionId}`\n- `POST /api/v1/trading/execution/demo/market-open-orders/by-amount`\n- `POST /api/v1/trading/execution/demo/market-open-orders/by-units`\n- `POST /api/v2/trading/execution/demo/orders`\n- `POST /api/v3/trading/execution/demo/orders`\n\n---\n\nThis endpoint allows traders to cancel a previously placed market order for close before execution. If the order has already been processed, cancellation will not be possible. A 200 response confirms the cancellation request was received, not that the order was cancelled. Confirm with GET /api/v1/trading/info/demo/close-orders/{orderId}, using the orderId of the close order you tried to cancel. If the DELETE response is lost (timeout or network error), do not resend the cancel - poll that GET endpoint with the same orderId. Units reported as executed in its positions[] array were closed before the cancel took effect; the remainder was not closed. No executed entries in positions[] means nothing was closed. Poll until statusID is terminal: 7 (CANCELED) = cancelled with nothing executed, 9 (CANCELED_PARTIALLY_FILLED) = cancelled after a partial fill (executed units in positions[]), 3 (FILLED) = fully executed before the cancel; 1, 2, 5, 6 and 11 are still pending.",
+      "description": "**Rate limit:** 20 requests per 60 seconds. This is a **shared quota** — the same budget is consumed by a group of related endpoints, so calling any of them reduces what is left for the others (you cannot call each at the full rate independently). Endpoints sharing this quota:\n- `DELETE /api/v1/trading/execution/demo/limit-orders/{orderId}`\n- `DELETE /api/v1/trading/execution/demo/market-open-orders/{orderId}`\n- `DELETE /api/v2/trading/execution/demo/orders/{orderId}`\n- `DELETE /api/v3/trading/execution/demo/orders/{orderId}`\n- `POST /api/v1/trading/execution/demo/limit-orders`\n- `POST /api/v1/trading/execution/demo/market-close-orders/positions/{positionId}`\n- `POST /api/v1/trading/execution/demo/market-open-orders/by-amount`\n- `POST /api/v1/trading/execution/demo/market-open-orders/by-units`\n- `POST /api/v2/trading/execution/demo/orders`\n- `POST /api/v3/trading/execution/demo/orders`\n\n**Higher limits for eToro Club members:** Silver 50, Gold 50, Platinum 100, Platinum+ 100 and Diamond 200 requests per 60 seconds, based on the eToro Club of the user the request is made for.\n\n---\n\nThis endpoint allows traders to cancel a previously placed market order for close before execution. If the order has already been processed, cancellation will not be possible. A 200 response confirms the cancellation request was received, not that the order was cancelled. Confirm with GET /api/v1/trading/info/demo/close-orders/{orderId}, using the orderId of the close order you tried to cancel. If the DELETE response is lost (timeout or network error), do not resend the cancel - poll that GET endpoint with the same orderId. Units reported as executed in its positions[] array were closed before the cancel took effect; the remainder was not closed. No executed entries in positions[] means nothing was closed. Poll until statusID is terminal: 7 (CANCELED) = cancelled with nothing executed, 9 (CANCELED_PARTIALLY_FILLED) = cancelled after a partial fill (executed units in positions[]), 3 (FILLED) = fully executed before the cancel; 1, 2, 5, 6 and 11 are still pending.",
       "sourceDeprecated": false,
       "readOnlyExtension": false,
       "realMoneyExtension": false,
@@ -11526,7 +11514,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "00ce960a-12cc-40da-a6ee-a9f06b84f5d1"
+              "591cba25-d8a0-4edc-9b05-b00c4b6aae1b"
             ],
             "format": "uuid",
             "type": "string"
@@ -11570,7 +11558,7 @@ const catalog = {
         },
         {
           "status": "429",
-          "description": "Too Many Requests — the shared rate limit (20 requests / 60s) was exceeded.",
+          "description": "Too Many Requests — the shared rate limit (20 requests / 60s, higher for eToro Club members) was exceeded.",
           "mediaType": null,
           "schema": null
         }
@@ -11632,7 +11620,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "00ce960a-12cc-40da-a6ee-a9f06b84f5d1"
+                  "591cba25-d8a0-4edc-9b05-b00c4b6aae1b"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -11657,7 +11645,7 @@ const catalog = {
           "etoro-public:trade.demo:write"
         ]
       ],
-      "descriptionForTool": "Cancel pending demo close order\n\nDELETE /api/v1/trading/execution/demo/market-close-orders/{orderId}\n\n**Rate limit:** 20 requests per 60 seconds. This is a **shared quota** — the same budget is consumed by a group of related endpoints, so calling any of them reduces what is left for the others (you cannot call each at the full rate independently). Endpoints sharing this quota:\n- `DELETE /api/v1/trading/execution/demo/limit-orders/{orderId}`\n- `DELETE /api/v1/trading/execution/demo/market-open-orders/{orderId}`\n- `DELETE /api/v2/trading/execution/demo/orders/{orderId}`\n- `DELETE /api/v3/trading/execution/demo/orders/{orderId}`\n- `POST /api/v1/trading/execution/demo/limit-orders`\n- `POST /api/v1/trading/execution/demo/market-close-orders/positions/{positionId}`\n- `POST /api/v1/trading/execution/demo/market-open-orders/by-amount`\n- `POST /api/v1/trading/execution/demo/market-open-orders/by-units`\n- `POST /api/v2/trading/execution/demo/orders`\n- `POST /api/v3/trading/execution/demo/orders`\n\n---\n\nThis endpoint allows traders to cancel a previously placed market order for close before execution. If the order has already been processed, cancellation will not be possible. A 200 response confirms the cancellation request was received, not that the order was cancelled. Confirm with GET /api/v1/trading/info/demo/close-orders/{orderId}, using the orderId of the close order you tried to cancel. If the DELETE response is lost (timeout or network error), do not resend the cancel - poll that GET endpoint with the same orderId. Units reported as executed in its positions[] array were closed before the cancel took effect; the remainder was not closed. No executed entries in positions[] means nothing was closed. Poll until statusID is terminal: 7 (CANCELED) = cancelled with nothing executed, 9 (CANCELED_PARTIALLY_FILLED) = cancelled after a partial fill (executed units in positions[]), 3 (FILLED) = fully executed before the cancel; 1, 2, 5, 6 and 11 are still pending.\n\nToolset source tag: Trading - Demo.\n\nDemo operation: changes virtual/demo state only; it is not a real-money trade.\n\nOAuth scope alternatives (any one listed alternative): etoro-public:demo:write OR etoro-public:trade.demo:write.\n\nRate limit: 20 requests per 60 seconds in a shared pool.\n\nx-request-id is generated when omitted. Reuse the returned request ID when checking an ambiguous outcome; non-idempotent mutations are not automatically retried.",
+      "descriptionForTool": "Cancel pending demo close order\n\nDELETE /api/v1/trading/execution/demo/market-close-orders/{orderId}\n\n**Rate limit:** 20 requests per 60 seconds. This is a **shared quota** — the same budget is consumed by a group of related endpoints, so calling any of them reduces what is left for the others (you cannot call each at the full rate independently). Endpoints sharing this quota:\n- `DELETE /api/v1/trading/execution/demo/limit-orders/{orderId}`\n- `DELETE /api/v1/trading/execution/demo/market-open-orders/{orderId}`\n- `DELETE /api/v2/trading/execution/demo/orders/{orderId}`\n- `DELETE /api/v3/trading/execution/demo/orders/{orderId}`\n- `POST /api/v1/trading/execution/demo/limit-orders`\n- `POST /api/v1/trading/execution/demo/market-close-orders/positions/{positionId}`\n- `POST /api/v1/trading/execution/demo/market-open-orders/by-amount`\n- `POST /api/v1/trading/execution/demo/market-open-orders/by-units`\n- `POST /api/v2/trading/execution/demo/orders`\n- `POST /api/v3/trading/execution/demo/orders`\n\n**Higher limits for eToro Club members:** Silver 50, Gold 50, Platinum 100, Platinum+ 100 and Diamond 200 requests per 60 seconds, based on the eToro Club of the user the request is made for.\n\n---\n\nThis endpoint allows traders to cancel a previously placed market order for close before execution. If the order has already been processed, cancellation will not be possible. A 200 response confirms the cancellation request was received, not that the order was cancelled. Confirm with GET /api/v1/trading/info/demo/close-orders/{orderId}, using the orderId of the close order you tried to cancel. If the DELETE response is lost (timeout or network error), do not resend the cancel - poll that GET endpoint with the same orderId. Units reported as executed in its positions[] array were closed before the cancel took effect; the remainder was not closed. No executed entries in positions[] means nothing was closed. Poll until statusID is terminal: 7 (CANCELED) = cancelled with nothing executed, 9 (CANCELED_PARTIALLY_FILLED) = cancelled after a partial fill (executed units in positions[]), 3 (FILLED) = fully executed before the cancel; 1, 2, 5, 6 and 11 are still pending.\n\nToolset source tag: Trading - Demo.\n\nDemo operation: changes virtual/demo state only; it is not a real-money trade.\n\nOAuth scope alternatives (any one listed alternative): etoro-public:demo:write OR etoro-public:trade.demo:write.\n\nRate limit: 20 requests per 60 seconds in a shared pool.\n\nx-request-id is generated when omitted. Reuse the returned request ID when checking an ambiguous outcome; non-idempotent mutations are not automatically retried.",
       "annotations": {
         "title": "Cancel pending demo close order",
         "readOnlyHint": false,
@@ -11674,7 +11662,7 @@ const catalog = {
         "Trading - Demo"
       ],
       "summary": "Cancel pending demo open order",
-      "description": "**Rate limit:** 20 requests per 60 seconds. This is a **shared quota** — the same budget is consumed by a group of related endpoints, so calling any of them reduces what is left for the others (you cannot call each at the full rate independently). Endpoints sharing this quota:\n- `DELETE /api/v1/trading/execution/demo/limit-orders/{orderId}`\n- `DELETE /api/v1/trading/execution/demo/market-close-orders/{orderId}`\n- `DELETE /api/v2/trading/execution/demo/orders/{orderId}`\n- `DELETE /api/v3/trading/execution/demo/orders/{orderId}`\n- `POST /api/v1/trading/execution/demo/limit-orders`\n- `POST /api/v1/trading/execution/demo/market-close-orders/positions/{positionId}`\n- `POST /api/v1/trading/execution/demo/market-open-orders/by-amount`\n- `POST /api/v1/trading/execution/demo/market-open-orders/by-units`\n- `POST /api/v2/trading/execution/demo/orders`\n- `POST /api/v3/trading/execution/demo/orders`\n\n---\n\nThis endpoint allows traders to cancel a market order for open before execution. If the order has already been processed, cancellation will not be possible. A 200 response confirms the cancellation request was received, not that the order was cancelled - it may already have been executed. Confirm with GET /api/v1/trading/info/demo/orders/{orderId}, using the orderId you tried to cancel.",
+      "description": "**Rate limit:** 20 requests per 60 seconds. This is a **shared quota** — the same budget is consumed by a group of related endpoints, so calling any of them reduces what is left for the others (you cannot call each at the full rate independently). Endpoints sharing this quota:\n- `DELETE /api/v1/trading/execution/demo/limit-orders/{orderId}`\n- `DELETE /api/v1/trading/execution/demo/market-close-orders/{orderId}`\n- `DELETE /api/v2/trading/execution/demo/orders/{orderId}`\n- `DELETE /api/v3/trading/execution/demo/orders/{orderId}`\n- `POST /api/v1/trading/execution/demo/limit-orders`\n- `POST /api/v1/trading/execution/demo/market-close-orders/positions/{positionId}`\n- `POST /api/v1/trading/execution/demo/market-open-orders/by-amount`\n- `POST /api/v1/trading/execution/demo/market-open-orders/by-units`\n- `POST /api/v2/trading/execution/demo/orders`\n- `POST /api/v3/trading/execution/demo/orders`\n\n**Higher limits for eToro Club members:** Silver 50, Gold 50, Platinum 100, Platinum+ 100 and Diamond 200 requests per 60 seconds, based on the eToro Club of the user the request is made for.\n\n---\n\nThis endpoint allows traders to cancel a market order for open before execution. If the order has already been processed, cancellation will not be possible. A 200 response confirms the cancellation request was received, not that the order was cancelled - it may already have been executed. Confirm with GET /api/v1/trading/info/demo/orders/{orderId}, using the orderId you tried to cancel.",
       "sourceDeprecated": false,
       "readOnlyExtension": false,
       "realMoneyExtension": false,
@@ -11691,7 +11679,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "bb7851ae-b15e-4eb5-af58-22b15f05641e"
+              "b1f4c4ea-8b76-4d2e-8c50-480f893bc7bc"
             ],
             "format": "uuid",
             "type": "string"
@@ -11735,7 +11723,7 @@ const catalog = {
         },
         {
           "status": "429",
-          "description": "Too Many Requests — the shared rate limit (20 requests / 60s) was exceeded.",
+          "description": "Too Many Requests — the shared rate limit (20 requests / 60s, higher for eToro Club members) was exceeded.",
           "mediaType": null,
           "schema": null
         }
@@ -11797,7 +11785,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "bb7851ae-b15e-4eb5-af58-22b15f05641e"
+                  "b1f4c4ea-8b76-4d2e-8c50-480f893bc7bc"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -11822,7 +11810,7 @@ const catalog = {
           "etoro-public:trade.demo:write"
         ]
       ],
-      "descriptionForTool": "Cancel pending demo open order\n\nDELETE /api/v1/trading/execution/demo/market-open-orders/{orderId}\n\n**Rate limit:** 20 requests per 60 seconds. This is a **shared quota** — the same budget is consumed by a group of related endpoints, so calling any of them reduces what is left for the others (you cannot call each at the full rate independently). Endpoints sharing this quota:\n- `DELETE /api/v1/trading/execution/demo/limit-orders/{orderId}`\n- `DELETE /api/v1/trading/execution/demo/market-close-orders/{orderId}`\n- `DELETE /api/v2/trading/execution/demo/orders/{orderId}`\n- `DELETE /api/v3/trading/execution/demo/orders/{orderId}`\n- `POST /api/v1/trading/execution/demo/limit-orders`\n- `POST /api/v1/trading/execution/demo/market-close-orders/positions/{positionId}`\n- `POST /api/v1/trading/execution/demo/market-open-orders/by-amount`\n- `POST /api/v1/trading/execution/demo/market-open-orders/by-units`\n- `POST /api/v2/trading/execution/demo/orders`\n- `POST /api/v3/trading/execution/demo/orders`\n\n---\n\nThis endpoint allows traders to cancel a market order for open before execution. If the order has already been processed, cancellation will not be possible. A 200 response confirms the cancellation request was received, not that the order was cancelled - it may already have been executed. Confirm with GET /api/v1/trading/info/demo/orders/{orderId}, using the orderId you tried to cancel.\n\nToolset source tag: Trading - Demo.\n\nLEGACY operation. Enable legacy tools explicitly.\n\nDemo operation: changes virtual/demo state only; it is not a real-money trade.\n\nOAuth scope alternatives (any one listed alternative): etoro-public:demo:write OR etoro-public:trade.demo:write.\n\nRate limit: 20 requests per 60 seconds in a shared pool.\n\nx-request-id is generated when omitted. Reuse the returned request ID when checking an ambiguous outcome; non-idempotent mutations are not automatically retried.",
+      "descriptionForTool": "Cancel pending demo open order\n\nDELETE /api/v1/trading/execution/demo/market-open-orders/{orderId}\n\n**Rate limit:** 20 requests per 60 seconds. This is a **shared quota** — the same budget is consumed by a group of related endpoints, so calling any of them reduces what is left for the others (you cannot call each at the full rate independently). Endpoints sharing this quota:\n- `DELETE /api/v1/trading/execution/demo/limit-orders/{orderId}`\n- `DELETE /api/v1/trading/execution/demo/market-close-orders/{orderId}`\n- `DELETE /api/v2/trading/execution/demo/orders/{orderId}`\n- `DELETE /api/v3/trading/execution/demo/orders/{orderId}`\n- `POST /api/v1/trading/execution/demo/limit-orders`\n- `POST /api/v1/trading/execution/demo/market-close-orders/positions/{positionId}`\n- `POST /api/v1/trading/execution/demo/market-open-orders/by-amount`\n- `POST /api/v1/trading/execution/demo/market-open-orders/by-units`\n- `POST /api/v2/trading/execution/demo/orders`\n- `POST /api/v3/trading/execution/demo/orders`\n\n**Higher limits for eToro Club members:** Silver 50, Gold 50, Platinum 100, Platinum+ 100 and Diamond 200 requests per 60 seconds, based on the eToro Club of the user the request is made for.\n\n---\n\nThis endpoint allows traders to cancel a market order for open before execution. If the order has already been processed, cancellation will not be possible. A 200 response confirms the cancellation request was received, not that the order was cancelled - it may already have been executed. Confirm with GET /api/v1/trading/info/demo/orders/{orderId}, using the orderId you tried to cancel.\n\nToolset source tag: Trading - Demo.\n\nLEGACY operation. Enable legacy tools explicitly.\n\nDemo operation: changes virtual/demo state only; it is not a real-money trade.\n\nOAuth scope alternatives (any one listed alternative): etoro-public:demo:write OR etoro-public:trade.demo:write.\n\nRate limit: 20 requests per 60 seconds in a shared pool.\n\nx-request-id is generated when omitted. Reuse the returned request ID when checking an ambiguous outcome; non-idempotent mutations are not automatically retried.",
       "annotations": {
         "title": "Cancel pending demo open order",
         "readOnlyHint": false,
@@ -11839,7 +11827,7 @@ const catalog = {
         "Trading - Demo"
       ],
       "summary": "Cancels an order before it is executed",
-      "description": "**Rate limit:** 20 requests per 60 seconds. This is a **shared quota** — the same budget is consumed by a group of related endpoints, so calling any of them reduces what is left for the others (you cannot call each at the full rate independently). Endpoints sharing this quota:\n- `DELETE /api/v1/trading/execution/demo/limit-orders/{orderId}`\n- `DELETE /api/v1/trading/execution/demo/market-close-orders/{orderId}`\n- `DELETE /api/v1/trading/execution/demo/market-open-orders/{orderId}`\n- `DELETE /api/v3/trading/execution/demo/orders/{orderId}`\n- `POST /api/v1/trading/execution/demo/limit-orders`\n- `POST /api/v1/trading/execution/demo/market-close-orders/positions/{positionId}`\n- `POST /api/v1/trading/execution/demo/market-open-orders/by-amount`\n- `POST /api/v1/trading/execution/demo/market-open-orders/by-units`\n- `POST /api/v2/trading/execution/demo/orders`\n- `POST /api/v3/trading/execution/demo/orders`\n\n---\n\nThis endpoint sends a cancellation request to cancel an order before execution. An order can be cancelled if it is waiting for the market to open, or for the trigger rate to be published (MIT orders). The cancellation request may be successful, and the order is cancelled, or unsuccessful, and the order is not cancelled. This operation is idempotent when the order is already closed or cancelled. A 200 response confirms the cancellation request was accepted, not that the order was cancelled - it may already have executed. Confirm with GET /api/v2/trading/info/demo/orders:lookup: status.id 7 (Canceled) or 9 (CanceledPartiallyFilled) means the cancellation took effect, while 6 (PendingCancel) means it is still being processed.",
+      "description": "**Rate limit:** 20 requests per 60 seconds. This is a **shared quota** — the same budget is consumed by a group of related endpoints, so calling any of them reduces what is left for the others (you cannot call each at the full rate independently). Endpoints sharing this quota:\n- `DELETE /api/v1/trading/execution/demo/limit-orders/{orderId}`\n- `DELETE /api/v1/trading/execution/demo/market-close-orders/{orderId}`\n- `DELETE /api/v1/trading/execution/demo/market-open-orders/{orderId}`\n- `DELETE /api/v3/trading/execution/demo/orders/{orderId}`\n- `POST /api/v1/trading/execution/demo/limit-orders`\n- `POST /api/v1/trading/execution/demo/market-close-orders/positions/{positionId}`\n- `POST /api/v1/trading/execution/demo/market-open-orders/by-amount`\n- `POST /api/v1/trading/execution/demo/market-open-orders/by-units`\n- `POST /api/v2/trading/execution/demo/orders`\n- `POST /api/v3/trading/execution/demo/orders`\n\n**Higher limits for eToro Club members:** Silver 50, Gold 50, Platinum 100, Platinum+ 100 and Diamond 200 requests per 60 seconds, based on the eToro Club of the user the request is made for.\n\n---\n\nThis endpoint sends a cancellation request to cancel an order before execution. An order can be cancelled if it is waiting for the market to open, or for the trigger rate to be published (MIT orders). The cancellation request may be successful, and the order is cancelled, or unsuccessful, and the order is not cancelled. This operation is idempotent when the order is already closed or cancelled. A 200 response confirms the cancellation request was accepted, not that the order was cancelled - it may already have executed. Confirm with GET /api/v2/trading/info/demo/orders:lookup: status.id 7 (Canceled) or 9 (CanceledPartiallyFilled) means the cancellation took effect, while 6 (PendingCancel) means it is still being processed.",
       "sourceDeprecated": false,
       "readOnlyExtension": false,
       "realMoneyExtension": false,
@@ -11856,7 +11844,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "e881b916-e4f9-419a-bd26-370f5bf72fbd"
+              "65348928-180f-46bd-984a-cab86a5cb587"
             ],
             "format": "uuid",
             "type": "string"
@@ -12039,7 +12027,7 @@ const catalog = {
         },
         {
           "status": "429",
-          "description": "Too Many Requests — the shared rate limit (20 requests / 60s) was exceeded.",
+          "description": "Too Many Requests — the shared rate limit (20 requests / 60s, higher for eToro Club members) was exceeded.",
           "mediaType": null,
           "schema": null
         },
@@ -12107,7 +12095,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "e881b916-e4f9-419a-bd26-370f5bf72fbd"
+                  "65348928-180f-46bd-984a-cab86a5cb587"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -12132,7 +12120,7 @@ const catalog = {
           "etoro-public:trade.demo:write"
         ]
       ],
-      "descriptionForTool": "Cancels an order before it is executed\n\nDELETE /api/v2/trading/execution/demo/orders/{orderId}\n\n**Rate limit:** 20 requests per 60 seconds. This is a **shared quota** — the same budget is consumed by a group of related endpoints, so calling any of them reduces what is left for the others (you cannot call each at the full rate independently). Endpoints sharing this quota:\n- `DELETE /api/v1/trading/execution/demo/limit-orders/{orderId}`\n- `DELETE /api/v1/trading/execution/demo/market-close-orders/{orderId}`\n- `DELETE /api/v1/trading/execution/demo/market-open-orders/{orderId}`\n- `DELETE /api/v3/trading/execution/demo/orders/{orderId}`\n- `POST /api/v1/trading/execution/demo/limit-orders`\n- `POST /api/v1/trading/execution/demo/market-close-orders/positions/{positionId}`\n- `POST /api/v1/trading/execution/demo/market-open-orders/by-amount`\n- `POST /api/v1/trading/execution/demo/market-open-orders/by-units`\n- `POST /api/v2/trading/execution/demo/orders`\n- `POST /api/v3/trading/execution/demo/orders`\n\n---\n\nThis endpoint sends a cancellation request to cancel an order before execution. An order can be cancelled if it is waiting for the market to open, or for the trigger rate to be published (MIT orders). The cancellation request may be successful, and the order is cancelled, or unsuccessful, and the order is not cancelled. This operation is idempotent when the order is already closed or cancelled. A 200 response confirms the cancellation request was accepted, not that the order was cancelled - it may already have executed. Confirm with GET /api/v2/trading/info/demo/orders:lookup: status.id 7 (Canceled) or 9 (CanceledPartiallyFilled) means the cancellation took effect, while 6 (PendingCancel) means it is still being processed.\n\nToolset source tag: Trading - Demo.\n\nDemo operation: changes virtual/demo state only; it is not a real-money trade.\n\nOAuth scope alternatives (any one listed alternative): etoro-public:demo:write OR etoro-public:trade.demo:write.\n\nRate limit: 20 requests per 60 seconds in a shared pool.\n\nx-request-id is generated when omitted. Reuse the returned request ID when checking an ambiguous outcome; non-idempotent mutations are not automatically retried.",
+      "descriptionForTool": "Cancels an order before it is executed\n\nDELETE /api/v2/trading/execution/demo/orders/{orderId}\n\n**Rate limit:** 20 requests per 60 seconds. This is a **shared quota** — the same budget is consumed by a group of related endpoints, so calling any of them reduces what is left for the others (you cannot call each at the full rate independently). Endpoints sharing this quota:\n- `DELETE /api/v1/trading/execution/demo/limit-orders/{orderId}`\n- `DELETE /api/v1/trading/execution/demo/market-close-orders/{orderId}`\n- `DELETE /api/v1/trading/execution/demo/market-open-orders/{orderId}`\n- `DELETE /api/v3/trading/execution/demo/orders/{orderId}`\n- `POST /api/v1/trading/execution/demo/limit-orders`\n- `POST /api/v1/trading/execution/demo/market-close-orders/positions/{positionId}`\n- `POST /api/v1/trading/execution/demo/market-open-orders/by-amount`\n- `POST /api/v1/trading/execution/demo/market-open-orders/by-units`\n- `POST /api/v2/trading/execution/demo/orders`\n- `POST /api/v3/trading/execution/demo/orders`\n\n**Higher limits for eToro Club members:** Silver 50, Gold 50, Platinum 100, Platinum+ 100 and Diamond 200 requests per 60 seconds, based on the eToro Club of the user the request is made for.\n\n---\n\nThis endpoint sends a cancellation request to cancel an order before execution. An order can be cancelled if it is waiting for the market to open, or for the trigger rate to be published (MIT orders). The cancellation request may be successful, and the order is cancelled, or unsuccessful, and the order is not cancelled. This operation is idempotent when the order is already closed or cancelled. A 200 response confirms the cancellation request was accepted, not that the order was cancelled - it may already have executed. Confirm with GET /api/v2/trading/info/demo/orders:lookup: status.id 7 (Canceled) or 9 (CanceledPartiallyFilled) means the cancellation took effect, while 6 (PendingCancel) means it is still being processed.\n\nToolset source tag: Trading - Demo.\n\nDemo operation: changes virtual/demo state only; it is not a real-money trade.\n\nOAuth scope alternatives (any one listed alternative): etoro-public:demo:write OR etoro-public:trade.demo:write.\n\nRate limit: 20 requests per 60 seconds in a shared pool.\n\nx-request-id is generated when omitted. Reuse the returned request ID when checking an ambiguous outcome; non-idempotent mutations are not automatically retried.",
       "annotations": {
         "title": "Cancels an order before it is executed",
         "readOnlyHint": false,
@@ -12149,7 +12137,7 @@ const catalog = {
         "Trading - Demo"
       ],
       "summary": "Request cancellation of a pending order",
-      "description": "**Rate limit:** 20 requests per 60 seconds. This is a **shared quota** — the same budget is consumed by a group of related endpoints, so calling any of them reduces what is left for the others (you cannot call each at the full rate independently). Endpoints sharing this quota:\n- `DELETE /api/v1/trading/execution/demo/limit-orders/{orderId}`\n- `DELETE /api/v1/trading/execution/demo/market-close-orders/{orderId}`\n- `DELETE /api/v1/trading/execution/demo/market-open-orders/{orderId}`\n- `DELETE /api/v2/trading/execution/demo/orders/{orderId}`\n- `POST /api/v1/trading/execution/demo/limit-orders`\n- `POST /api/v1/trading/execution/demo/market-close-orders/positions/{positionId}`\n- `POST /api/v1/trading/execution/demo/market-open-orders/by-amount`\n- `POST /api/v1/trading/execution/demo/market-open-orders/by-units`\n- `POST /api/v2/trading/execution/demo/orders`\n- `POST /api/v3/trading/execution/demo/orders`\n\n---\n\nThis endpoint sends a cancellation request to cancel an order before execution. An order can be cancelled if it is waiting for the market to open, or for the trigger rate to be published (MIT orders). The cancellation request may be successful, and the order is cancelled, or unsuccessful, and the order is not cancelled. This operation is idempotent when the order is already closed or cancelled. A 202 response confirms the cancellation request was accepted, not that the order was cancelled - it may already have executed. Confirm with GET /api/v2/trading/info/demo/orders:lookup: status.id 7 (Canceled) or 9 (CanceledPartiallyFilled) means the cancellation took effect, while 6 (PendingCancel) means it is still being processed.",
+      "description": "**Rate limit:** 20 requests per 60 seconds. This is a **shared quota** — the same budget is consumed by a group of related endpoints, so calling any of them reduces what is left for the others (you cannot call each at the full rate independently). Endpoints sharing this quota:\n- `DELETE /api/v1/trading/execution/demo/limit-orders/{orderId}`\n- `DELETE /api/v1/trading/execution/demo/market-close-orders/{orderId}`\n- `DELETE /api/v1/trading/execution/demo/market-open-orders/{orderId}`\n- `DELETE /api/v2/trading/execution/demo/orders/{orderId}`\n- `POST /api/v1/trading/execution/demo/limit-orders`\n- `POST /api/v1/trading/execution/demo/market-close-orders/positions/{positionId}`\n- `POST /api/v1/trading/execution/demo/market-open-orders/by-amount`\n- `POST /api/v1/trading/execution/demo/market-open-orders/by-units`\n- `POST /api/v2/trading/execution/demo/orders`\n- `POST /api/v3/trading/execution/demo/orders`\n\n**Higher limits for eToro Club members:** Silver 50, Gold 50, Platinum 100, Platinum+ 100 and Diamond 200 requests per 60 seconds, based on the eToro Club of the user the request is made for.\n\n---\n\nThis endpoint sends a cancellation request to cancel an order before execution. An order can be cancelled if it is waiting for the market to open, or for the trigger rate to be published (MIT orders). The cancellation request may be successful, and the order is cancelled, or unsuccessful, and the order is not cancelled. This operation is idempotent when the order is already closed or cancelled. A 202 response confirms the cancellation request was accepted, not that the order was cancelled - it may already have executed. Confirm with GET /api/v2/trading/info/demo/orders:lookup: status.id 7 (Canceled) or 9 (CanceledPartiallyFilled) means the cancellation took effect, while 6 (PendingCancel) means it is still being processed.",
       "sourceDeprecated": false,
       "readOnlyExtension": false,
       "realMoneyExtension": false,
@@ -12166,7 +12154,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "823c6553-0f48-4e5a-babe-656efa246008"
+              "a87fe55e-5821-4d6d-8777-90e6278bf47d"
             ],
             "format": "uuid",
             "type": "string"
@@ -12411,7 +12399,7 @@ const catalog = {
         },
         {
           "status": "429",
-          "description": "Too Many Requests — the shared rate limit (20 requests / 60s) was exceeded.",
+          "description": "Too Many Requests — the shared rate limit (20 requests / 60s, higher for eToro Club members) was exceeded.",
           "mediaType": null,
           "schema": null
         },
@@ -12479,7 +12467,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "823c6553-0f48-4e5a-babe-656efa246008"
+                  "a87fe55e-5821-4d6d-8777-90e6278bf47d"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -12504,7 +12492,7 @@ const catalog = {
           "etoro-public:trade.demo:write"
         ]
       ],
-      "descriptionForTool": "Request cancellation of a pending order\n\nDELETE /api/v3/trading/execution/demo/orders/{orderId}\n\n**Rate limit:** 20 requests per 60 seconds. This is a **shared quota** — the same budget is consumed by a group of related endpoints, so calling any of them reduces what is left for the others (you cannot call each at the full rate independently). Endpoints sharing this quota:\n- `DELETE /api/v1/trading/execution/demo/limit-orders/{orderId}`\n- `DELETE /api/v1/trading/execution/demo/market-close-orders/{orderId}`\n- `DELETE /api/v1/trading/execution/demo/market-open-orders/{orderId}`\n- `DELETE /api/v2/trading/execution/demo/orders/{orderId}`\n- `POST /api/v1/trading/execution/demo/limit-orders`\n- `POST /api/v1/trading/execution/demo/market-close-orders/positions/{positionId}`\n- `POST /api/v1/trading/execution/demo/market-open-orders/by-amount`\n- `POST /api/v1/trading/execution/demo/market-open-orders/by-units`\n- `POST /api/v2/trading/execution/demo/orders`\n- `POST /api/v3/trading/execution/demo/orders`\n\n---\n\nThis endpoint sends a cancellation request to cancel an order before execution. An order can be cancelled if it is waiting for the market to open, or for the trigger rate to be published (MIT orders). The cancellation request may be successful, and the order is cancelled, or unsuccessful, and the order is not cancelled. This operation is idempotent when the order is already closed or cancelled. A 202 response confirms the cancellation request was accepted, not that the order was cancelled - it may already have executed. Confirm with GET /api/v2/trading/info/demo/orders:lookup: status.id 7 (Canceled) or 9 (CanceledPartiallyFilled) means the cancellation took effect, while 6 (PendingCancel) means it is still being processed.\n\nToolset source tag: Trading - Demo.\n\nDemo operation: changes virtual/demo state only; it is not a real-money trade.\n\nOAuth scope alternatives (any one listed alternative): etoro-public:demo:write OR etoro-public:trade.demo:write.\n\nRate limit: 20 requests per 60 seconds in a shared pool.\n\nx-request-id is generated when omitted. Reuse the returned request ID when checking an ambiguous outcome; non-idempotent mutations are not automatically retried.",
+      "descriptionForTool": "Request cancellation of a pending order\n\nDELETE /api/v3/trading/execution/demo/orders/{orderId}\n\n**Rate limit:** 20 requests per 60 seconds. This is a **shared quota** — the same budget is consumed by a group of related endpoints, so calling any of them reduces what is left for the others (you cannot call each at the full rate independently). Endpoints sharing this quota:\n- `DELETE /api/v1/trading/execution/demo/limit-orders/{orderId}`\n- `DELETE /api/v1/trading/execution/demo/market-close-orders/{orderId}`\n- `DELETE /api/v1/trading/execution/demo/market-open-orders/{orderId}`\n- `DELETE /api/v2/trading/execution/demo/orders/{orderId}`\n- `POST /api/v1/trading/execution/demo/limit-orders`\n- `POST /api/v1/trading/execution/demo/market-close-orders/positions/{positionId}`\n- `POST /api/v1/trading/execution/demo/market-open-orders/by-amount`\n- `POST /api/v1/trading/execution/demo/market-open-orders/by-units`\n- `POST /api/v2/trading/execution/demo/orders`\n- `POST /api/v3/trading/execution/demo/orders`\n\n**Higher limits for eToro Club members:** Silver 50, Gold 50, Platinum 100, Platinum+ 100 and Diamond 200 requests per 60 seconds, based on the eToro Club of the user the request is made for.\n\n---\n\nThis endpoint sends a cancellation request to cancel an order before execution. An order can be cancelled if it is waiting for the market to open, or for the trigger rate to be published (MIT orders). The cancellation request may be successful, and the order is cancelled, or unsuccessful, and the order is not cancelled. This operation is idempotent when the order is already closed or cancelled. A 202 response confirms the cancellation request was accepted, not that the order was cancelled - it may already have executed. Confirm with GET /api/v2/trading/info/demo/orders:lookup: status.id 7 (Canceled) or 9 (CanceledPartiallyFilled) means the cancellation took effect, while 6 (PendingCancel) means it is still being processed.\n\nToolset source tag: Trading - Demo.\n\nDemo operation: changes virtual/demo state only; it is not a real-money trade.\n\nOAuth scope alternatives (any one listed alternative): etoro-public:demo:write OR etoro-public:trade.demo:write.\n\nRate limit: 20 requests per 60 seconds in a shared pool.\n\nx-request-id is generated when omitted. Reuse the returned request ID when checking an ambiguous outcome; non-idempotent mutations are not automatically retried.",
       "annotations": {
         "title": "Request cancellation of a pending order",
         "readOnlyHint": false,
@@ -12521,7 +12509,7 @@ const catalog = {
         "Trading - Real"
       ],
       "summary": "Cancel pending limit order",
-      "description": "**Rate limit:** 20 requests per 60 seconds. This is a **shared quota** — the same budget is consumed by a group of related endpoints, so calling any of them reduces what is left for the others (you cannot call each at the full rate independently). Endpoints sharing this quota:\n- `DELETE /api/v1/trading/execution/market-close-orders/{orderId}`\n- `DELETE /api/v1/trading/execution/market-open-orders/{orderId}`\n- `DELETE /api/v2/trading/execution/orders/{orderId}`\n- `DELETE /api/v3/trading/execution/orders/{orderId}`\n- `POST /api/v1/trading/execution/limit-orders`\n- `POST /api/v1/trading/execution/market-close-orders/positions/{positionId}`\n- `POST /api/v1/trading/execution/market-open-orders/by-amount`\n- `POST /api/v1/trading/execution/market-open-orders/by-units`\n- `POST /api/v2/trading/execution/orders`\n- `POST /api/v3/trading/execution/orders`\n\n---\n\nThis endpoint allows traders to cancel a Market-if-touched order before it is executed. Once canceled, the order will no longer be processed. A 200 response confirms the cancellation request was received, not that the order was cancelled. Confirm with GET /api/v1/trading/info/real/orders/{orderId}, using the orderId you tried to cancel.",
+      "description": "**Rate limit:** 20 requests per 60 seconds. This is a **shared quota** — the same budget is consumed by a group of related endpoints, so calling any of them reduces what is left for the others (you cannot call each at the full rate independently). Endpoints sharing this quota:\n- `DELETE /api/v1/trading/execution/market-close-orders/{orderId}`\n- `DELETE /api/v1/trading/execution/market-open-orders/{orderId}`\n- `DELETE /api/v2/trading/execution/orders/{orderId}`\n- `DELETE /api/v3/trading/execution/orders/{orderId}`\n- `POST /api/v1/trading/execution/limit-orders`\n- `POST /api/v1/trading/execution/market-close-orders/positions/{positionId}`\n- `POST /api/v1/trading/execution/market-open-orders/by-amount`\n- `POST /api/v1/trading/execution/market-open-orders/by-units`\n- `POST /api/v2/trading/execution/orders`\n- `POST /api/v3/trading/execution/orders`\n\n**Higher limits for eToro Club members:** Silver 50, Gold 50, Platinum 100, Platinum+ 100 and Diamond 200 requests per 60 seconds, based on the eToro Club of the user the request is made for.\n\n---\n\nThis endpoint allows traders to cancel a Market-if-touched order before it is executed. Once canceled, the order will no longer be processed. A 200 response confirms the cancellation request was received, not that the order was cancelled. Confirm with GET /api/v1/trading/info/real/orders/{orderId}, using the orderId you tried to cancel.",
       "sourceDeprecated": false,
       "readOnlyExtension": false,
       "realMoneyExtension": true,
@@ -12538,7 +12526,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "13fc1d7e-7ff8-4e93-abd9-041830e39ccd"
+              "c98563cd-3f82-4823-918b-d358ce749f3d"
             ],
             "format": "uuid",
             "type": "string"
@@ -12582,7 +12570,7 @@ const catalog = {
         },
         {
           "status": "429",
-          "description": "Too Many Requests — the shared rate limit (20 requests / 60s) was exceeded.",
+          "description": "Too Many Requests — the shared rate limit (20 requests / 60s, higher for eToro Club members) was exceeded.",
           "mediaType": null,
           "schema": null
         }
@@ -12644,7 +12632,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "13fc1d7e-7ff8-4e93-abd9-041830e39ccd"
+                  "c98563cd-3f82-4823-918b-d358ce749f3d"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -12669,7 +12657,7 @@ const catalog = {
           "etoro-public:trade.real:write"
         ]
       ],
-      "descriptionForTool": "Cancel pending limit order\n\nDELETE /api/v1/trading/execution/limit-orders/{orderId}\n\n**Rate limit:** 20 requests per 60 seconds. This is a **shared quota** — the same budget is consumed by a group of related endpoints, so calling any of them reduces what is left for the others (you cannot call each at the full rate independently). Endpoints sharing this quota:\n- `DELETE /api/v1/trading/execution/market-close-orders/{orderId}`\n- `DELETE /api/v1/trading/execution/market-open-orders/{orderId}`\n- `DELETE /api/v2/trading/execution/orders/{orderId}`\n- `DELETE /api/v3/trading/execution/orders/{orderId}`\n- `POST /api/v1/trading/execution/limit-orders`\n- `POST /api/v1/trading/execution/market-close-orders/positions/{positionId}`\n- `POST /api/v1/trading/execution/market-open-orders/by-amount`\n- `POST /api/v1/trading/execution/market-open-orders/by-units`\n- `POST /api/v2/trading/execution/orders`\n- `POST /api/v3/trading/execution/orders`\n\n---\n\nThis endpoint allows traders to cancel a Market-if-touched order before it is executed. Once canceled, the order will no longer be processed. A 200 response confirms the cancellation request was received, not that the order was cancelled. Confirm with GET /api/v1/trading/info/real/orders/{orderId}, using the orderId you tried to cancel.\n\nToolset source tag: Trading - Real.\n\nLEGACY operation. Enable legacy tools explicitly.\n\nREAL-MONEY OPERATION. This can change real funds or positions. It requires the separate real-money opt-in and user confirmation by the MCP client.\n\nOAuth scope alternatives (any one listed alternative): etoro-public:real:write OR etoro-public:trade.real:write.\n\nRate limit: 20 requests per 60 seconds in a shared pool.\n\nx-request-id is generated when omitted. Reuse the returned request ID when checking an ambiguous outcome; non-idempotent mutations are not automatically retried.",
+      "descriptionForTool": "Cancel pending limit order\n\nDELETE /api/v1/trading/execution/limit-orders/{orderId}\n\n**Rate limit:** 20 requests per 60 seconds. This is a **shared quota** — the same budget is consumed by a group of related endpoints, so calling any of them reduces what is left for the others (you cannot call each at the full rate independently). Endpoints sharing this quota:\n- `DELETE /api/v1/trading/execution/market-close-orders/{orderId}`\n- `DELETE /api/v1/trading/execution/market-open-orders/{orderId}`\n- `DELETE /api/v2/trading/execution/orders/{orderId}`\n- `DELETE /api/v3/trading/execution/orders/{orderId}`\n- `POST /api/v1/trading/execution/limit-orders`\n- `POST /api/v1/trading/execution/market-close-orders/positions/{positionId}`\n- `POST /api/v1/trading/execution/market-open-orders/by-amount`\n- `POST /api/v1/trading/execution/market-open-orders/by-units`\n- `POST /api/v2/trading/execution/orders`\n- `POST /api/v3/trading/execution/orders`\n\n**Higher limits for eToro Club members:** Silver 50, Gold 50, Platinum 100, Platinum+ 100 and Diamond 200 requests per 60 seconds, based on the eToro Club of the user the request is made for.\n\n---\n\nThis endpoint allows traders to cancel a Market-if-touched order before it is executed. Once canceled, the order will no longer be processed. A 200 response confirms the cancellation request was received, not that the order was cancelled. Confirm with GET /api/v1/trading/info/real/orders/{orderId}, using the orderId you tried to cancel.\n\nToolset source tag: Trading - Real.\n\nLEGACY operation. Enable legacy tools explicitly.\n\nREAL-MONEY OPERATION. This can change real funds or positions. It requires the separate real-money opt-in and user confirmation by the MCP client.\n\nOAuth scope alternatives (any one listed alternative): etoro-public:real:write OR etoro-public:trade.real:write.\n\nRate limit: 20 requests per 60 seconds in a shared pool.\n\nx-request-id is generated when omitted. Reuse the returned request ID when checking an ambiguous outcome; non-idempotent mutations are not automatically retried.",
       "annotations": {
         "title": "Cancel pending limit order",
         "readOnlyHint": false,
@@ -12686,7 +12674,7 @@ const catalog = {
         "Trading - Real"
       ],
       "summary": "Cancel pending close order",
-      "description": "**Rate limit:** 20 requests per 60 seconds. This is a **shared quota** — the same budget is consumed by a group of related endpoints, so calling any of them reduces what is left for the others (you cannot call each at the full rate independently). Endpoints sharing this quota:\n- `DELETE /api/v1/trading/execution/limit-orders/{orderId}`\n- `DELETE /api/v1/trading/execution/market-open-orders/{orderId}`\n- `DELETE /api/v2/trading/execution/orders/{orderId}`\n- `DELETE /api/v3/trading/execution/orders/{orderId}`\n- `POST /api/v1/trading/execution/limit-orders`\n- `POST /api/v1/trading/execution/market-close-orders/positions/{positionId}`\n- `POST /api/v1/trading/execution/market-open-orders/by-amount`\n- `POST /api/v1/trading/execution/market-open-orders/by-units`\n- `POST /api/v2/trading/execution/orders`\n- `POST /api/v3/trading/execution/orders`\n\n---\n\nThis endpoint allows traders to cancel a previously placed market order for close before execution. If the order has already been processed, cancellation will not be possible. A 200 response confirms the cancellation request was received, not that the order was cancelled. Confirm with GET /api/v1/trading/info/real/close-orders/{orderId}, using the orderId of the close order you tried to cancel. If the DELETE response is lost (timeout or network error), do not resend the cancel - poll that GET endpoint with the same orderId. Units reported as executed in its positions[] array were closed before the cancel took effect; the remainder was not closed. No executed entries in positions[] means nothing was closed. Poll until statusID is terminal: 7 (CANCELED) = cancelled with nothing executed, 9 (CANCELED_PARTIALLY_FILLED) = cancelled after a partial fill (executed units in positions[]), 3 (FILLED) = fully executed before the cancel; 1, 2, 5, 6 and 11 are still pending.",
+      "description": "**Rate limit:** 20 requests per 60 seconds. This is a **shared quota** — the same budget is consumed by a group of related endpoints, so calling any of them reduces what is left for the others (you cannot call each at the full rate independently). Endpoints sharing this quota:\n- `DELETE /api/v1/trading/execution/limit-orders/{orderId}`\n- `DELETE /api/v1/trading/execution/market-open-orders/{orderId}`\n- `DELETE /api/v2/trading/execution/orders/{orderId}`\n- `DELETE /api/v3/trading/execution/orders/{orderId}`\n- `POST /api/v1/trading/execution/limit-orders`\n- `POST /api/v1/trading/execution/market-close-orders/positions/{positionId}`\n- `POST /api/v1/trading/execution/market-open-orders/by-amount`\n- `POST /api/v1/trading/execution/market-open-orders/by-units`\n- `POST /api/v2/trading/execution/orders`\n- `POST /api/v3/trading/execution/orders`\n\n**Higher limits for eToro Club members:** Silver 50, Gold 50, Platinum 100, Platinum+ 100 and Diamond 200 requests per 60 seconds, based on the eToro Club of the user the request is made for.\n\n---\n\nThis endpoint allows traders to cancel a previously placed market order for close before execution. If the order has already been processed, cancellation will not be possible. A 200 response confirms the cancellation request was received, not that the order was cancelled. Confirm with GET /api/v1/trading/info/real/close-orders/{orderId}, using the orderId of the close order you tried to cancel. If the DELETE response is lost (timeout or network error), do not resend the cancel - poll that GET endpoint with the same orderId. Units reported as executed in its positions[] array were closed before the cancel took effect; the remainder was not closed. No executed entries in positions[] means nothing was closed. Poll until statusID is terminal: 7 (CANCELED) = cancelled with nothing executed, 9 (CANCELED_PARTIALLY_FILLED) = cancelled after a partial fill (executed units in positions[]), 3 (FILLED) = fully executed before the cancel; 1, 2, 5, 6 and 11 are still pending.",
       "sourceDeprecated": false,
       "readOnlyExtension": false,
       "realMoneyExtension": true,
@@ -12703,7 +12691,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "74e78fcc-204e-4b15-817a-786cecb4ef9a"
+              "67c3b165-7cb2-450e-a1fd-ad1ea529bcd2"
             ],
             "format": "uuid",
             "type": "string"
@@ -12747,7 +12735,7 @@ const catalog = {
         },
         {
           "status": "429",
-          "description": "Too Many Requests — the shared rate limit (20 requests / 60s) was exceeded.",
+          "description": "Too Many Requests — the shared rate limit (20 requests / 60s, higher for eToro Club members) was exceeded.",
           "mediaType": null,
           "schema": null
         }
@@ -12809,7 +12797,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "74e78fcc-204e-4b15-817a-786cecb4ef9a"
+                  "67c3b165-7cb2-450e-a1fd-ad1ea529bcd2"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -12834,7 +12822,7 @@ const catalog = {
           "etoro-public:trade.real:write"
         ]
       ],
-      "descriptionForTool": "Cancel pending close order\n\nDELETE /api/v1/trading/execution/market-close-orders/{orderId}\n\n**Rate limit:** 20 requests per 60 seconds. This is a **shared quota** — the same budget is consumed by a group of related endpoints, so calling any of them reduces what is left for the others (you cannot call each at the full rate independently). Endpoints sharing this quota:\n- `DELETE /api/v1/trading/execution/limit-orders/{orderId}`\n- `DELETE /api/v1/trading/execution/market-open-orders/{orderId}`\n- `DELETE /api/v2/trading/execution/orders/{orderId}`\n- `DELETE /api/v3/trading/execution/orders/{orderId}`\n- `POST /api/v1/trading/execution/limit-orders`\n- `POST /api/v1/trading/execution/market-close-orders/positions/{positionId}`\n- `POST /api/v1/trading/execution/market-open-orders/by-amount`\n- `POST /api/v1/trading/execution/market-open-orders/by-units`\n- `POST /api/v2/trading/execution/orders`\n- `POST /api/v3/trading/execution/orders`\n\n---\n\nThis endpoint allows traders to cancel a previously placed market order for close before execution. If the order has already been processed, cancellation will not be possible. A 200 response confirms the cancellation request was received, not that the order was cancelled. Confirm with GET /api/v1/trading/info/real/close-orders/{orderId}, using the orderId of the close order you tried to cancel. If the DELETE response is lost (timeout or network error), do not resend the cancel - poll that GET endpoint with the same orderId. Units reported as executed in its positions[] array were closed before the cancel took effect; the remainder was not closed. No executed entries in positions[] means nothing was closed. Poll until statusID is terminal: 7 (CANCELED) = cancelled with nothing executed, 9 (CANCELED_PARTIALLY_FILLED) = cancelled after a partial fill (executed units in positions[]), 3 (FILLED) = fully executed before the cancel; 1, 2, 5, 6 and 11 are still pending.\n\nToolset source tag: Trading - Real.\n\nREAL-MONEY OPERATION. This can change real funds or positions. It requires the separate real-money opt-in and user confirmation by the MCP client.\n\nOAuth scope alternatives (any one listed alternative): etoro-public:real:write OR etoro-public:trade.real:write.\n\nRate limit: 20 requests per 60 seconds in a shared pool.\n\nx-request-id is generated when omitted. Reuse the returned request ID when checking an ambiguous outcome; non-idempotent mutations are not automatically retried.",
+      "descriptionForTool": "Cancel pending close order\n\nDELETE /api/v1/trading/execution/market-close-orders/{orderId}\n\n**Rate limit:** 20 requests per 60 seconds. This is a **shared quota** — the same budget is consumed by a group of related endpoints, so calling any of them reduces what is left for the others (you cannot call each at the full rate independently). Endpoints sharing this quota:\n- `DELETE /api/v1/trading/execution/limit-orders/{orderId}`\n- `DELETE /api/v1/trading/execution/market-open-orders/{orderId}`\n- `DELETE /api/v2/trading/execution/orders/{orderId}`\n- `DELETE /api/v3/trading/execution/orders/{orderId}`\n- `POST /api/v1/trading/execution/limit-orders`\n- `POST /api/v1/trading/execution/market-close-orders/positions/{positionId}`\n- `POST /api/v1/trading/execution/market-open-orders/by-amount`\n- `POST /api/v1/trading/execution/market-open-orders/by-units`\n- `POST /api/v2/trading/execution/orders`\n- `POST /api/v3/trading/execution/orders`\n\n**Higher limits for eToro Club members:** Silver 50, Gold 50, Platinum 100, Platinum+ 100 and Diamond 200 requests per 60 seconds, based on the eToro Club of the user the request is made for.\n\n---\n\nThis endpoint allows traders to cancel a previously placed market order for close before execution. If the order has already been processed, cancellation will not be possible. A 200 response confirms the cancellation request was received, not that the order was cancelled. Confirm with GET /api/v1/trading/info/real/close-orders/{orderId}, using the orderId of the close order you tried to cancel. If the DELETE response is lost (timeout or network error), do not resend the cancel - poll that GET endpoint with the same orderId. Units reported as executed in its positions[] array were closed before the cancel took effect; the remainder was not closed. No executed entries in positions[] means nothing was closed. Poll until statusID is terminal: 7 (CANCELED) = cancelled with nothing executed, 9 (CANCELED_PARTIALLY_FILLED) = cancelled after a partial fill (executed units in positions[]), 3 (FILLED) = fully executed before the cancel; 1, 2, 5, 6 and 11 are still pending.\n\nToolset source tag: Trading - Real.\n\nREAL-MONEY OPERATION. This can change real funds or positions. It requires the separate real-money opt-in and user confirmation by the MCP client.\n\nOAuth scope alternatives (any one listed alternative): etoro-public:real:write OR etoro-public:trade.real:write.\n\nRate limit: 20 requests per 60 seconds in a shared pool.\n\nx-request-id is generated when omitted. Reuse the returned request ID when checking an ambiguous outcome; non-idempotent mutations are not automatically retried.",
       "annotations": {
         "title": "Cancel pending close order",
         "readOnlyHint": false,
@@ -12851,7 +12839,7 @@ const catalog = {
         "Trading - Real"
       ],
       "summary": "Cancel pending open order",
-      "description": "**Rate limit:** 20 requests per 60 seconds. This is a **shared quota** — the same budget is consumed by a group of related endpoints, so calling any of them reduces what is left for the others (you cannot call each at the full rate independently). Endpoints sharing this quota:\n- `DELETE /api/v1/trading/execution/limit-orders/{orderId}`\n- `DELETE /api/v1/trading/execution/market-close-orders/{orderId}`\n- `DELETE /api/v2/trading/execution/orders/{orderId}`\n- `DELETE /api/v3/trading/execution/orders/{orderId}`\n- `POST /api/v1/trading/execution/limit-orders`\n- `POST /api/v1/trading/execution/market-close-orders/positions/{positionId}`\n- `POST /api/v1/trading/execution/market-open-orders/by-amount`\n- `POST /api/v1/trading/execution/market-open-orders/by-units`\n- `POST /api/v2/trading/execution/orders`\n- `POST /api/v3/trading/execution/orders`\n\n---\n\nThis endpoint allows traders to cancel a market order for open before execution. If the order has already been processed, cancellation will not be possible. A 200 response confirms the cancellation request was received, not that the order was cancelled - it may already have been executed. Confirm with GET /api/v1/trading/info/real/orders/{orderId}, using the orderId you tried to cancel.",
+      "description": "**Rate limit:** 20 requests per 60 seconds. This is a **shared quota** — the same budget is consumed by a group of related endpoints, so calling any of them reduces what is left for the others (you cannot call each at the full rate independently). Endpoints sharing this quota:\n- `DELETE /api/v1/trading/execution/limit-orders/{orderId}`\n- `DELETE /api/v1/trading/execution/market-close-orders/{orderId}`\n- `DELETE /api/v2/trading/execution/orders/{orderId}`\n- `DELETE /api/v3/trading/execution/orders/{orderId}`\n- `POST /api/v1/trading/execution/limit-orders`\n- `POST /api/v1/trading/execution/market-close-orders/positions/{positionId}`\n- `POST /api/v1/trading/execution/market-open-orders/by-amount`\n- `POST /api/v1/trading/execution/market-open-orders/by-units`\n- `POST /api/v2/trading/execution/orders`\n- `POST /api/v3/trading/execution/orders`\n\n**Higher limits for eToro Club members:** Silver 50, Gold 50, Platinum 100, Platinum+ 100 and Diamond 200 requests per 60 seconds, based on the eToro Club of the user the request is made for.\n\n---\n\nThis endpoint allows traders to cancel a market order for open before execution. If the order has already been processed, cancellation will not be possible. A 200 response confirms the cancellation request was received, not that the order was cancelled - it may already have been executed. Confirm with GET /api/v1/trading/info/real/orders/{orderId}, using the orderId you tried to cancel.",
       "sourceDeprecated": false,
       "readOnlyExtension": false,
       "realMoneyExtension": true,
@@ -12868,7 +12856,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "85fcdb45-66de-4e37-b6f0-3296977d16c6"
+              "8a64890e-4cc5-459b-aeea-7288b266c933"
             ],
             "format": "uuid",
             "type": "string"
@@ -12912,7 +12900,7 @@ const catalog = {
         },
         {
           "status": "429",
-          "description": "Too Many Requests — the shared rate limit (20 requests / 60s) was exceeded.",
+          "description": "Too Many Requests — the shared rate limit (20 requests / 60s, higher for eToro Club members) was exceeded.",
           "mediaType": null,
           "schema": null
         }
@@ -12974,7 +12962,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "85fcdb45-66de-4e37-b6f0-3296977d16c6"
+                  "8a64890e-4cc5-459b-aeea-7288b266c933"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -12999,7 +12987,7 @@ const catalog = {
           "etoro-public:trade.real:write"
         ]
       ],
-      "descriptionForTool": "Cancel pending open order\n\nDELETE /api/v1/trading/execution/market-open-orders/{orderId}\n\n**Rate limit:** 20 requests per 60 seconds. This is a **shared quota** — the same budget is consumed by a group of related endpoints, so calling any of them reduces what is left for the others (you cannot call each at the full rate independently). Endpoints sharing this quota:\n- `DELETE /api/v1/trading/execution/limit-orders/{orderId}`\n- `DELETE /api/v1/trading/execution/market-close-orders/{orderId}`\n- `DELETE /api/v2/trading/execution/orders/{orderId}`\n- `DELETE /api/v3/trading/execution/orders/{orderId}`\n- `POST /api/v1/trading/execution/limit-orders`\n- `POST /api/v1/trading/execution/market-close-orders/positions/{positionId}`\n- `POST /api/v1/trading/execution/market-open-orders/by-amount`\n- `POST /api/v1/trading/execution/market-open-orders/by-units`\n- `POST /api/v2/trading/execution/orders`\n- `POST /api/v3/trading/execution/orders`\n\n---\n\nThis endpoint allows traders to cancel a market order for open before execution. If the order has already been processed, cancellation will not be possible. A 200 response confirms the cancellation request was received, not that the order was cancelled - it may already have been executed. Confirm with GET /api/v1/trading/info/real/orders/{orderId}, using the orderId you tried to cancel.\n\nToolset source tag: Trading - Real.\n\nLEGACY operation. Enable legacy tools explicitly.\n\nREAL-MONEY OPERATION. This can change real funds or positions. It requires the separate real-money opt-in and user confirmation by the MCP client.\n\nOAuth scope alternatives (any one listed alternative): etoro-public:real:write OR etoro-public:trade.real:write.\n\nRate limit: 20 requests per 60 seconds in a shared pool.\n\nx-request-id is generated when omitted. Reuse the returned request ID when checking an ambiguous outcome; non-idempotent mutations are not automatically retried.",
+      "descriptionForTool": "Cancel pending open order\n\nDELETE /api/v1/trading/execution/market-open-orders/{orderId}\n\n**Rate limit:** 20 requests per 60 seconds. This is a **shared quota** — the same budget is consumed by a group of related endpoints, so calling any of them reduces what is left for the others (you cannot call each at the full rate independently). Endpoints sharing this quota:\n- `DELETE /api/v1/trading/execution/limit-orders/{orderId}`\n- `DELETE /api/v1/trading/execution/market-close-orders/{orderId}`\n- `DELETE /api/v2/trading/execution/orders/{orderId}`\n- `DELETE /api/v3/trading/execution/orders/{orderId}`\n- `POST /api/v1/trading/execution/limit-orders`\n- `POST /api/v1/trading/execution/market-close-orders/positions/{positionId}`\n- `POST /api/v1/trading/execution/market-open-orders/by-amount`\n- `POST /api/v1/trading/execution/market-open-orders/by-units`\n- `POST /api/v2/trading/execution/orders`\n- `POST /api/v3/trading/execution/orders`\n\n**Higher limits for eToro Club members:** Silver 50, Gold 50, Platinum 100, Platinum+ 100 and Diamond 200 requests per 60 seconds, based on the eToro Club of the user the request is made for.\n\n---\n\nThis endpoint allows traders to cancel a market order for open before execution. If the order has already been processed, cancellation will not be possible. A 200 response confirms the cancellation request was received, not that the order was cancelled - it may already have been executed. Confirm with GET /api/v1/trading/info/real/orders/{orderId}, using the orderId you tried to cancel.\n\nToolset source tag: Trading - Real.\n\nLEGACY operation. Enable legacy tools explicitly.\n\nREAL-MONEY OPERATION. This can change real funds or positions. It requires the separate real-money opt-in and user confirmation by the MCP client.\n\nOAuth scope alternatives (any one listed alternative): etoro-public:real:write OR etoro-public:trade.real:write.\n\nRate limit: 20 requests per 60 seconds in a shared pool.\n\nx-request-id is generated when omitted. Reuse the returned request ID when checking an ambiguous outcome; non-idempotent mutations are not automatically retried.",
       "annotations": {
         "title": "Cancel pending open order",
         "readOnlyHint": false,
@@ -13016,7 +13004,7 @@ const catalog = {
         "Trading - Real"
       ],
       "summary": "Cancels an order before it is executed",
-      "description": "**Rate limit:** 20 requests per 60 seconds. This is a **shared quota** — the same budget is consumed by a group of related endpoints, so calling any of them reduces what is left for the others (you cannot call each at the full rate independently). Endpoints sharing this quota:\n- `DELETE /api/v1/trading/execution/limit-orders/{orderId}`\n- `DELETE /api/v1/trading/execution/market-close-orders/{orderId}`\n- `DELETE /api/v1/trading/execution/market-open-orders/{orderId}`\n- `DELETE /api/v3/trading/execution/orders/{orderId}`\n- `POST /api/v1/trading/execution/limit-orders`\n- `POST /api/v1/trading/execution/market-close-orders/positions/{positionId}`\n- `POST /api/v1/trading/execution/market-open-orders/by-amount`\n- `POST /api/v1/trading/execution/market-open-orders/by-units`\n- `POST /api/v2/trading/execution/orders`\n- `POST /api/v3/trading/execution/orders`\n\n---\n\nThis endpoint sends a cancellation request to cancel an order before execution. An order can be cancelled if it is waiting for the market to open, or for the trigger rate to be published (MIT orders). The cancellation request may be successful, and the order is cancelled, or unsuccessful, and the order is not cancelled. This operation is idempotent when the order is already closed or cancelled. A 200 response confirms the cancellation request was accepted, not that the order was cancelled - it may already have executed. Confirm with GET /api/v2/trading/info/orders:lookup: status.id 7 (Canceled) or 9 (CanceledPartiallyFilled) means the cancellation took effect, while 6 (PendingCancel) means it is still being processed.",
+      "description": "**Rate limit:** 20 requests per 60 seconds. This is a **shared quota** — the same budget is consumed by a group of related endpoints, so calling any of them reduces what is left for the others (you cannot call each at the full rate independently). Endpoints sharing this quota:\n- `DELETE /api/v1/trading/execution/limit-orders/{orderId}`\n- `DELETE /api/v1/trading/execution/market-close-orders/{orderId}`\n- `DELETE /api/v1/trading/execution/market-open-orders/{orderId}`\n- `DELETE /api/v3/trading/execution/orders/{orderId}`\n- `POST /api/v1/trading/execution/limit-orders`\n- `POST /api/v1/trading/execution/market-close-orders/positions/{positionId}`\n- `POST /api/v1/trading/execution/market-open-orders/by-amount`\n- `POST /api/v1/trading/execution/market-open-orders/by-units`\n- `POST /api/v2/trading/execution/orders`\n- `POST /api/v3/trading/execution/orders`\n\n**Higher limits for eToro Club members:** Silver 50, Gold 50, Platinum 100, Platinum+ 100 and Diamond 200 requests per 60 seconds, based on the eToro Club of the user the request is made for.\n\n---\n\nThis endpoint sends a cancellation request to cancel an order before execution. An order can be cancelled if it is waiting for the market to open, or for the trigger rate to be published (MIT orders). The cancellation request may be successful, and the order is cancelled, or unsuccessful, and the order is not cancelled. This operation is idempotent when the order is already closed or cancelled. A 200 response confirms the cancellation request was accepted, not that the order was cancelled - it may already have executed. Confirm with GET /api/v2/trading/info/orders:lookup: status.id 7 (Canceled) or 9 (CanceledPartiallyFilled) means the cancellation took effect, while 6 (PendingCancel) means it is still being processed.",
       "sourceDeprecated": false,
       "readOnlyExtension": false,
       "realMoneyExtension": true,
@@ -13033,7 +13021,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "b0ad124e-726c-4961-a6e8-593413bd5293"
+              "9651e159-0e40-48d5-bc37-7a88c5f053e9"
             ],
             "format": "uuid",
             "type": "string"
@@ -13216,7 +13204,7 @@ const catalog = {
         },
         {
           "status": "429",
-          "description": "Too Many Requests — the shared rate limit (20 requests / 60s) was exceeded.",
+          "description": "Too Many Requests — the shared rate limit (20 requests / 60s, higher for eToro Club members) was exceeded.",
           "mediaType": null,
           "schema": null
         },
@@ -13284,7 +13272,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "b0ad124e-726c-4961-a6e8-593413bd5293"
+                  "9651e159-0e40-48d5-bc37-7a88c5f053e9"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -13309,7 +13297,7 @@ const catalog = {
           "etoro-public:trade.real:write"
         ]
       ],
-      "descriptionForTool": "Cancels an order before it is executed\n\nDELETE /api/v2/trading/execution/orders/{orderId}\n\n**Rate limit:** 20 requests per 60 seconds. This is a **shared quota** — the same budget is consumed by a group of related endpoints, so calling any of them reduces what is left for the others (you cannot call each at the full rate independently). Endpoints sharing this quota:\n- `DELETE /api/v1/trading/execution/limit-orders/{orderId}`\n- `DELETE /api/v1/trading/execution/market-close-orders/{orderId}`\n- `DELETE /api/v1/trading/execution/market-open-orders/{orderId}`\n- `DELETE /api/v3/trading/execution/orders/{orderId}`\n- `POST /api/v1/trading/execution/limit-orders`\n- `POST /api/v1/trading/execution/market-close-orders/positions/{positionId}`\n- `POST /api/v1/trading/execution/market-open-orders/by-amount`\n- `POST /api/v1/trading/execution/market-open-orders/by-units`\n- `POST /api/v2/trading/execution/orders`\n- `POST /api/v3/trading/execution/orders`\n\n---\n\nThis endpoint sends a cancellation request to cancel an order before execution. An order can be cancelled if it is waiting for the market to open, or for the trigger rate to be published (MIT orders). The cancellation request may be successful, and the order is cancelled, or unsuccessful, and the order is not cancelled. This operation is idempotent when the order is already closed or cancelled. A 200 response confirms the cancellation request was accepted, not that the order was cancelled - it may already have executed. Confirm with GET /api/v2/trading/info/orders:lookup: status.id 7 (Canceled) or 9 (CanceledPartiallyFilled) means the cancellation took effect, while 6 (PendingCancel) means it is still being processed.\n\nToolset source tag: Trading - Real.\n\nREAL-MONEY OPERATION. This can change real funds or positions. It requires the separate real-money opt-in and user confirmation by the MCP client.\n\nOAuth scope alternatives (any one listed alternative): etoro-public:real:write OR etoro-public:trade.real:write.\n\nRate limit: 20 requests per 60 seconds in a shared pool.\n\nx-request-id is generated when omitted. Reuse the returned request ID when checking an ambiguous outcome; non-idempotent mutations are not automatically retried.",
+      "descriptionForTool": "Cancels an order before it is executed\n\nDELETE /api/v2/trading/execution/orders/{orderId}\n\n**Rate limit:** 20 requests per 60 seconds. This is a **shared quota** — the same budget is consumed by a group of related endpoints, so calling any of them reduces what is left for the others (you cannot call each at the full rate independently). Endpoints sharing this quota:\n- `DELETE /api/v1/trading/execution/limit-orders/{orderId}`\n- `DELETE /api/v1/trading/execution/market-close-orders/{orderId}`\n- `DELETE /api/v1/trading/execution/market-open-orders/{orderId}`\n- `DELETE /api/v3/trading/execution/orders/{orderId}`\n- `POST /api/v1/trading/execution/limit-orders`\n- `POST /api/v1/trading/execution/market-close-orders/positions/{positionId}`\n- `POST /api/v1/trading/execution/market-open-orders/by-amount`\n- `POST /api/v1/trading/execution/market-open-orders/by-units`\n- `POST /api/v2/trading/execution/orders`\n- `POST /api/v3/trading/execution/orders`\n\n**Higher limits for eToro Club members:** Silver 50, Gold 50, Platinum 100, Platinum+ 100 and Diamond 200 requests per 60 seconds, based on the eToro Club of the user the request is made for.\n\n---\n\nThis endpoint sends a cancellation request to cancel an order before execution. An order can be cancelled if it is waiting for the market to open, or for the trigger rate to be published (MIT orders). The cancellation request may be successful, and the order is cancelled, or unsuccessful, and the order is not cancelled. This operation is idempotent when the order is already closed or cancelled. A 200 response confirms the cancellation request was accepted, not that the order was cancelled - it may already have executed. Confirm with GET /api/v2/trading/info/orders:lookup: status.id 7 (Canceled) or 9 (CanceledPartiallyFilled) means the cancellation took effect, while 6 (PendingCancel) means it is still being processed.\n\nToolset source tag: Trading - Real.\n\nREAL-MONEY OPERATION. This can change real funds or positions. It requires the separate real-money opt-in and user confirmation by the MCP client.\n\nOAuth scope alternatives (any one listed alternative): etoro-public:real:write OR etoro-public:trade.real:write.\n\nRate limit: 20 requests per 60 seconds in a shared pool.\n\nx-request-id is generated when omitted. Reuse the returned request ID when checking an ambiguous outcome; non-idempotent mutations are not automatically retried.",
       "annotations": {
         "title": "Cancels an order before it is executed",
         "readOnlyHint": false,
@@ -13326,7 +13314,7 @@ const catalog = {
         "Trading - Real"
       ],
       "summary": "Request cancellation of a pending order",
-      "description": "**Rate limit:** 20 requests per 60 seconds. This is a **shared quota** — the same budget is consumed by a group of related endpoints, so calling any of them reduces what is left for the others (you cannot call each at the full rate independently). Endpoints sharing this quota:\n- `DELETE /api/v1/trading/execution/limit-orders/{orderId}`\n- `DELETE /api/v1/trading/execution/market-close-orders/{orderId}`\n- `DELETE /api/v1/trading/execution/market-open-orders/{orderId}`\n- `DELETE /api/v2/trading/execution/orders/{orderId}`\n- `POST /api/v1/trading/execution/limit-orders`\n- `POST /api/v1/trading/execution/market-close-orders/positions/{positionId}`\n- `POST /api/v1/trading/execution/market-open-orders/by-amount`\n- `POST /api/v1/trading/execution/market-open-orders/by-units`\n- `POST /api/v2/trading/execution/orders`\n- `POST /api/v3/trading/execution/orders`\n\n---\n\nThis endpoint sends a cancellation request to cancel an order before execution. An order can be cancelled if it is waiting for the market to open, or for the trigger rate to be published (MIT orders). The cancellation request may be successful, and the order is cancelled, or unsuccessful, and the order is not cancelled. This operation is idempotent when the order is already closed or cancelled. A 202 response confirms the cancellation request was accepted, not that the order was cancelled - it may already have executed. Confirm with GET /api/v2/trading/info/orders:lookup: status.id 7 (Canceled) or 9 (CanceledPartiallyFilled) means the cancellation took effect, while 6 (PendingCancel) means it is still being processed.",
+      "description": "**Rate limit:** 20 requests per 60 seconds. This is a **shared quota** — the same budget is consumed by a group of related endpoints, so calling any of them reduces what is left for the others (you cannot call each at the full rate independently). Endpoints sharing this quota:\n- `DELETE /api/v1/trading/execution/limit-orders/{orderId}`\n- `DELETE /api/v1/trading/execution/market-close-orders/{orderId}`\n- `DELETE /api/v1/trading/execution/market-open-orders/{orderId}`\n- `DELETE /api/v2/trading/execution/orders/{orderId}`\n- `POST /api/v1/trading/execution/limit-orders`\n- `POST /api/v1/trading/execution/market-close-orders/positions/{positionId}`\n- `POST /api/v1/trading/execution/market-open-orders/by-amount`\n- `POST /api/v1/trading/execution/market-open-orders/by-units`\n- `POST /api/v2/trading/execution/orders`\n- `POST /api/v3/trading/execution/orders`\n\n**Higher limits for eToro Club members:** Silver 50, Gold 50, Platinum 100, Platinum+ 100 and Diamond 200 requests per 60 seconds, based on the eToro Club of the user the request is made for.\n\n---\n\nThis endpoint sends a cancellation request to cancel an order before execution. An order can be cancelled if it is waiting for the market to open, or for the trigger rate to be published (MIT orders). The cancellation request may be successful, and the order is cancelled, or unsuccessful, and the order is not cancelled. This operation is idempotent when the order is already closed or cancelled. A 202 response confirms the cancellation request was accepted, not that the order was cancelled - it may already have executed. Confirm with GET /api/v2/trading/info/orders:lookup: status.id 7 (Canceled) or 9 (CanceledPartiallyFilled) means the cancellation took effect, while 6 (PendingCancel) means it is still being processed.",
       "sourceDeprecated": false,
       "readOnlyExtension": false,
       "realMoneyExtension": false,
@@ -13343,7 +13331,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "cef7410c-2d50-4b66-a183-2b50842f76a7"
+              "27d503a2-c657-45a5-a915-6e2bfff96d61"
             ],
             "format": "uuid",
             "type": "string"
@@ -13588,7 +13576,7 @@ const catalog = {
         },
         {
           "status": "429",
-          "description": "Too Many Requests — the shared rate limit (20 requests / 60s) was exceeded.",
+          "description": "Too Many Requests — the shared rate limit (20 requests / 60s, higher for eToro Club members) was exceeded.",
           "mediaType": null,
           "schema": null
         },
@@ -13656,7 +13644,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "cef7410c-2d50-4b66-a183-2b50842f76a7"
+                  "27d503a2-c657-45a5-a915-6e2bfff96d61"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -13681,7 +13669,7 @@ const catalog = {
           "etoro-public:trade.real:write"
         ]
       ],
-      "descriptionForTool": "Request cancellation of a pending order\n\nDELETE /api/v3/trading/execution/orders/{orderId}\n\n**Rate limit:** 20 requests per 60 seconds. This is a **shared quota** — the same budget is consumed by a group of related endpoints, so calling any of them reduces what is left for the others (you cannot call each at the full rate independently). Endpoints sharing this quota:\n- `DELETE /api/v1/trading/execution/limit-orders/{orderId}`\n- `DELETE /api/v1/trading/execution/market-close-orders/{orderId}`\n- `DELETE /api/v1/trading/execution/market-open-orders/{orderId}`\n- `DELETE /api/v2/trading/execution/orders/{orderId}`\n- `POST /api/v1/trading/execution/limit-orders`\n- `POST /api/v1/trading/execution/market-close-orders/positions/{positionId}`\n- `POST /api/v1/trading/execution/market-open-orders/by-amount`\n- `POST /api/v1/trading/execution/market-open-orders/by-units`\n- `POST /api/v2/trading/execution/orders`\n- `POST /api/v3/trading/execution/orders`\n\n---\n\nThis endpoint sends a cancellation request to cancel an order before execution. An order can be cancelled if it is waiting for the market to open, or for the trigger rate to be published (MIT orders). The cancellation request may be successful, and the order is cancelled, or unsuccessful, and the order is not cancelled. This operation is idempotent when the order is already closed or cancelled. A 202 response confirms the cancellation request was accepted, not that the order was cancelled - it may already have executed. Confirm with GET /api/v2/trading/info/orders:lookup: status.id 7 (Canceled) or 9 (CanceledPartiallyFilled) means the cancellation took effect, while 6 (PendingCancel) means it is still being processed.\n\nToolset source tag: Trading - Real.\n\nREAL-MONEY OPERATION. This can change real funds or positions. It requires the separate real-money opt-in and user confirmation by the MCP client.\n\nOAuth scope alternatives (any one listed alternative): etoro-public:real:write OR etoro-public:trade.real:write.\n\nRate limit: 20 requests per 60 seconds in a shared pool.\n\nx-request-id is generated when omitted. Reuse the returned request ID when checking an ambiguous outcome; non-idempotent mutations are not automatically retried.",
+      "descriptionForTool": "Request cancellation of a pending order\n\nDELETE /api/v3/trading/execution/orders/{orderId}\n\n**Rate limit:** 20 requests per 60 seconds. This is a **shared quota** — the same budget is consumed by a group of related endpoints, so calling any of them reduces what is left for the others (you cannot call each at the full rate independently). Endpoints sharing this quota:\n- `DELETE /api/v1/trading/execution/limit-orders/{orderId}`\n- `DELETE /api/v1/trading/execution/market-close-orders/{orderId}`\n- `DELETE /api/v1/trading/execution/market-open-orders/{orderId}`\n- `DELETE /api/v2/trading/execution/orders/{orderId}`\n- `POST /api/v1/trading/execution/limit-orders`\n- `POST /api/v1/trading/execution/market-close-orders/positions/{positionId}`\n- `POST /api/v1/trading/execution/market-open-orders/by-amount`\n- `POST /api/v1/trading/execution/market-open-orders/by-units`\n- `POST /api/v2/trading/execution/orders`\n- `POST /api/v3/trading/execution/orders`\n\n**Higher limits for eToro Club members:** Silver 50, Gold 50, Platinum 100, Platinum+ 100 and Diamond 200 requests per 60 seconds, based on the eToro Club of the user the request is made for.\n\n---\n\nThis endpoint sends a cancellation request to cancel an order before execution. An order can be cancelled if it is waiting for the market to open, or for the trigger rate to be published (MIT orders). The cancellation request may be successful, and the order is cancelled, or unsuccessful, and the order is not cancelled. This operation is idempotent when the order is already closed or cancelled. A 202 response confirms the cancellation request was accepted, not that the order was cancelled - it may already have executed. Confirm with GET /api/v2/trading/info/orders:lookup: status.id 7 (Canceled) or 9 (CanceledPartiallyFilled) means the cancellation took effect, while 6 (PendingCancel) means it is still being processed.\n\nToolset source tag: Trading - Real.\n\nREAL-MONEY OPERATION. This can change real funds or positions. It requires the separate real-money opt-in and user confirmation by the MCP client.\n\nOAuth scope alternatives (any one listed alternative): etoro-public:real:write OR etoro-public:trade.real:write.\n\nRate limit: 20 requests per 60 seconds in a shared pool.\n\nx-request-id is generated when omitted. Reuse the returned request ID when checking an ambiguous outcome; non-idempotent mutations are not automatically retried.",
       "annotations": {
         "title": "Request cancellation of a pending order",
         "readOnlyHint": false,
@@ -13715,7 +13703,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "e1fbadc1-99c6-4c96-b2e9-1675d9a9bdb3"
+              "49bcaa00-57c3-4699-86a3-e8e515a3d1d6"
             ],
             "format": "uuid",
             "type": "string"
@@ -13811,7 +13799,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "e1fbadc1-99c6-4c96-b2e9-1675d9a9bdb3"
+                  "49bcaa00-57c3-4699-86a3-e8e515a3d1d6"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -13873,7 +13861,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "149cd379-d1ab-498e-b926-f7ed68718feb"
+              "8300161d-7761-46d5-b86b-648c91b32d2a"
             ],
             "format": "uuid",
             "type": "string"
@@ -13980,7 +13968,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "149cd379-d1ab-498e-b926-f7ed68718feb"
+                  "8300161d-7761-46d5-b86b-648c91b32d2a"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -14162,7 +14150,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "34312002-c763-4e3b-9daa-66972ce2d22c"
+              "c92e7ba2-bdf7-40dd-9502-6ad7682d2037"
             ],
             "format": "uuid",
             "type": "string"
@@ -14446,7 +14434,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "34312002-c763-4e3b-9daa-66972ce2d22c"
+                  "c92e7ba2-bdf7-40dd-9502-6ad7682d2037"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -14508,7 +14496,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "a7479811-93b3-45dd-b875-d919c13bff11"
+              "af7a7040-4d8e-4632-b078-d2ef22f293d1"
             ],
             "format": "uuid",
             "type": "string"
@@ -14658,7 +14646,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "a7479811-93b3-45dd-b875-d919c13bff11"
+                  "af7a7040-4d8e-4632-b078-d2ef22f293d1"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -14697,7 +14685,7 @@ const catalog = {
         "Trading - Real"
       ],
       "summary": "Get aggregated portfolio snapshot",
-      "description": "**Rate limit:** 60 requests per 60 seconds. This is a **shared quota** — the same budget is consumed by a group of related endpoints, so calling any of them reduces what is left for the others (you cannot call each at the full rate independently). Endpoints sharing this quota:\n- `POST /api/v1/trading/info/aggregate-portfolio`\n\n---\n\nReturns a complete snapshot of the authenticated user's investment portfolio, organized by asset. The response includes account-level balances and equity, individually held positions grouped by asset, and any copy-trading relationships the user has active. Use the instrumentIds filter to scope results to a specific set of assets, or mirrorIds to isolate specific copy-trading relationships. Account totals always reflect the full portfolio regardless of filters applied.",
+      "description": "**Rate limit:** 60 requests per 60 seconds. This is a **shared quota** — the same budget is consumed by a group of related endpoints, so calling any of them reduces what is left for the others (you cannot call each at the full rate independently). Endpoints sharing this quota:\n- `POST /api/v1/trading/info/aggregate-portfolio`\n\n---\n\nReturns a complete snapshot of the authenticated user's investment portfolio, organized by asset. The response includes account-level balances and equity, individually held positions grouped by asset, and any copy-trading relationships the user has active. Use the instrumentIds filter to scope results to a specific set of assets, or mirrorIds to isolate specific copy-trading relationships. Account totals always reflect the full portfolio regardless of filters applied.\n\nAlso available as `GET /api/v1/trading/info/real/aggregate-portfolio` (the same operation, permissions and rate limit), matching the `/real/` and `/demo/` naming of the other trading routes.",
       "sourceDeprecated": false,
       "readOnlyExtension": false,
       "realMoneyExtension": false,
@@ -14714,7 +14702,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "a5306b48-0e49-45ee-a2ff-992bbefdc2d2"
+              "be4d0aa8-2d5f-4db1-929b-56e1f9ce0506"
             ],
             "format": "uuid",
             "type": "string"
@@ -15244,7 +15232,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "a5306b48-0e49-45ee-a2ff-992bbefdc2d2"
+                  "be4d0aa8-2d5f-4db1-929b-56e1f9ce0506"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -15263,7 +15251,7 @@ const catalog = {
           "etoro-public:trade.real:read"
         ]
       ],
-      "descriptionForTool": "Get aggregated portfolio snapshot\n\nGET /api/v1/trading/info/aggregate-portfolio\n\n**Rate limit:** 60 requests per 60 seconds. This is a **shared quota** — the same budget is consumed by a group of related endpoints, so calling any of them reduces what is left for the others (you cannot call each at the full rate independently). Endpoints sharing this quota:\n- `POST /api/v1/trading/info/aggregate-portfolio`\n\n---\n\nReturns a complete snapshot of the authenticated user's investment portfolio, organized by asset. The response includes account-level balances and equity, individually held positions grouped by asset, and any copy-trading relationships the user has active. Use the instrumentIds filter to scope results to a specific set of assets, or mirrorIds to isolate specific copy-trading relationships. Account totals always reflect the full portfolio regardless of filters applied.\n\nToolset source tag: Trading - Real.\n\nOAuth scope alternatives (any one listed alternative): etoro-public:trade.real:read.\n\nRate limit: 60 requests per 60 seconds in a shared pool.\n\nx-request-id is generated when omitted. Reuse the returned request ID when checking an ambiguous outcome; non-idempotent mutations are not automatically retried.",
+      "descriptionForTool": "Get aggregated portfolio snapshot\n\nGET /api/v1/trading/info/aggregate-portfolio\n\n**Rate limit:** 60 requests per 60 seconds. This is a **shared quota** — the same budget is consumed by a group of related endpoints, so calling any of them reduces what is left for the others (you cannot call each at the full rate independently). Endpoints sharing this quota:\n- `POST /api/v1/trading/info/aggregate-portfolio`\n\n---\n\nReturns a complete snapshot of the authenticated user's investment portfolio, organized by asset. The response includes account-level balances and equity, individually held positions grouped by asset, and any copy-trading relationships the user has active. Use the instrumentIds filter to scope results to a specific set of assets, or mirrorIds to isolate specific copy-trading relationships. Account totals always reflect the full portfolio regardless of filters applied.\n\nAlso available as `GET /api/v1/trading/info/real/aggregate-portfolio` (the same operation, permissions and rate limit), matching the `/real/` and `/demo/` naming of the other trading routes.\n\nToolset source tag: Trading - Real.\n\nOAuth scope alternatives (any one listed alternative): etoro-public:trade.real:read.\n\nRate limit: 60 requests per 60 seconds in a shared pool.\n\nx-request-id is generated when omitted. Reuse the returned request ID when checking an ambiguous outcome; non-idempotent mutations are not automatically retried.",
       "annotations": {
         "title": "Get aggregated portfolio snapshot",
         "readOnlyHint": true,
@@ -15297,7 +15285,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "5241a64c-0cd5-48fa-8bd0-caa9184fb8bc"
+              "bae076cb-c44f-4e00-b329-d98cb9d7f570"
             ],
             "format": "uuid",
             "type": "string"
@@ -15827,7 +15815,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "5241a64c-0cd5-48fa-8bd0-caa9184fb8bc"
+                  "bae076cb-c44f-4e00-b329-d98cb9d7f570"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -15880,7 +15868,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "116b0115-c65c-421c-8b5d-7e90090ec476"
+              "32b06be5-8463-408e-a278-dd9f78aa4a5a"
             ],
             "format": "uuid",
             "type": "string"
@@ -16065,7 +16053,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "116b0115-c65c-421c-8b5d-7e90090ec476"
+                  "32b06be5-8463-408e-a278-dd9f78aa4a5a"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -16121,7 +16109,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "b1416bf0-f4da-46bf-bb3c-0f432a0b4fa2"
+              "ff047d53-668a-4978-9530-8b99114799c4"
             ],
             "format": "uuid",
             "type": "string"
@@ -16679,7 +16667,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "b1416bf0-f4da-46bf-bb3c-0f432a0b4fa2"
+                  "ff047d53-668a-4978-9530-8b99114799c4"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -16750,7 +16738,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "09ad5749-b9f1-4a2d-b8b4-05829ff399cb"
+              "0683a34d-9cae-458f-aead-9ea933592da0"
             ],
             "format": "uuid",
             "type": "string"
@@ -17325,7 +17313,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "09ad5749-b9f1-4a2d-b8b4-05829ff399cb"
+                  "0683a34d-9cae-458f-aead-9ea933592da0"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -17399,7 +17387,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "9ae76a0c-fd81-49ec-8339-0e802f92ada1"
+              "b2810c78-6205-489b-ad82-62b30737bc32"
             ],
             "format": "uuid",
             "type": "string"
@@ -17941,7 +17929,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "9ae76a0c-fd81-49ec-8339-0e802f92ada1"
+                  "b2810c78-6205-489b-ad82-62b30737bc32"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -17994,7 +17982,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "55aec9a6-fd35-4527-997d-e4bb2c9e2a2b"
+              "830a0f81-a7e0-4d36-a179-c777b59883f7"
             ],
             "format": "uuid",
             "type": "string"
@@ -18562,7 +18550,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "55aec9a6-fd35-4527-997d-e4bb2c9e2a2b"
+                  "830a0f81-a7e0-4d36-a179-c777b59883f7"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -18612,427 +18600,6 @@ const catalog = {
       }
     },
     {
-      "operationId": "getClosedPositionEventsHistory",
-      "method": "GET",
-      "path": "/api/v1/data/positions/closed-events/history",
-      "tags": [
-        "Data"
-      ],
-      "summary": "Get the caller's closed position event history counts",
-      "description": "**Rate limit:** 60 requests per 60 seconds. This is the **default shared quota** — it is shared with every other endpoint that has no dedicated limit, so requests across those endpoints all draw from the same budget.\n\n---\n\nReturns the calling customer's historical count of closed position events, broken down by close year and asset type, one entry per (closeYear, assetType) combination sorted ascending by year then asset type. This is user-scoped: the caller is identified by their own gateway-issued GCID, not a path or query parameter, so it always answers for 'me'. Results are returned under `results` with a `pagination` block; a customer with no closed-position history returns 200 with an empty `results` array, not 404 - there is no distinguishable 'not found' state for this endpoint.",
-      "sourceDeprecated": false,
-      "readOnlyExtension": false,
-      "realMoneyExtension": false,
-      "parameters": [
-        {
-          "name": "x-request-id",
-          "in": "header",
-          "required": true,
-          "deprecated": false,
-          "description": "A unique request identifier.",
-          "style": "simple",
-          "explode": false,
-          "allowReserved": false,
-          "allowEmptyValue": false,
-          "schema": {
-            "examples": [
-              "03f7fdf4-1a89-47d3-86b2-9f2201f3efba"
-            ],
-            "format": "uuid",
-            "type": "string"
-          }
-        },
-        {
-          "name": "page",
-          "in": "query",
-          "required": false,
-          "deprecated": false,
-          "description": "1-based page number to return.",
-          "style": "form",
-          "explode": true,
-          "allowReserved": false,
-          "allowEmptyValue": false,
-          "schema": {
-            "default": 1,
-            "format": "int32",
-            "minimum": 1,
-            "type": "integer"
-          }
-        },
-        {
-          "name": "pageSize",
-          "in": "query",
-          "required": false,
-          "deprecated": false,
-          "description": "Items per page. Defaults to 50, maximum 500.",
-          "style": "form",
-          "explode": true,
-          "allowReserved": false,
-          "allowEmptyValue": false,
-          "schema": {
-            "default": 50,
-            "format": "int32",
-            "maximum": 500,
-            "minimum": 1,
-            "type": "integer"
-          }
-        }
-      ],
-      "requestBody": null,
-      "responses": [
-        {
-          "status": "200",
-          "description": "One page of the caller's closed position event history counts, oldest year first.",
-          "mediaType": "application/json",
-          "schema": {
-            "$ref": "#/$defs/ClosedPositionEventsHistoryPage",
-            "$defs": {
-              "ClosedPositionEventsHistoryPage": {
-                "description": "One page of closed-position history entries. The collection is a property of this object rather than a bare top-level array, so further fields can be added without a breaking change.",
-                "properties": {
-                  "pagination": {
-                    "$ref": "#/$defs/Pagination"
-                  },
-                  "results": {
-                    "description": "History entries for this page, oldest close year first.",
-                    "items": {
-                      "$ref": "#/$defs/ClosedPositionEventsHistoryItem"
-                    },
-                    "type": "array"
-                  }
-                },
-                "required": [
-                  "results",
-                  "pagination"
-                ],
-                "type": "object"
-              },
-              "Pagination": {
-                "description": "Offset pagination metadata for a collection response.",
-                "properties": {
-                  "hasNext": {
-                    "description": "Whether a further page exists after this one.",
-                    "examples": [
-                      false
-                    ],
-                    "type": "boolean"
-                  },
-                  "page": {
-                    "description": "1-based index of the page returned.",
-                    "examples": [
-                      1
-                    ],
-                    "format": "int32",
-                    "type": "integer"
-                  },
-                  "pageSize": {
-                    "description": "Maximum number of items that could be returned on this page.",
-                    "examples": [
-                      50
-                    ],
-                    "format": "int32",
-                    "type": "integer"
-                  }
-                },
-                "required": [
-                  "page",
-                  "pageSize",
-                  "hasNext"
-                ],
-                "type": "object"
-              },
-              "ClosedPositionEventsHistoryItem": {
-                "description": "One closed-position history entry: the count of closed position events for a single close year and asset type.",
-                "properties": {
-                  "assetType": {
-                    "description": "Asset type of the closed positions counted in this entry.",
-                    "examples": [
-                      "Stocks"
-                    ],
-                    "type": "string"
-                  },
-                  "closeYear": {
-                    "description": "Calendar year the position events closed in.",
-                    "examples": [
-                      2023
-                    ],
-                    "format": "int32",
-                    "type": "integer"
-                  },
-                  "closedPositionEvents": {
-                    "description": "Count of closed position events for this close year and asset type.",
-                    "examples": [
-                      4
-                    ],
-                    "format": "int32",
-                    "type": "integer"
-                  }
-                },
-                "required": [
-                  "closeYear",
-                  "assetType",
-                  "closedPositionEvents"
-                ],
-                "type": "object"
-              }
-            }
-          }
-        },
-        {
-          "status": "400",
-          "description": "The page or pageSize query parameter is out of range.",
-          "mediaType": "application/json",
-          "schema": {
-            "$ref": "#/$defs/DataApiError",
-            "$defs": {
-              "DataApiError": {
-                "description": "Error envelope returned by the data platform upstream. Response metadata is not in the body: the correlation id, the request id and the timestamp are returned as the `X-Correlation-Id`, `X-Request-Id` and `X-Timestamp` response headers. Quote `X-Correlation-Id` to eToro support to find the request in logs.",
-                "properties": {
-                  "error": {
-                    "properties": {
-                      "code": {
-                        "description": "Stable machine-readable error code, UPPER_SNAKE_CASE.",
-                        "type": "string"
-                      },
-                      "message": {
-                        "description": "Human-readable description. Not intended for display to end users.",
-                        "type": "string"
-                      }
-                    },
-                    "required": [
-                      "code",
-                      "message"
-                    ],
-                    "type": "object"
-                  },
-                  "success": {
-                    "description": "Always false on an error response.",
-                    "examples": [
-                      false
-                    ],
-                    "type": "boolean"
-                  }
-                },
-                "required": [
-                  "success",
-                  "error"
-                ],
-                "type": "object"
-              }
-            }
-          }
-        },
-        {
-          "status": "401",
-          "description": "The gateway did not inject a GCID for this request.",
-          "mediaType": "application/json",
-          "schema": {
-            "$ref": "#/$defs/DataApiError",
-            "$defs": {
-              "DataApiError": {
-                "description": "Error envelope returned by the data platform upstream. Response metadata is not in the body: the correlation id, the request id and the timestamp are returned as the `X-Correlation-Id`, `X-Request-Id` and `X-Timestamp` response headers. Quote `X-Correlation-Id` to eToro support to find the request in logs.",
-                "properties": {
-                  "error": {
-                    "properties": {
-                      "code": {
-                        "description": "Stable machine-readable error code, UPPER_SNAKE_CASE.",
-                        "type": "string"
-                      },
-                      "message": {
-                        "description": "Human-readable description. Not intended for display to end users.",
-                        "type": "string"
-                      }
-                    },
-                    "required": [
-                      "code",
-                      "message"
-                    ],
-                    "type": "object"
-                  },
-                  "success": {
-                    "description": "Always false on an error response.",
-                    "examples": [
-                      false
-                    ],
-                    "type": "boolean"
-                  }
-                },
-                "required": [
-                  "success",
-                  "error"
-                ],
-                "type": "object"
-              }
-            }
-          }
-        },
-        {
-          "status": "429",
-          "description": "Too Many Requests — the shared rate limit (60 requests / 60s) was exceeded.",
-          "mediaType": null,
-          "schema": null
-        },
-        {
-          "status": "503",
-          "description": "The serving dependency is temporarily unavailable; the upstream already retried with backoff before returning this. Safe to retry.",
-          "mediaType": "application/json",
-          "schema": {
-            "$ref": "#/$defs/DataApiError",
-            "$defs": {
-              "DataApiError": {
-                "description": "Error envelope returned by the data platform upstream. Response metadata is not in the body: the correlation id, the request id and the timestamp are returned as the `X-Correlation-Id`, `X-Request-Id` and `X-Timestamp` response headers. Quote `X-Correlation-Id` to eToro support to find the request in logs.",
-                "properties": {
-                  "error": {
-                    "properties": {
-                      "code": {
-                        "description": "Stable machine-readable error code, UPPER_SNAKE_CASE.",
-                        "type": "string"
-                      },
-                      "message": {
-                        "description": "Human-readable description. Not intended for display to end users.",
-                        "type": "string"
-                      }
-                    },
-                    "required": [
-                      "code",
-                      "message"
-                    ],
-                    "type": "object"
-                  },
-                  "success": {
-                    "description": "Always false on an error response.",
-                    "examples": [
-                      false
-                    ],
-                    "type": "boolean"
-                  }
-                },
-                "required": [
-                  "success",
-                  "error"
-                ],
-                "type": "object"
-              }
-            }
-          }
-        }
-      ],
-      "security": [
-        {
-          "apiKeyAuth": [],
-          "userKeyAuth": []
-        },
-        {
-          "oauth2": [
-            "etoro-public:real:read"
-          ]
-        },
-        {
-          "oauth2": [
-            "etoro-public:demo:read"
-          ]
-        },
-        {
-          "oauth2": [
-            "etoro-public:real:write"
-          ]
-        },
-        {
-          "oauth2": [
-            "etoro-public:demo:write"
-          ]
-        },
-        {
-          "oauth2": [
-            "etoro-public:trade.real:read"
-          ]
-        },
-        {
-          "oauth2": [
-            "etoro-public:trade.demo:read"
-          ]
-        }
-      ],
-      "rateLimit": {
-        "limit": 60,
-        "window": 60,
-        "shared": true,
-        "defaultPool": true,
-        "sharedWith": []
-      },
-      "inputSchema": {
-        "type": "object",
-        "additionalProperties": false,
-        "properties": {
-          "query": {
-            "type": "object",
-            "additionalProperties": false,
-            "properties": {
-              "page": {
-                "default": 1,
-                "format": "int32",
-                "minimum": 1,
-                "type": "integer"
-              },
-              "pageSize": {
-                "default": 50,
-                "format": "int32",
-                "maximum": 500,
-                "minimum": 1,
-                "type": "integer"
-              }
-            }
-          },
-          "headers": {
-            "type": "object",
-            "additionalProperties": false,
-            "properties": {
-              "x-request-id": {
-                "examples": [
-                  "03f7fdf4-1a89-47d3-86b2-9f2201f3efba"
-                ],
-                "format": "uuid",
-                "type": "string"
-              }
-            }
-          }
-        }
-      },
-      "toolsetId": "data",
-      "deprecated": false,
-      "replacementOperationId": null,
-      "readOnly": true,
-      "realMoneyMutation": false,
-      "oauthScopeAlternatives": [
-        [
-          "etoro-public:real:read"
-        ],
-        [
-          "etoro-public:demo:read"
-        ],
-        [
-          "etoro-public:real:write"
-        ],
-        [
-          "etoro-public:demo:write"
-        ],
-        [
-          "etoro-public:trade.real:read"
-        ],
-        [
-          "etoro-public:trade.demo:read"
-        ]
-      ],
-      "descriptionForTool": "Get the caller's closed position event history counts\n\nGET /api/v1/data/positions/closed-events/history\n\n**Rate limit:** 60 requests per 60 seconds. This is the **default shared quota** — it is shared with every other endpoint that has no dedicated limit, so requests across those endpoints all draw from the same budget.\n\n---\n\nReturns the calling customer's historical count of closed position events, broken down by close year and asset type, one entry per (closeYear, assetType) combination sorted ascending by year then asset type. This is user-scoped: the caller is identified by their own gateway-issued GCID, not a path or query parameter, so it always answers for 'me'. Results are returned under `results` with a `pagination` block; a customer with no closed-position history returns 200 with an empty `results` array, not 404 - there is no distinguishable 'not found' state for this endpoint.\n\nToolset source tag: Data.\n\nOAuth scope alternatives (any one listed alternative): etoro-public:real:read OR etoro-public:demo:read OR etoro-public:real:write OR etoro-public:demo:write OR etoro-public:trade.real:read OR etoro-public:trade.demo:read.\n\nRate limit: 60 requests per 60 seconds in the default shared pool.\n\nx-request-id is generated when omitted. Reuse the returned request ID when checking an ambiguous outcome; non-idempotent mutations are not automatically retried.",
-      "annotations": {
-        "title": "Get the caller's closed position event history counts",
-        "readOnlyHint": true,
-        "destructiveHint": false,
-        "idempotentHint": true,
-        "openWorldHint": true
-      }
-    },
-    {
       "operationId": "getClubs",
       "method": "GET",
       "path": "/api/v1/clubs",
@@ -19057,7 +18624,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "d978c497-6044-4969-8b6a-a1ef4ad31734"
+              "26b8cdf7-8dde-4785-9898-6dff2f6c8a93"
             ],
             "format": "uuid",
             "type": "string"
@@ -19827,7 +19394,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "d978c497-6044-4969-8b6a-a1ef4ad31734"
+                  "26b8cdf7-8dde-4785-9898-6dff2f6c8a93"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -19880,7 +19447,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "7cb2f1cd-ecff-4103-9400-1e3d9eef5cf5"
+              "aef199c9-938d-43c2-ba41-6ef6505c0266"
             ],
             "format": "uuid",
             "type": "string"
@@ -20179,7 +19746,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "7cb2f1cd-ecff-4103-9400-1e3d9eef5cf5"
+                  "aef199c9-938d-43c2-ba41-6ef6505c0266"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -20244,7 +19811,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "4d939e88-ad3c-4122-b161-d79c0acc2f8f"
+              "7876286d-82c0-429f-a5eb-b62449a5ef13"
             ],
             "format": "uuid",
             "type": "string"
@@ -20543,7 +20110,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "4d939e88-ad3c-4122-b161-d79c0acc2f8f"
+                  "7876286d-82c0-429f-a5eb-b62449a5ef13"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -20608,7 +20175,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "a91071a9-b374-4645-8f48-716183727877"
+              "5a52d716-08dd-448e-a4a4-c4b354514c72"
             ],
             "format": "uuid",
             "type": "string"
@@ -20848,7 +20415,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "a91071a9-b374-4645-8f48-716183727877"
+                  "5a52d716-08dd-448e-a4a4-c4b354514c72"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -21122,7 +20689,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "ccbfb5e7-f59d-4e32-840c-48a7a3ecf935"
+              "20f71da8-baba-420f-8a53-7f7d00155242"
             ],
             "format": "uuid",
             "type": "string"
@@ -21362,7 +20929,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "ccbfb5e7-f59d-4e32-840c-48a7a3ecf935"
+                  "20f71da8-baba-420f-8a53-7f7d00155242"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -21636,7 +21203,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "412e6c59-0d3d-4050-8b86-b8be95975781"
+              "344c0cd7-faa3-41b3-be96-8406366ccc13"
             ],
             "format": "uuid",
             "type": "string"
@@ -21796,7 +21363,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "412e6c59-0d3d-4050-8b86-b8be95975781"
+                  "344c0cd7-faa3-41b3-be96-8406366ccc13"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -21864,7 +21431,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "3416bbb2-5e6e-4c3f-bda9-cb7a918e86f3"
+              "33b6f601-ae33-4371-96be-c4626b1b6c9e"
             ],
             "format": "uuid",
             "type": "string"
@@ -22417,7 +21984,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "3416bbb2-5e6e-4c3f-bda9-cb7a918e86f3"
+                  "33b6f601-ae33-4371-96be-c4626b1b6c9e"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -22488,7 +22055,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "a971d739-8ccc-4ece-96ee-724438cbe67b"
+              "fabd529f-5a2f-48a8-8308-76c97dc277fc"
             ],
             "format": "uuid",
             "type": "string"
@@ -22889,7 +22456,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "a971d739-8ccc-4ece-96ee-724438cbe67b"
+                  "fabd529f-5a2f-48a8-8308-76c97dc277fc"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -22943,7 +22510,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "f68ba42e-6828-4089-ba1a-a6477adf9dd6"
+              "ea54c77b-1288-4c2b-b0ae-5bd88a1c8925"
             ],
             "format": "uuid",
             "type": "string"
@@ -23498,7 +23065,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "f68ba42e-6828-4089-ba1a-a6477adf9dd6"
+                  "ea54c77b-1288-4c2b-b0ae-5bd88a1c8925"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -23572,7 +23139,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "73b3cefe-633c-4b62-a5f9-b341347c7c5f"
+              "b735578c-017b-4aa6-9bb2-7fd85b0eb3bb"
             ],
             "format": "uuid",
             "type": "string"
@@ -24100,7 +23667,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "73b3cefe-633c-4b62-a5f9-b341347c7c5f"
+                  "b735578c-017b-4aa6-9bb2-7fd85b0eb3bb"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -24153,7 +23720,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "8c63a0f8-de6c-4455-87f8-b8b93f85938a"
+              "d0d094de-4da4-4a5f-95d2-7475e4edc5c0"
             ],
             "format": "uuid",
             "type": "string"
@@ -24707,7 +24274,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "8c63a0f8-de6c-4455-87f8-b8b93f85938a"
+                  "d0d094de-4da4-4a5f-95d2-7475e4edc5c0"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -24781,7 +24348,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "ce43e275-97b9-4a9b-94de-2c9cb78b5178"
+              "791baf5b-4259-4d60-9332-b1a7635affa1"
             ],
             "format": "uuid",
             "type": "string"
@@ -24908,7 +24475,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "ce43e275-97b9-4a9b-94de-2c9cb78b5178"
+                  "791baf5b-4259-4d60-9332-b1a7635affa1"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -24947,7 +24514,7 @@ const catalog = {
         "Trading - Real"
       ],
       "summary": "Check instrument trading eligibility",
-      "description": "**Rate limit:** 20 requests per 60 seconds. This is a **dedicated** limit for this endpoint — it is **not shared** with (pooled across) any other endpoint, so the full rate is available to this endpoint alone.\n\n---\n\nReturns per-instrument trading configuration for the authenticated account - position limits, permitted order types, stop-loss and take-profit boundaries, and available leverage by settlement type and direction. Instruments not found are listed in notFoundInstrumentIds and notFoundSymbols. At least one of instrumentIds or symbols must be supplied; the combined length must not exceed 100 instruments. This configuration changes rarely for a given instrument and account, so call it once and reuse the result for the rest of the session instead of re-querying before every order.",
+      "description": "**Rate limit:** 20 requests per 60 seconds. This is a **dedicated** limit for this endpoint — it is **not shared** with (pooled across) any other endpoint, so the full rate is available to this endpoint alone.\n\n**Higher limits for eToro Club members:** Silver 50, Gold 50, Platinum 100, Platinum+ 100 and Diamond 200 requests per 60 seconds, based on the eToro Club of the user the request is made for.\n\n---\n\nReturns per-instrument trading configuration for the authenticated account - position limits, permitted order types, stop-loss and take-profit boundaries, and available leverage by settlement type and direction. Instruments not found are listed in notFoundInstrumentIds and notFoundSymbols. At least one of instrumentIds or symbols must be supplied; the combined length must not exceed 100 instruments. This configuration changes rarely for a given instrument and account, so call it once and reuse the result for the rest of the session instead of re-querying before every order.",
       "sourceDeprecated": false,
       "readOnlyExtension": true,
       "realMoneyExtension": false,
@@ -24964,7 +24531,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "beb2573a-ea4f-4ba6-ae23-349b18818a06"
+              "7aa18678-a4f4-4a34-ae07-c844536b9b95"
             ],
             "format": "uuid",
             "type": "string"
@@ -25299,7 +24866,7 @@ const catalog = {
         },
         {
           "status": "429",
-          "description": "Too Many Requests — the rate limit (20 requests / 60s) was exceeded.",
+          "description": "Too Many Requests — the rate limit (20 requests / 60s, higher for eToro Club members) was exceeded.",
           "mediaType": null,
           "schema": null
         },
@@ -25353,7 +24920,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "beb2573a-ea4f-4ba6-ae23-349b18818a06"
+                  "7aa18678-a4f4-4a34-ae07-c844536b9b95"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -25421,7 +24988,7 @@ const catalog = {
           "etoro-public:trade.real:write"
         ]
       ],
-      "descriptionForTool": "Check instrument trading eligibility\n\nPOST /api/v2/trading/info/eligibility\n\n**Rate limit:** 20 requests per 60 seconds. This is a **dedicated** limit for this endpoint — it is **not shared** with (pooled across) any other endpoint, so the full rate is available to this endpoint alone.\n\n---\n\nReturns per-instrument trading configuration for the authenticated account - position limits, permitted order types, stop-loss and take-profit boundaries, and available leverage by settlement type and direction. Instruments not found are listed in notFoundInstrumentIds and notFoundSymbols. At least one of instrumentIds or symbols must be supplied; the combined length must not exceed 100 instruments. This configuration changes rarely for a given instrument and account, so call it once and reuse the result for the rest of the session instead of re-querying before every order.\n\nToolset source tag: Trading - Real.\n\nOAuth scope alternatives (any one listed alternative): etoro-public:real:read OR etoro-public:real:write OR etoro-public:trade.real:read OR etoro-public:trade.real:write.\n\nRate limit: 20 requests per 60 seconds.\n\nx-request-id is generated when omitted. Reuse the returned request ID when checking an ambiguous outcome; non-idempotent mutations are not automatically retried.",
+      "descriptionForTool": "Check instrument trading eligibility\n\nPOST /api/v2/trading/info/eligibility\n\n**Rate limit:** 20 requests per 60 seconds. This is a **dedicated** limit for this endpoint — it is **not shared** with (pooled across) any other endpoint, so the full rate is available to this endpoint alone.\n\n**Higher limits for eToro Club members:** Silver 50, Gold 50, Platinum 100, Platinum+ 100 and Diamond 200 requests per 60 seconds, based on the eToro Club of the user the request is made for.\n\n---\n\nReturns per-instrument trading configuration for the authenticated account - position limits, permitted order types, stop-loss and take-profit boundaries, and available leverage by settlement type and direction. Instruments not found are listed in notFoundInstrumentIds and notFoundSymbols. At least one of instrumentIds or symbols must be supplied; the combined length must not exceed 100 instruments. This configuration changes rarely for a given instrument and account, so call it once and reuse the result for the rest of the session instead of re-querying before every order.\n\nToolset source tag: Trading - Real.\n\nOAuth scope alternatives (any one listed alternative): etoro-public:real:read OR etoro-public:real:write OR etoro-public:trade.real:read OR etoro-public:trade.real:write.\n\nRate limit: 20 requests per 60 seconds.\n\nx-request-id is generated when omitted. Reuse the returned request ID when checking an ambiguous outcome; non-idempotent mutations are not automatically retried.",
       "annotations": {
         "title": "Check instrument trading eligibility",
         "readOnlyHint": true,
@@ -25438,7 +25005,7 @@ const catalog = {
         "Trading - Demo"
       ],
       "summary": "Check instrument trading eligibility",
-      "description": "**Rate limit:** 20 requests per 60 seconds. This is a **dedicated** limit for this endpoint — it is **not shared** with (pooled across) any other endpoint, so the full rate is available to this endpoint alone.\n\n---\n\nReturns per-instrument trading configuration for the authenticated account - position limits, permitted order types, stop-loss and take-profit boundaries, and available leverage by settlement type and direction. Instruments not found are listed in notFoundInstrumentIds and notFoundSymbols. At least one of instrumentIds or symbols must be supplied; the combined length must not exceed 100 instruments. This configuration changes rarely for a given instrument and account, so call it once and reuse the result for the rest of the session instead of re-querying before every order.",
+      "description": "**Rate limit:** 20 requests per 60 seconds. This is a **dedicated** limit for this endpoint — it is **not shared** with (pooled across) any other endpoint, so the full rate is available to this endpoint alone.\n\n**Higher limits for eToro Club members:** Silver 50, Gold 50, Platinum 100, Platinum+ 100 and Diamond 200 requests per 60 seconds, based on the eToro Club of the user the request is made for.\n\n---\n\nReturns per-instrument trading configuration for the authenticated account - position limits, permitted order types, stop-loss and take-profit boundaries, and available leverage by settlement type and direction. Instruments not found are listed in notFoundInstrumentIds and notFoundSymbols. At least one of instrumentIds or symbols must be supplied; the combined length must not exceed 100 instruments. This configuration changes rarely for a given instrument and account, so call it once and reuse the result for the rest of the session instead of re-querying before every order.",
       "sourceDeprecated": false,
       "readOnlyExtension": true,
       "realMoneyExtension": false,
@@ -25455,7 +25022,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "67ca5d91-53eb-4c98-8495-6dcff75c67a3"
+              "26adb097-d15f-490a-9600-1ef5137a1e34"
             ],
             "format": "uuid",
             "type": "string"
@@ -25790,7 +25357,7 @@ const catalog = {
         },
         {
           "status": "429",
-          "description": "Too Many Requests — the rate limit (20 requests / 60s) was exceeded.",
+          "description": "Too Many Requests — the rate limit (20 requests / 60s, higher for eToro Club members) was exceeded.",
           "mediaType": null,
           "schema": null
         },
@@ -25844,7 +25411,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "67ca5d91-53eb-4c98-8495-6dcff75c67a3"
+                  "26adb097-d15f-490a-9600-1ef5137a1e34"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -25912,7 +25479,7 @@ const catalog = {
           "etoro-public:trade.demo:write"
         ]
       ],
-      "descriptionForTool": "Check instrument trading eligibility\n\nPOST /api/v2/trading/info/demo/eligibility\n\n**Rate limit:** 20 requests per 60 seconds. This is a **dedicated** limit for this endpoint — it is **not shared** with (pooled across) any other endpoint, so the full rate is available to this endpoint alone.\n\n---\n\nReturns per-instrument trading configuration for the authenticated account - position limits, permitted order types, stop-loss and take-profit boundaries, and available leverage by settlement type and direction. Instruments not found are listed in notFoundInstrumentIds and notFoundSymbols. At least one of instrumentIds or symbols must be supplied; the combined length must not exceed 100 instruments. This configuration changes rarely for a given instrument and account, so call it once and reuse the result for the rest of the session instead of re-querying before every order.\n\nToolset source tag: Trading - Demo.\n\nOAuth scope alternatives (any one listed alternative): etoro-public:demo:read OR etoro-public:demo:write OR etoro-public:trade.demo:read OR etoro-public:trade.demo:write.\n\nRate limit: 20 requests per 60 seconds.\n\nx-request-id is generated when omitted. Reuse the returned request ID when checking an ambiguous outcome; non-idempotent mutations are not automatically retried.",
+      "descriptionForTool": "Check instrument trading eligibility\n\nPOST /api/v2/trading/info/demo/eligibility\n\n**Rate limit:** 20 requests per 60 seconds. This is a **dedicated** limit for this endpoint — it is **not shared** with (pooled across) any other endpoint, so the full rate is available to this endpoint alone.\n\n**Higher limits for eToro Club members:** Silver 50, Gold 50, Platinum 100, Platinum+ 100 and Diamond 200 requests per 60 seconds, based on the eToro Club of the user the request is made for.\n\n---\n\nReturns per-instrument trading configuration for the authenticated account - position limits, permitted order types, stop-loss and take-profit boundaries, and available leverage by settlement type and direction. Instruments not found are listed in notFoundInstrumentIds and notFoundSymbols. At least one of instrumentIds or symbols must be supplied; the combined length must not exceed 100 instruments. This configuration changes rarely for a given instrument and account, so call it once and reuse the result for the rest of the session instead of re-querying before every order.\n\nToolset source tag: Trading - Demo.\n\nOAuth scope alternatives (any one listed alternative): etoro-public:demo:read OR etoro-public:demo:write OR etoro-public:trade.demo:read OR etoro-public:trade.demo:write.\n\nRate limit: 20 requests per 60 seconds.\n\nx-request-id is generated when omitted. Reuse the returned request ID when checking an ambiguous outcome; non-idempotent mutations are not automatically retried.",
       "annotations": {
         "title": "Check instrument trading eligibility",
         "readOnlyHint": true,
@@ -25946,7 +25513,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "32cc17fd-7a59-46ce-9540-c4b3400115d0"
+              "8babe468-2c9a-4905-b6f9-d5f1041e83e1"
             ],
             "format": "uuid",
             "type": "string"
@@ -26284,7 +25851,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "32cc17fd-7a59-46ce-9540-c4b3400115d0"
+                  "8babe468-2c9a-4905-b6f9-d5f1041e83e1"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -26328,194 +25895,6 @@ const catalog = {
       }
     },
     {
-      "operationId": "getKeydataByApplication",
-      "method": "GET",
-      "path": "/api/v1/keydata/{application}",
-      "tags": [
-        "App Data"
-      ],
-      "summary": "Get application key data",
-      "description": "**Rate limit:** 60 requests per 60 seconds. This is the **default shared quota** — it is shared with every other endpoint that has no dedicated limit, so requests across those endpoints all draw from the same budget.\n\n---\n\nReturns the key/value data configured for the given application.",
-      "sourceDeprecated": false,
-      "readOnlyExtension": false,
-      "realMoneyExtension": false,
-      "parameters": [
-        {
-          "name": "x-request-id",
-          "in": "header",
-          "required": true,
-          "deprecated": false,
-          "description": "A unique request identifier.",
-          "style": "simple",
-          "explode": false,
-          "allowReserved": false,
-          "allowEmptyValue": false,
-          "schema": {
-            "examples": [
-              "7210366f-5000-4b08-8db1-5d4017b04668"
-            ],
-            "format": "uuid",
-            "type": "string"
-          }
-        },
-        {
-          "name": "application",
-          "in": "path",
-          "required": true,
-          "deprecated": false,
-          "description": "The application key whose data is returned.",
-          "style": "simple",
-          "explode": false,
-          "allowReserved": false,
-          "allowEmptyValue": false,
-          "schema": {
-            "type": "string"
-          }
-        }
-      ],
-      "requestBody": null,
-      "responses": [
-        {
-          "status": "200",
-          "description": "Successful response containing the application key data.",
-          "mediaType": "application/json",
-          "schema": {
-            "$ref": "#/$defs/BetaTestKeydataResponse",
-            "$defs": {
-              "BetaTestKeydataResponse": {
-                "properties": {
-                  "application": {
-                    "description": "The application the key data belongs to.",
-                    "type": "string"
-                  },
-                  "data": {
-                    "additionalProperties": true,
-                    "description": "The key/value data configured for the application.",
-                    "type": "object"
-                  }
-                },
-                "type": "object"
-              }
-            }
-          }
-        },
-        {
-          "status": "404",
-          "description": "No key data exists for the requested application.",
-          "mediaType": null,
-          "schema": null
-        },
-        {
-          "status": "429",
-          "description": "Too Many Requests — the shared rate limit (60 requests / 60s) was exceeded.",
-          "mediaType": null,
-          "schema": null
-        }
-      ],
-      "security": [
-        {
-          "apiKeyAuth": [],
-          "userKeyAuth": []
-        },
-        {
-          "oauth2": [
-            "etoro-public:real:write"
-          ]
-        },
-        {
-          "oauth2": [
-            "etoro-public:demo:write"
-          ]
-        },
-        {
-          "oauth2": [
-            "etoro-public:real:read"
-          ]
-        },
-        {
-          "oauth2": [
-            "etoro-public:demo:read"
-          ]
-        },
-        {
-          "oauth2": [
-            "etoro-public:user-info:read"
-          ]
-        }
-      ],
-      "rateLimit": {
-        "limit": 60,
-        "window": 60,
-        "shared": true,
-        "defaultPool": true,
-        "sharedWith": []
-      },
-      "inputSchema": {
-        "type": "object",
-        "additionalProperties": false,
-        "properties": {
-          "path": {
-            "type": "object",
-            "additionalProperties": false,
-            "properties": {
-              "application": {
-                "type": "string"
-              }
-            },
-            "required": [
-              "application"
-            ]
-          },
-          "headers": {
-            "type": "object",
-            "additionalProperties": false,
-            "properties": {
-              "x-request-id": {
-                "examples": [
-                  "7210366f-5000-4b08-8db1-5d4017b04668"
-                ],
-                "format": "uuid",
-                "type": "string"
-              }
-            }
-          }
-        },
-        "required": [
-          "path"
-        ]
-      },
-      "toolsetId": "app-data",
-      "deprecated": false,
-      "replacementOperationId": null,
-      "readOnly": true,
-      "realMoneyMutation": false,
-      "oauthScopeAlternatives": [
-        [
-          "etoro-public:real:write"
-        ],
-        [
-          "etoro-public:demo:write"
-        ],
-        [
-          "etoro-public:real:read"
-        ],
-        [
-          "etoro-public:demo:read"
-        ],
-        [
-          "etoro-public:user-info:read"
-        ]
-      ],
-      "descriptionForTool": "Get application key data\n\nGET /api/v1/keydata/{application}\n\n**Rate limit:** 60 requests per 60 seconds. This is the **default shared quota** — it is shared with every other endpoint that has no dedicated limit, so requests across those endpoints all draw from the same budget.\n\n---\n\nReturns the key/value data configured for the given application.\n\nToolset source tag: App Data.\n\nOAuth scope alternatives (any one listed alternative): etoro-public:real:write OR etoro-public:demo:write OR etoro-public:real:read OR etoro-public:demo:read OR etoro-public:user-info:read.\n\nRate limit: 60 requests per 60 seconds in the default shared pool.\n\nx-request-id is generated when omitted. Reuse the returned request ID when checking an ambiguous outcome; non-idempotent mutations are not automatically retried.",
-      "annotations": {
-        "title": "Get application key data",
-        "readOnlyHint": true,
-        "destructiveHint": false,
-        "idempotentHint": true,
-        "openWorldHint": true
-      }
-    },
-    {
       "operationId": "getMarketDataExchanges",
       "method": "GET",
       "path": "/api/v1/market-data/exchanges",
@@ -26540,7 +25919,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "2e94d56a-2558-49d2-bdff-dc2e19003a02"
+              "2300bf1d-bf1f-433b-8e95-56f70d798295"
             ],
             "format": "uuid",
             "type": "string"
@@ -26653,7 +26032,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "2e94d56a-2558-49d2-bdff-dc2e19003a02"
+                  "2300bf1d-bf1f-433b-8e95-56f70d798295"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -26704,7 +26083,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "5a3d71e3-058b-48a4-85ba-15e48952d561"
+              "bda4c200-8945-4df0-8162-7b026b47d4a0"
             ],
             "format": "uuid",
             "type": "string"
@@ -26941,7 +26320,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "5a3d71e3-058b-48a4-85ba-15e48952d561"
+                  "bda4c200-8945-4df0-8162-7b026b47d4a0"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -26992,7 +26371,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "04887355-f379-4a59-a216-4ba496eeea2d"
+              "eae37b4e-4496-4659-9dad-a31ff627c0b6"
             ],
             "format": "uuid",
             "type": "string"
@@ -27273,7 +26652,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "04887355-f379-4a59-a216-4ba496eeea2d"
+                  "eae37b4e-4496-4659-9dad-a31ff627c0b6"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -27327,7 +26706,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "d91fd60a-f852-44e9-b33b-8b19faa3a4bd"
+              "3dcc2852-8420-4c1b-a5ce-1291e245a055"
             ],
             "format": "uuid",
             "type": "string"
@@ -27467,7 +26846,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "d91fd60a-f852-44e9-b33b-8b19faa3a4bd"
+                  "3dcc2852-8420-4c1b-a5ce-1291e245a055"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -27518,7 +26897,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "6e48ba48-9c96-46f9-826a-f3e78648067f"
+              "d2233af5-6e45-4a32-9ee5-701995c7d773"
             ],
             "format": "uuid",
             "type": "string"
@@ -27711,7 +27090,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "6e48ba48-9c96-46f9-826a-f3e78648067f"
+                  "d2233af5-6e45-4a32-9ee5-701995c7d773"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -27765,7 +27144,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "aaa13416-9c0a-4dd8-b931-a536f119d0ec"
+              "a7dfe09e-c00b-44f8-a777-ea21dfc6b876"
             ],
             "format": "uuid",
             "type": "string"
@@ -27878,7 +27257,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "aaa13416-9c0a-4dd8-b931-a536f119d0ec"
+                  "a7dfe09e-c00b-44f8-a777-ea21dfc6b876"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -27929,7 +27308,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "df32a860-463f-48b7-a238-c3461c00bb0a"
+              "4b65f0a2-e32c-42d0-a3b0-6f6a437f41f8"
             ],
             "format": "uuid",
             "type": "string"
@@ -28361,7 +27740,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "df32a860-463f-48b7-a238-c3461c00bb0a"
+                  "4b65f0a2-e32c-42d0-a3b0-6f6a437f41f8"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -28415,7 +27794,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "d90a2138-2369-4919-b1d3-1ca0a9d159af"
+              "aaba6043-b10f-4787-adc1-76397589f6b6"
             ],
             "format": "uuid",
             "type": "string"
@@ -28528,7 +27907,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "d90a2138-2369-4919-b1d3-1ca0a9d159af"
+                  "aaba6043-b10f-4787-adc1-76397589f6b6"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -28579,7 +27958,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "71ecab1b-35a4-4c02-8945-d30466a053fa"
+              "b1278773-16c8-43c6-a4ea-0847105340fb"
             ],
             "format": "uuid",
             "type": "string"
@@ -28725,7 +28104,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "71ecab1b-35a4-4c02-8945-d30466a053fa"
+                  "b1278773-16c8-43c6-a4ea-0847105340fb"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -28796,7 +28175,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "7ec87ded-5b76-452b-b98f-8f8c235f6acf"
+              "583aa974-cab1-4420-a680-24d4dc69dd1d"
             ],
             "format": "uuid",
             "type": "string"
@@ -28823,7 +28202,7 @@ const catalog = {
                     ]
                   },
                   "dateOfBirth": {
-                    "description": "Date of birth.",
+                    "description": "Date of birth (yyyy-MM-dd). Omitted when the user has no date of birth on record.",
                     "type": "string"
                   },
                   "demoCid": {
@@ -28842,7 +28221,7 @@ const catalog = {
                     "type": "integer"
                   },
                   "gender": {
-                    "description": "Gender. Possible values: 0 (Unknown), 1 (Male), 2 (Female).",
+                    "description": "Gender. Possible values: 0 (Unknown), 1 (Male), 2 (Female). Omitted when the user has no gender on record.",
                     "type": "integer"
                   },
                   "language": {
@@ -28889,9 +28268,7 @@ const catalog = {
                   "demoCid",
                   "username",
                   "playerLevel",
-                  "gender",
                   "language",
-                  "dateOfBirth",
                   "scopes"
                 ],
                 "type": "object"
@@ -28966,7 +28343,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "7ec87ded-5b76-452b-b98f-8f8c235f6acf"
+                  "583aa974-cab1-4420-a680-24d4dc69dd1d"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -29031,7 +28408,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "f6a7c3bc-dd57-4c94-b40d-3847b482e12e"
+              "ee2ce9db-4f16-4648-adc7-3333400f0c92"
             ],
             "format": "uuid",
             "type": "string"
@@ -29480,7 +28857,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "f6a7c3bc-dd57-4c94-b40d-3847b482e12e"
+                  "ee2ce9db-4f16-4648-adc7-3333400f0c92"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -29577,7 +28954,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "ccffbfae-0c86-466e-b5c3-4127986c8691"
+              "d71b0350-1581-4768-9be7-5bfdbc678b56"
             ],
             "format": "uuid",
             "type": "string"
@@ -29638,7 +29015,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "ccffbfae-0c86-466e-b5c3-4127986c8691"
+                  "d71b0350-1581-4768-9be7-5bfdbc678b56"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -29694,7 +29071,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "2d0846b2-a40f-406d-8a62-757fa4fbad83"
+              "c27d985b-bd6c-47f9-a885-7e224dfa1df3"
             ],
             "format": "uuid",
             "type": "string"
@@ -29875,7 +29252,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "2d0846b2-a40f-406d-8a62-757fa4fbad83"
+                  "c27d985b-bd6c-47f9-a885-7e224dfa1df3"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -29928,7 +29305,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "6f0bc8ef-5d73-4b25-9352-ac6e926f3e9a"
+              "026e6856-9295-41f8-9e46-b1c07fc847c6"
             ],
             "format": "uuid",
             "type": "string"
@@ -30089,7 +29466,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "6f0bc8ef-5d73-4b25-9352-ac6e926f3e9a"
+                  "026e6856-9295-41f8-9e46-b1c07fc847c6"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -30148,7 +29525,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "aed63af0-24e4-4a4e-855f-534dd9fae469"
+              "eda36d32-54c1-4e19-9ba7-b43317b8bdf6"
             ],
             "format": "uuid",
             "type": "string"
@@ -30515,7 +29892,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "aed63af0-24e4-4a4e-855f-534dd9fae469"
+                  "eda36d32-54c1-4e19-9ba7-b43317b8bdf6"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -30569,7 +29946,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "e030cc6a-ba25-4717-b9b4-5ffaaa02a3a8"
+              "9a5dd2fb-7041-4a1a-9018-c269584324bb"
             ],
             "format": "uuid",
             "type": "string"
@@ -31042,7 +30419,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "e030cc6a-ba25-4717-b9b4-5ffaaa02a3a8"
+                  "9a5dd2fb-7041-4a1a-9018-c269584324bb"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -31117,7 +30494,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "98c3e7c1-6d1e-4f14-a1b9-ea689c40dbf0"
+              "0b4f9639-6c80-4268-8571-fdcc67ef235c"
             ],
             "format": "uuid",
             "type": "string"
@@ -31607,7 +30984,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "98c3e7c1-6d1e-4f14-a1b9-ea689c40dbf0"
+                  "0b4f9639-6c80-4268-8571-fdcc67ef235c"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -31661,7 +31038,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "b1345923-cfec-4998-b558-ffaabb02b66f"
+              "3346a001-f8fc-464d-865f-7bc5a996d365"
             ],
             "format": "uuid",
             "type": "string"
@@ -32321,7 +31698,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "b1345923-cfec-4998-b558-ffaabb02b66f"
+                  "3346a001-f8fc-464d-865f-7bc5a996d365"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -32395,7 +31772,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "27f48a29-f3c6-46c9-b08f-265e931c0fe4"
+              "e9504d96-8446-4a3b-9636-d4ad8247622a"
             ],
             "format": "uuid",
             "type": "string"
@@ -32594,7 +31971,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "27f48a29-f3c6-46c9-b08f-265e931c0fe4"
+                  "e9504d96-8446-4a3b-9636-d4ad8247622a"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -32648,7 +32025,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "a8b41b13-3bc8-475d-b952-77e7c779f6ff"
+              "664fbcfb-74b2-4920-b94c-048390e33f79"
             ],
             "format": "uuid",
             "type": "string"
@@ -33035,7 +32412,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "a8b41b13-3bc8-475d-b952-77e7c779f6ff"
+                  "664fbcfb-74b2-4920-b94c-048390e33f79"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -33057,957 +32434,6 @@ const catalog = {
       "descriptionForTool": "Get price alerts\n\nGET /api/v1/price-alerts\n\n**Rate limit:** 60 requests per 60 seconds. This is the **default shared quota** — it is shared with every other endpoint that has no dedicated limit, so requests across those endpoints all draw from the same budget.\n\n---\n\nReturns all active price alerts for the authenticated user. Supports optional filtering by alertIds, instrumentIds, or symbols. The instrumentIds and symbols filters refer to the same dimension and are OR-combined with each other. The resulting instrument filter is AND-combined with alertIds. When no filters are provided, returns all active alerts.\n\nToolset source tag: Price Alerts.\n\nOAuth scope alternatives (any one listed alternative): etoro-public:price-alerts:read.\n\nRate limit: 60 requests per 60 seconds in the default shared pool.\n\nx-request-id is generated when omitted. Reuse the returned request ID when checking an ambiguous outcome; non-idempotent mutations are not automatically retried.",
       "annotations": {
         "title": "Get price alerts",
-        "readOnlyHint": true,
-        "destructiveHint": false,
-        "idempotentHint": true,
-        "openWorldHint": true
-      }
-    },
-    {
-      "operationId": "getPriceCandleCoverage",
-      "method": "GET",
-      "path": "/api/v1/data/instruments/{instrumentId}/candles/coverage",
-      "tags": [
-        "Data"
-      ],
-      "summary": "Get where price candles exist for an instrument",
-      "description": "**Rate limit:** 120 requests per 60 seconds. This is a **shared quota** — the same budget is consumed by a group of related endpoints, so calling any of them reduces what is left for the others (you cannot call each at the full rate independently). Endpoints sharing this quota:\n- `GET /api/v1/data/instruments/{instrumentId}/candles`\n\n---\n\nReturns, per interval, the oldest and newest candle, how many exist, and when the daily load last refreshed them. Call it before requesting candles to pick an interval and a range that has data: history can span more than 15 years, and ranges outside it return empty pages. Not user-scoped. An instrument with no data, or one eToro shows internally only, returns an empty `intervals` list, not a 404.",
-      "sourceDeprecated": false,
-      "readOnlyExtension": false,
-      "realMoneyExtension": false,
-      "parameters": [
-        {
-          "name": "x-request-id",
-          "in": "header",
-          "required": true,
-          "deprecated": false,
-          "description": "A unique request identifier.",
-          "style": "simple",
-          "explode": false,
-          "allowReserved": false,
-          "allowEmptyValue": false,
-          "schema": {
-            "examples": [
-              "a1b1d29a-8169-4af4-9e40-809b00d1d34d"
-            ],
-            "format": "uuid",
-            "type": "string"
-          }
-        },
-        {
-          "name": "instrumentId",
-          "in": "path",
-          "required": true,
-          "deprecated": false,
-          "description": "eToro instrument id, e.g. 1001 for AAPL.",
-          "style": "simple",
-          "explode": false,
-          "allowReserved": false,
-          "allowEmptyValue": false,
-          "schema": {
-            "format": "int32",
-            "minimum": 1,
-            "type": "integer"
-          }
-        }
-      ],
-      "requestBody": null,
-      "responses": [
-        {
-          "status": "200",
-          "description": "Where candles exist for this instrument, one entry per interval that has data.",
-          "mediaType": "application/json",
-          "schema": {
-            "$ref": "#/$defs/PriceCandleCoverage",
-            "$defs": {
-              "PriceCandleCoverage": {
-                "description": "Where candles exist for one instrument, per interval. A single resource, not a collection.",
-                "properties": {
-                  "instrumentId": {
-                    "format": "int32",
-                    "type": "integer"
-                  },
-                  "intervals": {
-                    "items": {
-                      "$ref": "#/$defs/IntervalCoverage"
-                    },
-                    "type": "array"
-                  },
-                  "symbol": {
-                    "description": "Instrument display name, e.g. AAPL/USD. Null when there is no data.",
-                    "type": [
-                      "string",
-                      "null"
-                    ]
-                  }
-                },
-                "required": [
-                  "instrumentId",
-                  "symbol",
-                  "intervals"
-                ],
-                "type": "object"
-              },
-              "IntervalCoverage": {
-                "description": "Where one interval has data for an instrument.",
-                "properties": {
-                  "candles": {
-                    "description": "Number of candles available.",
-                    "format": "int64",
-                    "type": "integer"
-                  },
-                  "firstCandle": {
-                    "description": "Open time of the oldest candle, UTC.",
-                    "format": "date-time",
-                    "type": "string"
-                  },
-                  "interval": {
-                    "enum": [
-                      "1m",
-                      "5m",
-                      "10m",
-                      "15m",
-                      "30m",
-                      "1h",
-                      "4h",
-                      "1d",
-                      "1w"
-                    ],
-                    "type": "string"
-                  },
-                  "lastCandle": {
-                    "description": "Open time of the newest candle, UTC.",
-                    "format": "date-time",
-                    "type": "string"
-                  },
-                  "loadedAt": {
-                    "description": "When the daily load last refreshed this interval, UTC.",
-                    "format": "date-time",
-                    "type": "string"
-                  }
-                },
-                "required": [
-                  "interval",
-                  "firstCandle",
-                  "lastCandle",
-                  "candles",
-                  "loadedAt"
-                ],
-                "type": "object"
-              }
-            }
-          }
-        },
-        {
-          "status": "400",
-          "description": "Invalid instrument id.",
-          "mediaType": "application/json",
-          "schema": {
-            "$ref": "#/$defs/DataApiError",
-            "$defs": {
-              "DataApiError": {
-                "description": "Error envelope returned by the data platform upstream. Response metadata is not in the body: the correlation id, the request id and the timestamp are returned as the `X-Correlation-Id`, `X-Request-Id` and `X-Timestamp` response headers. Quote `X-Correlation-Id` to eToro support to find the request in logs.",
-                "properties": {
-                  "error": {
-                    "properties": {
-                      "code": {
-                        "description": "Stable machine-readable error code, UPPER_SNAKE_CASE.",
-                        "type": "string"
-                      },
-                      "message": {
-                        "description": "Human-readable description. Not intended for display to end users.",
-                        "type": "string"
-                      }
-                    },
-                    "required": [
-                      "code",
-                      "message"
-                    ],
-                    "type": "object"
-                  },
-                  "success": {
-                    "description": "Always false on an error response.",
-                    "examples": [
-                      false
-                    ],
-                    "type": "boolean"
-                  }
-                },
-                "required": [
-                  "success",
-                  "error"
-                ],
-                "type": "object"
-              }
-            }
-          }
-        },
-        {
-          "status": "429",
-          "description": "Too Many Requests — the shared rate limit (120 requests / 60s) was exceeded.",
-          "mediaType": null,
-          "schema": null
-        },
-        {
-          "status": "503",
-          "description": "The serving dependency is temporarily unavailable; the upstream already retried with backoff before returning this. Safe to retry.",
-          "mediaType": "application/json",
-          "schema": {
-            "$ref": "#/$defs/DataApiError",
-            "$defs": {
-              "DataApiError": {
-                "description": "Error envelope returned by the data platform upstream. Response metadata is not in the body: the correlation id, the request id and the timestamp are returned as the `X-Correlation-Id`, `X-Request-Id` and `X-Timestamp` response headers. Quote `X-Correlation-Id` to eToro support to find the request in logs.",
-                "properties": {
-                  "error": {
-                    "properties": {
-                      "code": {
-                        "description": "Stable machine-readable error code, UPPER_SNAKE_CASE.",
-                        "type": "string"
-                      },
-                      "message": {
-                        "description": "Human-readable description. Not intended for display to end users.",
-                        "type": "string"
-                      }
-                    },
-                    "required": [
-                      "code",
-                      "message"
-                    ],
-                    "type": "object"
-                  },
-                  "success": {
-                    "description": "Always false on an error response.",
-                    "examples": [
-                      false
-                    ],
-                    "type": "boolean"
-                  }
-                },
-                "required": [
-                  "success",
-                  "error"
-                ],
-                "type": "object"
-              }
-            }
-          }
-        }
-      ],
-      "security": [
-        {
-          "apiKeyAuth": [],
-          "userKeyAuth": []
-        },
-        {
-          "oauth2": [
-            "etoro-public:real:read"
-          ]
-        },
-        {
-          "oauth2": [
-            "etoro-public:demo:read"
-          ]
-        },
-        {
-          "oauth2": [
-            "etoro-public:real:write"
-          ]
-        },
-        {
-          "oauth2": [
-            "etoro-public:demo:write"
-          ]
-        },
-        {
-          "oauth2": [
-            "etoro-public:market-data:read"
-          ]
-        }
-      ],
-      "rateLimit": {
-        "limit": 120,
-        "window": 60,
-        "shared": true,
-        "defaultPool": false,
-        "sharedWith": [
-          "GET /api/v1/data/instruments/{instrumentId}/candles"
-        ]
-      },
-      "inputSchema": {
-        "type": "object",
-        "additionalProperties": false,
-        "properties": {
-          "path": {
-            "type": "object",
-            "additionalProperties": false,
-            "properties": {
-              "instrumentId": {
-                "format": "int32",
-                "minimum": 1,
-                "type": "integer"
-              }
-            },
-            "required": [
-              "instrumentId"
-            ]
-          },
-          "headers": {
-            "type": "object",
-            "additionalProperties": false,
-            "properties": {
-              "x-request-id": {
-                "examples": [
-                  "a1b1d29a-8169-4af4-9e40-809b00d1d34d"
-                ],
-                "format": "uuid",
-                "type": "string"
-              }
-            }
-          }
-        },
-        "required": [
-          "path"
-        ]
-      },
-      "toolsetId": "data",
-      "deprecated": false,
-      "replacementOperationId": null,
-      "readOnly": true,
-      "realMoneyMutation": false,
-      "oauthScopeAlternatives": [
-        [
-          "etoro-public:real:read"
-        ],
-        [
-          "etoro-public:demo:read"
-        ],
-        [
-          "etoro-public:real:write"
-        ],
-        [
-          "etoro-public:demo:write"
-        ],
-        [
-          "etoro-public:market-data:read"
-        ]
-      ],
-      "descriptionForTool": "Get where price candles exist for an instrument\n\nGET /api/v1/data/instruments/{instrumentId}/candles/coverage\n\n**Rate limit:** 120 requests per 60 seconds. This is a **shared quota** — the same budget is consumed by a group of related endpoints, so calling any of them reduces what is left for the others (you cannot call each at the full rate independently). Endpoints sharing this quota:\n- `GET /api/v1/data/instruments/{instrumentId}/candles`\n\n---\n\nReturns, per interval, the oldest and newest candle, how many exist, and when the daily load last refreshed them. Call it before requesting candles to pick an interval and a range that has data: history can span more than 15 years, and ranges outside it return empty pages. Not user-scoped. An instrument with no data, or one eToro shows internally only, returns an empty `intervals` list, not a 404.\n\nToolset source tag: Data.\n\nOAuth scope alternatives (any one listed alternative): etoro-public:real:read OR etoro-public:demo:read OR etoro-public:real:write OR etoro-public:demo:write OR etoro-public:market-data:read.\n\nRate limit: 120 requests per 60 seconds in a shared pool.\n\nx-request-id is generated when omitted. Reuse the returned request ID when checking an ambiguous outcome; non-idempotent mutations are not automatically retried.",
-      "annotations": {
-        "title": "Get where price candles exist for an instrument",
-        "readOnlyHint": true,
-        "destructiveHint": false,
-        "idempotentHint": true,
-        "openWorldHint": true
-      }
-    },
-    {
-      "operationId": "getPriceCandles",
-      "method": "GET",
-      "path": "/api/v1/data/instruments/{instrumentId}/candles",
-      "tags": [
-        "Data"
-      ],
-      "summary": "Get price candles for an instrument",
-      "description": "**Rate limit:** 120 requests per 60 seconds. This is a **shared quota** — the same budget is consumed by a group of related endpoints, so calling any of them reduces what is left for the others (you cannot call each at the full rate independently). Endpoints sharing this quota:\n- `GET /api/v1/data/instruments/{instrumentId}/candles/coverage`\n\n---\n\nFull-history OHLC candles for one instrument and interval, from a public view built and kept current by a DataPlatform job. Not user-scoped: identical for every caller for the same instrument and parameters. A range without `from` returns the most recent slice; a slice covers at most 10,080 periods of the interval (7 days of 1m, up to all history for 1d/1w), and a longer range is paged with the keyset `cursor` in `pagination.nextCursor`. An instrument with no data for the interval, or one eToro shows internally only, returns 200 with an empty `results` array, not 404. Call the coverage endpoint first to find a range that has data.",
-      "sourceDeprecated": false,
-      "readOnlyExtension": false,
-      "realMoneyExtension": false,
-      "parameters": [
-        {
-          "name": "x-request-id",
-          "in": "header",
-          "required": true,
-          "deprecated": false,
-          "description": "A unique request identifier.",
-          "style": "simple",
-          "explode": false,
-          "allowReserved": false,
-          "allowEmptyValue": false,
-          "schema": {
-            "examples": [
-              "36294a60-52da-40c7-9b20-0604aeb675de"
-            ],
-            "format": "uuid",
-            "type": "string"
-          }
-        },
-        {
-          "name": "instrumentId",
-          "in": "path",
-          "required": true,
-          "deprecated": false,
-          "description": "eToro instrument id, e.g. 1001 for AAPL.",
-          "style": "simple",
-          "explode": false,
-          "allowReserved": false,
-          "allowEmptyValue": false,
-          "schema": {
-            "format": "int32",
-            "minimum": 1,
-            "type": "integer"
-          }
-        },
-        {
-          "name": "interval",
-          "in": "query",
-          "required": true,
-          "deprecated": false,
-          "description": "Candle interval.",
-          "style": "form",
-          "explode": true,
-          "allowReserved": false,
-          "allowEmptyValue": false,
-          "schema": {
-            "enum": [
-              "1m",
-              "5m",
-              "10m",
-              "15m",
-              "30m",
-              "1h",
-              "4h",
-              "1d",
-              "1w"
-            ],
-            "type": "string"
-          }
-        },
-        {
-          "name": "from",
-          "in": "query",
-          "required": false,
-          "deprecated": false,
-          "description": "Inclusive lower bound on candle open time, ISO 8601 with a time zone. Defaults to one slice before `to`.",
-          "style": "form",
-          "explode": true,
-          "allowReserved": false,
-          "allowEmptyValue": false,
-          "schema": {
-            "format": "date-time",
-            "type": "string"
-          }
-        },
-        {
-          "name": "to",
-          "in": "query",
-          "required": false,
-          "deprecated": false,
-          "description": "Exclusive upper bound on candle open time, ISO 8601 with a time zone. Defaults to now.",
-          "style": "form",
-          "explode": true,
-          "allowReserved": false,
-          "allowEmptyValue": false,
-          "schema": {
-            "format": "date-time",
-            "type": "string"
-          }
-        },
-        {
-          "name": "limit",
-          "in": "query",
-          "required": false,
-          "deprecated": false,
-          "description": "Candles per page. Defaults to 100, maximum 2000.",
-          "style": "form",
-          "explode": true,
-          "allowReserved": false,
-          "allowEmptyValue": false,
-          "schema": {
-            "default": 100,
-            "format": "int32",
-            "maximum": 2000,
-            "minimum": 1,
-            "type": "integer"
-          }
-        },
-        {
-          "name": "side",
-          "in": "query",
-          "required": false,
-          "deprecated": false,
-          "description": "Price side to return. Defaults to bid.",
-          "style": "form",
-          "explode": true,
-          "allowReserved": false,
-          "allowEmptyValue": false,
-          "schema": {
-            "default": "bid",
-            "enum": [
-              "bid",
-              "ask",
-              "both"
-            ],
-            "type": "string"
-          }
-        },
-        {
-          "name": "format",
-          "in": "query",
-          "required": false,
-          "deprecated": false,
-          "description": "`compact` names each column once; `results` becomes one array per candle instead of an object.",
-          "style": "form",
-          "explode": true,
-          "allowReserved": false,
-          "allowEmptyValue": false,
-          "schema": {
-            "default": "verbose",
-            "enum": [
-              "verbose",
-              "compact"
-            ],
-            "type": "string"
-          }
-        },
-        {
-          "name": "cursor",
-          "in": "query",
-          "required": false,
-          "deprecated": false,
-          "description": "Opaque token from `pagination.nextCursor`.",
-          "style": "form",
-          "explode": true,
-          "allowReserved": false,
-          "allowEmptyValue": false,
-          "schema": {
-            "type": "string"
-          }
-        }
-      ],
-      "requestBody": null,
-      "responses": [
-        {
-          "status": "200",
-          "description": "One page of candles for the requested instrument and interval, newest first unless walking an older slice.",
-          "mediaType": "application/json",
-          "schema": {
-            "$ref": "#/$defs/PriceCandlesPage",
-            "$defs": {
-              "PriceCandlesPage": {
-                "description": "One page of price candles for a single instrument and interval.",
-                "properties": {
-                  "instrumentId": {
-                    "format": "int32",
-                    "type": "integer"
-                  },
-                  "interval": {
-                    "enum": [
-                      "1m",
-                      "5m",
-                      "10m",
-                      "15m",
-                      "30m",
-                      "1h",
-                      "4h",
-                      "1d",
-                      "1w"
-                    ],
-                    "type": "string"
-                  },
-                  "pagination": {
-                    "$ref": "#/$defs/CursorPagination"
-                  },
-                  "results": {
-                    "items": {
-                      "$ref": "#/$defs/PriceCandle"
-                    },
-                    "type": "array"
-                  },
-                  "side": {
-                    "enum": [
-                      "bid",
-                      "ask",
-                      "both"
-                    ],
-                    "type": "string"
-                  },
-                  "symbol": {
-                    "description": "Instrument display name, e.g. AAPL/USD. Null when the page is empty.",
-                    "type": [
-                      "string",
-                      "null"
-                    ]
-                  },
-                  "window": {
-                    "$ref": "#/$defs/TimeWindow"
-                  }
-                },
-                "required": [
-                  "instrumentId",
-                  "symbol",
-                  "interval",
-                  "side",
-                  "window",
-                  "pagination",
-                  "results"
-                ],
-                "type": "object"
-              },
-              "CursorPagination": {
-                "description": "Keyset pagination metadata for a time-ordered collection. `hasNext` is always present; `nextCursor` is opaque and is null exactly when `hasNext` is false.",
-                "properties": {
-                  "hasNext": {
-                    "description": "Whether a further page exists after this one.",
-                    "examples": [
-                      false
-                    ],
-                    "type": "boolean"
-                  },
-                  "limit": {
-                    "description": "Maximum number of items that could be returned on this page.",
-                    "examples": [
-                      100
-                    ],
-                    "format": "int32",
-                    "type": "integer"
-                  },
-                  "nextCursor": {
-                    "description": "Opaque token for the next page; pass it back unchanged as `cursor`. Null when there is no further page.",
-                    "type": [
-                      "string",
-                      "null"
-                    ]
-                  }
-                },
-                "required": [
-                  "limit",
-                  "hasNext",
-                  "nextCursor"
-                ],
-                "type": "object"
-              },
-              "PriceCandle": {
-                "description": "One candle for a single price side (`side=bid` or `side=ask`).",
-                "properties": {
-                  "close": {
-                    "description": "Last price in the candle.",
-                    "type": [
-                      "string",
-                      "null"
-                    ]
-                  },
-                  "high": {
-                    "description": "Highest price in the candle.",
-                    "type": [
-                      "string",
-                      "null"
-                    ]
-                  },
-                  "low": {
-                    "description": "Lowest price in the candle.",
-                    "type": [
-                      "string",
-                      "null"
-                    ]
-                  },
-                  "open": {
-                    "description": "First price in the candle, as an exact decimal string.",
-                    "type": [
-                      "string",
-                      "null"
-                    ]
-                  },
-                  "time": {
-                    "description": "Candle open time, UTC.",
-                    "format": "date-time",
-                    "type": "string"
-                  },
-                  "volume": {
-                    "description": "Source volume, passed through. Frequently null; null means not reported.",
-                    "type": [
-                      "string",
-                      "null"
-                    ]
-                  }
-                },
-                "required": [
-                  "time",
-                  "open",
-                  "high",
-                  "low",
-                  "close",
-                  "volume"
-                ],
-                "type": "object"
-              },
-              "TimeWindow": {
-                "description": "The requested time range, after defaults: [from, to).",
-                "properties": {
-                  "from": {
-                    "description": "Inclusive lower bound, UTC.",
-                    "format": "date-time",
-                    "type": "string"
-                  },
-                  "to": {
-                    "description": "Exclusive upper bound, UTC.",
-                    "format": "date-time",
-                    "type": "string"
-                  }
-                },
-                "required": [
-                  "from",
-                  "to"
-                ],
-                "type": "object"
-              }
-            }
-          }
-        },
-        {
-          "status": "400",
-          "description": "Invalid parameters -- an out-of-range interval, a malformed timestamp without a time zone, `from` not earlier than `to`, or an unrecognized cursor.",
-          "mediaType": "application/json",
-          "schema": {
-            "$ref": "#/$defs/DataApiError",
-            "$defs": {
-              "DataApiError": {
-                "description": "Error envelope returned by the data platform upstream. Response metadata is not in the body: the correlation id, the request id and the timestamp are returned as the `X-Correlation-Id`, `X-Request-Id` and `X-Timestamp` response headers. Quote `X-Correlation-Id` to eToro support to find the request in logs.",
-                "properties": {
-                  "error": {
-                    "properties": {
-                      "code": {
-                        "description": "Stable machine-readable error code, UPPER_SNAKE_CASE.",
-                        "type": "string"
-                      },
-                      "message": {
-                        "description": "Human-readable description. Not intended for display to end users.",
-                        "type": "string"
-                      }
-                    },
-                    "required": [
-                      "code",
-                      "message"
-                    ],
-                    "type": "object"
-                  },
-                  "success": {
-                    "description": "Always false on an error response.",
-                    "examples": [
-                      false
-                    ],
-                    "type": "boolean"
-                  }
-                },
-                "required": [
-                  "success",
-                  "error"
-                ],
-                "type": "object"
-              }
-            }
-          }
-        },
-        {
-          "status": "429",
-          "description": "Too Many Requests — the shared rate limit (120 requests / 60s) was exceeded.",
-          "mediaType": null,
-          "schema": null
-        },
-        {
-          "status": "503",
-          "description": "The serving dependency is temporarily unavailable; the upstream already retried with backoff before returning this. Safe to retry.",
-          "mediaType": "application/json",
-          "schema": {
-            "$ref": "#/$defs/DataApiError",
-            "$defs": {
-              "DataApiError": {
-                "description": "Error envelope returned by the data platform upstream. Response metadata is not in the body: the correlation id, the request id and the timestamp are returned as the `X-Correlation-Id`, `X-Request-Id` and `X-Timestamp` response headers. Quote `X-Correlation-Id` to eToro support to find the request in logs.",
-                "properties": {
-                  "error": {
-                    "properties": {
-                      "code": {
-                        "description": "Stable machine-readable error code, UPPER_SNAKE_CASE.",
-                        "type": "string"
-                      },
-                      "message": {
-                        "description": "Human-readable description. Not intended for display to end users.",
-                        "type": "string"
-                      }
-                    },
-                    "required": [
-                      "code",
-                      "message"
-                    ],
-                    "type": "object"
-                  },
-                  "success": {
-                    "description": "Always false on an error response.",
-                    "examples": [
-                      false
-                    ],
-                    "type": "boolean"
-                  }
-                },
-                "required": [
-                  "success",
-                  "error"
-                ],
-                "type": "object"
-              }
-            }
-          }
-        }
-      ],
-      "security": [
-        {
-          "apiKeyAuth": [],
-          "userKeyAuth": []
-        },
-        {
-          "oauth2": [
-            "etoro-public:real:read"
-          ]
-        },
-        {
-          "oauth2": [
-            "etoro-public:demo:read"
-          ]
-        },
-        {
-          "oauth2": [
-            "etoro-public:real:write"
-          ]
-        },
-        {
-          "oauth2": [
-            "etoro-public:demo:write"
-          ]
-        },
-        {
-          "oauth2": [
-            "etoro-public:market-data:read"
-          ]
-        }
-      ],
-      "rateLimit": {
-        "limit": 120,
-        "window": 60,
-        "shared": true,
-        "defaultPool": false,
-        "sharedWith": [
-          "GET /api/v1/data/instruments/{instrumentId}/candles/coverage"
-        ]
-      },
-      "inputSchema": {
-        "type": "object",
-        "additionalProperties": false,
-        "properties": {
-          "path": {
-            "type": "object",
-            "additionalProperties": false,
-            "properties": {
-              "instrumentId": {
-                "format": "int32",
-                "minimum": 1,
-                "type": "integer"
-              }
-            },
-            "required": [
-              "instrumentId"
-            ]
-          },
-          "query": {
-            "type": "object",
-            "additionalProperties": false,
-            "properties": {
-              "interval": {
-                "enum": [
-                  "1m",
-                  "5m",
-                  "10m",
-                  "15m",
-                  "30m",
-                  "1h",
-                  "4h",
-                  "1d",
-                  "1w"
-                ],
-                "type": "string"
-              },
-              "from": {
-                "format": "date-time",
-                "type": "string"
-              },
-              "to": {
-                "format": "date-time",
-                "type": "string"
-              },
-              "limit": {
-                "default": 100,
-                "format": "int32",
-                "maximum": 2000,
-                "minimum": 1,
-                "type": "integer"
-              },
-              "side": {
-                "default": "bid",
-                "enum": [
-                  "bid",
-                  "ask",
-                  "both"
-                ],
-                "type": "string"
-              },
-              "format": {
-                "default": "verbose",
-                "enum": [
-                  "verbose",
-                  "compact"
-                ],
-                "type": "string"
-              },
-              "cursor": {
-                "type": "string"
-              }
-            },
-            "required": [
-              "interval"
-            ]
-          },
-          "headers": {
-            "type": "object",
-            "additionalProperties": false,
-            "properties": {
-              "x-request-id": {
-                "examples": [
-                  "36294a60-52da-40c7-9b20-0604aeb675de"
-                ],
-                "format": "uuid",
-                "type": "string"
-              }
-            }
-          }
-        },
-        "required": [
-          "path",
-          "query"
-        ]
-      },
-      "toolsetId": "data",
-      "deprecated": false,
-      "replacementOperationId": null,
-      "readOnly": true,
-      "realMoneyMutation": false,
-      "oauthScopeAlternatives": [
-        [
-          "etoro-public:real:read"
-        ],
-        [
-          "etoro-public:demo:read"
-        ],
-        [
-          "etoro-public:real:write"
-        ],
-        [
-          "etoro-public:demo:write"
-        ],
-        [
-          "etoro-public:market-data:read"
-        ]
-      ],
-      "descriptionForTool": "Get price candles for an instrument\n\nGET /api/v1/data/instruments/{instrumentId}/candles\n\n**Rate limit:** 120 requests per 60 seconds. This is a **shared quota** — the same budget is consumed by a group of related endpoints, so calling any of them reduces what is left for the others (you cannot call each at the full rate independently). Endpoints sharing this quota:\n- `GET /api/v1/data/instruments/{instrumentId}/candles/coverage`\n\n---\n\nFull-history OHLC candles for one instrument and interval, from a public view built and kept current by a DataPlatform job. Not user-scoped: identical for every caller for the same instrument and parameters. A range without `from` returns the most recent slice; a slice covers at most 10,080 periods of the interval (7 days of 1m, up to all history for 1d/1w), and a longer range is paged with the keyset `cursor` in `pagination.nextCursor`. An instrument with no data for the interval, or one eToro shows internally only, returns 200 with an empty `results` array, not 404. Call the coverage endpoint first to find a range that has data.\n\nToolset source tag: Data.\n\nOAuth scope alternatives (any one listed alternative): etoro-public:real:read OR etoro-public:demo:read OR etoro-public:real:write OR etoro-public:demo:write OR etoro-public:market-data:read.\n\nRate limit: 120 requests per 60 seconds in a shared pool.\n\nx-request-id is generated when omitted. Reuse the returned request ID when checking an ambiguous outcome; non-idempotent mutations are not automatically retried.",
-      "annotations": {
-        "title": "Get price candles for an instrument",
         "readOnlyHint": true,
         "destructiveHint": false,
         "idempotentHint": true,
@@ -34039,7 +32465,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "387c8071-46d7-4043-819f-2656ac53eeaa"
+              "adb045e0-07b4-4934-b9f4-8c063c3b21fc"
             ],
             "format": "uuid",
             "type": "string"
@@ -34344,7 +32770,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "387c8071-46d7-4043-819f-2656ac53eeaa"
+                  "adb045e0-07b4-4934-b9f4-8c063c3b21fc"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -34412,7 +32838,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "825ab1b3-6b05-4999-bb16-7280d7979cde"
+              "55956544-5ade-4f03-b596-fd51d51cf0ef"
             ],
             "format": "uuid",
             "type": "string"
@@ -34502,7 +32928,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "825ab1b3-6b05-4999-bb16-7280d7979cde"
+                  "55956544-5ade-4f03-b596-fd51d51cf0ef"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -34558,7 +32984,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "79449000-4a8d-412d-84ed-8cce9e616d0e"
+              "97fc2da9-9bd4-46f1-b0f6-85028ef56b22"
             ],
             "format": "uuid",
             "type": "string"
@@ -34968,7 +33394,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "79449000-4a8d-412d-84ed-8cce9e616d0e"
+                  "97fc2da9-9bd4-46f1-b0f6-85028ef56b22"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -35009,1257 +33435,6 @@ const catalog = {
       }
     },
     {
-      "operationId": "getStockbackPayments",
-      "method": "GET",
-      "path": "/api/v1/data/stockback/payments",
-      "tags": [
-        "Data"
-      ],
-      "summary": "Get Stockback Payments",
-      "description": "**Rate limit:** 60 requests per 60 seconds. This is the **default shared quota** — it is shared with every other endpoint that has no dedicated limit, so requests across those endpoints all draw from the same budget.\n\n---\n\nRetrieves information about the rewards given to the calling user as part of the 4% Card Promo stock-back promotion. The data is returned as a list of individual reward events, each with the date the reward was given, the stock name, and the amount in USD.\n\nRewards fall into two types:\n- **Stock reward (airdrop)** — stock deposited directly into the user's account\n- **Cash reward** — paid when the user is unable to receive a stock airdrop, or in case the user is a Popular Investor (PI)\n\nThis is user-scoped: the caller is identified by their own gateway-issued GCID, not a path or query parameter, so it always answers for 'me'. Results are returned under `results` with a `pagination` block; a customer with no payments returns 200 with an empty `results` array, not 404.",
-      "sourceDeprecated": false,
-      "readOnlyExtension": false,
-      "realMoneyExtension": true,
-      "parameters": [
-        {
-          "name": "x-request-id",
-          "in": "header",
-          "required": true,
-          "deprecated": false,
-          "description": "A unique request identifier.",
-          "style": "simple",
-          "explode": false,
-          "allowReserved": false,
-          "allowEmptyValue": false,
-          "schema": {
-            "examples": [
-              "12cde337-b32c-4e06-b7bc-914c813cc79e"
-            ],
-            "format": "uuid",
-            "type": "string"
-          }
-        },
-        {
-          "name": "page",
-          "in": "query",
-          "required": false,
-          "deprecated": false,
-          "description": "1-based page number to return.",
-          "style": "form",
-          "explode": true,
-          "allowReserved": false,
-          "allowEmptyValue": false,
-          "schema": {
-            "default": 1,
-            "format": "int32",
-            "minimum": 1,
-            "type": "integer"
-          }
-        },
-        {
-          "name": "pageSize",
-          "in": "query",
-          "required": false,
-          "deprecated": false,
-          "description": "Items per page. Defaults to 50, maximum 500.",
-          "style": "form",
-          "explode": true,
-          "allowReserved": false,
-          "allowEmptyValue": false,
-          "schema": {
-            "default": 50,
-            "format": "int32",
-            "maximum": 500,
-            "minimum": 1,
-            "type": "integer"
-          }
-        }
-      ],
-      "requestBody": null,
-      "responses": [
-        {
-          "status": "200",
-          "description": "One page of the caller's stockback payments, newest payment date first.",
-          "mediaType": "application/json",
-          "schema": {
-            "$ref": "#/$defs/StockbackPaymentsPage",
-            "$defs": {
-              "StockbackPaymentsPage": {
-                "description": "One page of the caller's stockback payments. The collection is a property of this object rather than a bare top-level array, so further fields can be added without a breaking change.",
-                "properties": {
-                  "pagination": {
-                    "$ref": "#/$defs/Pagination"
-                  },
-                  "results": {
-                    "description": "Payments for this page, newest payment date first.",
-                    "items": {
-                      "$ref": "#/$defs/StockbackPayment"
-                    },
-                    "type": "array"
-                  }
-                },
-                "required": [
-                  "results",
-                  "pagination"
-                ],
-                "type": "object"
-              },
-              "Pagination": {
-                "description": "Offset pagination metadata for a collection response.",
-                "properties": {
-                  "hasNext": {
-                    "description": "Whether a further page exists after this one.",
-                    "examples": [
-                      false
-                    ],
-                    "type": "boolean"
-                  },
-                  "page": {
-                    "description": "1-based index of the page returned.",
-                    "examples": [
-                      1
-                    ],
-                    "format": "int32",
-                    "type": "integer"
-                  },
-                  "pageSize": {
-                    "description": "Maximum number of items that could be returned on this page.",
-                    "examples": [
-                      50
-                    ],
-                    "format": "int32",
-                    "type": "integer"
-                  }
-                },
-                "required": [
-                  "page",
-                  "pageSize",
-                  "hasNext"
-                ],
-                "type": "object"
-              },
-              "StockbackPayment": {
-                "description": "One stockback or cashback payment made to the caller. Every field is nullable: a payment may have no related position or source transaction.",
-                "properties": {
-                  "channel": {
-                    "description": "The reward channel the payment was made through.",
-                    "examples": [
-                      "stockback"
-                    ],
-                    "type": [
-                      "string",
-                      "null"
-                    ]
-                  },
-                  "eom": {
-                    "description": "End of the month the payment belongs to.",
-                    "examples": [
-                      "2026-10-31"
-                    ],
-                    "format": "date",
-                    "type": [
-                      "string",
-                      "null"
-                    ]
-                  },
-                  "paidUsd": {
-                    "description": "Amount paid, in USD.",
-                    "examples": [
-                      12.5
-                    ],
-                    "format": "double",
-                    "type": [
-                      "number",
-                      "null"
-                    ]
-                  },
-                  "paymentDate": {
-                    "description": "Date the payment was made.",
-                    "examples": [
-                      "2026-10-01"
-                    ],
-                    "format": "date",
-                    "type": [
-                      "string",
-                      "null"
-                    ]
-                  },
-                  "positionId": {
-                    "description": "Identifier of the trading position the payment relates to. Null when the payment is not tied to a position.",
-                    "examples": [
-                      9001
-                    ],
-                    "format": "int64",
-                    "type": [
-                      "integer",
-                      "null"
-                    ]
-                  },
-                  "sourceTxId": {
-                    "description": "Identifier of the source transaction the payment originates from. Null when there is none.",
-                    "examples": [
-                      "tx-1"
-                    ],
-                    "type": [
-                      "string",
-                      "null"
-                    ]
-                  },
-                  "stockName": {
-                    "description": "Name of the stock the payment relates to, if any.",
-                    "examples": [
-                      "AAPL"
-                    ],
-                    "type": [
-                      "string",
-                      "null"
-                    ]
-                  },
-                  "txLabel": {
-                    "description": "Label describing the payment transaction.",
-                    "examples": [
-                      "Stockback reward"
-                    ],
-                    "type": [
-                      "string",
-                      "null"
-                    ]
-                  }
-                },
-                "type": "object"
-              }
-            }
-          }
-        },
-        {
-          "status": "400",
-          "description": "The page or pageSize query parameter is out of range.",
-          "mediaType": "application/json",
-          "schema": {
-            "$ref": "#/$defs/DataApiError",
-            "$defs": {
-              "DataApiError": {
-                "description": "Error envelope returned by the data platform upstream. Response metadata is not in the body: the correlation id, the request id and the timestamp are returned as the `X-Correlation-Id`, `X-Request-Id` and `X-Timestamp` response headers. Quote `X-Correlation-Id` to eToro support to find the request in logs.",
-                "properties": {
-                  "error": {
-                    "properties": {
-                      "code": {
-                        "description": "Stable machine-readable error code, UPPER_SNAKE_CASE.",
-                        "type": "string"
-                      },
-                      "message": {
-                        "description": "Human-readable description. Not intended for display to end users.",
-                        "type": "string"
-                      }
-                    },
-                    "required": [
-                      "code",
-                      "message"
-                    ],
-                    "type": "object"
-                  },
-                  "success": {
-                    "description": "Always false on an error response.",
-                    "examples": [
-                      false
-                    ],
-                    "type": "boolean"
-                  }
-                },
-                "required": [
-                  "success",
-                  "error"
-                ],
-                "type": "object"
-              }
-            }
-          }
-        },
-        {
-          "status": "401",
-          "description": "The gateway did not inject a GCID for this request.",
-          "mediaType": "application/json",
-          "schema": {
-            "$ref": "#/$defs/DataApiError",
-            "$defs": {
-              "DataApiError": {
-                "description": "Error envelope returned by the data platform upstream. Response metadata is not in the body: the correlation id, the request id and the timestamp are returned as the `X-Correlation-Id`, `X-Request-Id` and `X-Timestamp` response headers. Quote `X-Correlation-Id` to eToro support to find the request in logs.",
-                "properties": {
-                  "error": {
-                    "properties": {
-                      "code": {
-                        "description": "Stable machine-readable error code, UPPER_SNAKE_CASE.",
-                        "type": "string"
-                      },
-                      "message": {
-                        "description": "Human-readable description. Not intended for display to end users.",
-                        "type": "string"
-                      }
-                    },
-                    "required": [
-                      "code",
-                      "message"
-                    ],
-                    "type": "object"
-                  },
-                  "success": {
-                    "description": "Always false on an error response.",
-                    "examples": [
-                      false
-                    ],
-                    "type": "boolean"
-                  }
-                },
-                "required": [
-                  "success",
-                  "error"
-                ],
-                "type": "object"
-              }
-            }
-          }
-        },
-        {
-          "status": "429",
-          "description": "Too Many Requests — the shared rate limit (60 requests / 60s) was exceeded.",
-          "mediaType": null,
-          "schema": null
-        },
-        {
-          "status": "503",
-          "description": "The serving dependency is temporarily unavailable; the upstream already retried with backoff before returning this. Safe to retry.",
-          "mediaType": "application/json",
-          "schema": {
-            "$ref": "#/$defs/DataApiError",
-            "$defs": {
-              "DataApiError": {
-                "description": "Error envelope returned by the data platform upstream. Response metadata is not in the body: the correlation id, the request id and the timestamp are returned as the `X-Correlation-Id`, `X-Request-Id` and `X-Timestamp` response headers. Quote `X-Correlation-Id` to eToro support to find the request in logs.",
-                "properties": {
-                  "error": {
-                    "properties": {
-                      "code": {
-                        "description": "Stable machine-readable error code, UPPER_SNAKE_CASE.",
-                        "type": "string"
-                      },
-                      "message": {
-                        "description": "Human-readable description. Not intended for display to end users.",
-                        "type": "string"
-                      }
-                    },
-                    "required": [
-                      "code",
-                      "message"
-                    ],
-                    "type": "object"
-                  },
-                  "success": {
-                    "description": "Always false on an error response.",
-                    "examples": [
-                      false
-                    ],
-                    "type": "boolean"
-                  }
-                },
-                "required": [
-                  "success",
-                  "error"
-                ],
-                "type": "object"
-              }
-            }
-          }
-        }
-      ],
-      "security": [
-        {
-          "apiKeyAuth": [],
-          "userKeyAuth": []
-        },
-        {
-          "oauth2": [
-            "etoro-public:real:read"
-          ]
-        },
-        {
-          "oauth2": [
-            "etoro-public:demo:read"
-          ]
-        },
-        {
-          "oauth2": [
-            "etoro-public:trade.real:read"
-          ]
-        },
-        {
-          "oauth2": [
-            "etoro-public:trade.demo:read"
-          ]
-        }
-      ],
-      "rateLimit": {
-        "limit": 60,
-        "window": 60,
-        "shared": true,
-        "defaultPool": true,
-        "sharedWith": []
-      },
-      "inputSchema": {
-        "type": "object",
-        "additionalProperties": false,
-        "properties": {
-          "query": {
-            "type": "object",
-            "additionalProperties": false,
-            "properties": {
-              "page": {
-                "default": 1,
-                "format": "int32",
-                "minimum": 1,
-                "type": "integer"
-              },
-              "pageSize": {
-                "default": 50,
-                "format": "int32",
-                "maximum": 500,
-                "minimum": 1,
-                "type": "integer"
-              }
-            }
-          },
-          "headers": {
-            "type": "object",
-            "additionalProperties": false,
-            "properties": {
-              "x-request-id": {
-                "examples": [
-                  "12cde337-b32c-4e06-b7bc-914c813cc79e"
-                ],
-                "format": "uuid",
-                "type": "string"
-              }
-            }
-          }
-        }
-      },
-      "toolsetId": "data",
-      "deprecated": false,
-      "replacementOperationId": null,
-      "readOnly": true,
-      "realMoneyMutation": false,
-      "oauthScopeAlternatives": [
-        [
-          "etoro-public:real:read"
-        ],
-        [
-          "etoro-public:demo:read"
-        ],
-        [
-          "etoro-public:trade.real:read"
-        ],
-        [
-          "etoro-public:trade.demo:read"
-        ]
-      ],
-      "descriptionForTool": "Get Stockback Payments\n\nGET /api/v1/data/stockback/payments\n\n**Rate limit:** 60 requests per 60 seconds. This is the **default shared quota** — it is shared with every other endpoint that has no dedicated limit, so requests across those endpoints all draw from the same budget.\n\n---\n\nRetrieves information about the rewards given to the calling user as part of the 4% Card Promo stock-back promotion. The data is returned as a list of individual reward events, each with the date the reward was given, the stock name, and the amount in USD.\n\nRewards fall into two types:\n- **Stock reward (airdrop)** — stock deposited directly into the user's account\n- **Cash reward** — paid when the user is unable to receive a stock airdrop, or in case the user is a Popular Investor (PI)\n\nThis is user-scoped: the caller is identified by their own gateway-issued GCID, not a path or query parameter, so it always answers for 'me'. Results are returned under `results` with a `pagination` block; a customer with no payments returns 200 with an empty `results` array, not 404.\n\nToolset source tag: Data.\n\nOAuth scope alternatives (any one listed alternative): etoro-public:real:read OR etoro-public:demo:read OR etoro-public:trade.real:read OR etoro-public:trade.demo:read.\n\nRate limit: 60 requests per 60 seconds in the default shared pool.\n\nx-request-id is generated when omitted. Reuse the returned request ID when checking an ambiguous outcome; non-idempotent mutations are not automatically retried.",
-      "annotations": {
-        "title": "Get Stockback Payments",
-        "readOnlyHint": true,
-        "destructiveHint": false,
-        "idempotentHint": true,
-        "openWorldHint": true
-      }
-    },
-    {
-      "operationId": "getStockbackPromoStatus",
-      "method": "GET",
-      "path": "/api/v1/data/stockback/promo-status",
-      "tags": [
-        "Data"
-      ],
-      "summary": "Get the caller's StockBack/Cashback promo status",
-      "description": "**Rate limit:** 60 requests per 60 seconds. This is the **default shared quota** — it is shared with every other endpoint that has no dedicated limit, so requests across those endpoints all draw from the same budget.\n\n---\n\nReturns the calling customer's current StockBack/Cashback promo enrollment and lifetime USD reward figures - opted-in status, selected stock, professional-investor status, reward channel, club tier, country, this month's expected reward, and lifetime StockBack/Cashback/total USD earned. This is user-scoped: the caller is identified by their own gateway-issued GCID, not a path or query parameter, so it always answers for 'me'. A customer who is not (or not yet) enrolled in the promo still returns 200, with every value field null, rather than 404 - a 404 means no row exists for this GCID at all, which is a data-completeness gap, not simply 'not enrolled'.",
-      "sourceDeprecated": false,
-      "readOnlyExtension": false,
-      "realMoneyExtension": true,
-      "parameters": [
-        {
-          "name": "x-request-id",
-          "in": "header",
-          "required": true,
-          "deprecated": false,
-          "description": "A unique request identifier.",
-          "style": "simple",
-          "explode": false,
-          "allowReserved": false,
-          "allowEmptyValue": false,
-          "schema": {
-            "examples": [
-              "17dff0a5-c65a-46ff-b29d-d85da4fb3ab6"
-            ],
-            "format": "uuid",
-            "type": "string"
-          }
-        }
-      ],
-      "requestBody": null,
-      "responses": [
-        {
-          "status": "200",
-          "description": "The caller's current StockBack/Cashback promo status.",
-          "mediaType": "application/json",
-          "schema": {
-            "$ref": "#/$defs/StockbackPromoStatus",
-            "$defs": {
-              "StockbackPromoStatus": {
-                "description": "The caller's current StockBack/Cashback promo enrollment and lifetime USD figures. Every field is nullable: a caller not (yet) enrolled in the promo still returns 200 with mostly-null values.",
-                "properties": {
-                  "cashbackLifetimeUsd": {
-                    "description": "Lifetime Cashback reward earned, in USD.",
-                    "examples": [
-                      50.25
-                    ],
-                    "format": "double",
-                    "type": [
-                      "number",
-                      "null"
-                    ]
-                  },
-                  "currentClub": {
-                    "description": "The caller's current eToro Club tier.",
-                    "examples": [
-                      "Silver"
-                    ],
-                    "type": [
-                      "string",
-                      "null"
-                    ]
-                  },
-                  "currentCountry": {
-                    "description": "The caller's current country.",
-                    "examples": [
-                      "GB"
-                    ],
-                    "type": [
-                      "string",
-                      "null"
-                    ]
-                  },
-                  "currentIsPi": {
-                    "description": "Whether the caller is currently classified as a Professional Investor.",
-                    "examples": [
-                      false
-                    ],
-                    "type": [
-                      "boolean",
-                      "null"
-                    ]
-                  },
-                  "expectedCurrentMonthUsd": {
-                    "description": "Reward expected to accrue this calendar month, in USD.",
-                    "examples": [
-                      12.34
-                    ],
-                    "format": "double",
-                    "type": [
-                      "number",
-                      "null"
-                    ]
-                  },
-                  "isOptedIn": {
-                    "description": "Whether the caller is currently opted into the StockBack promo.",
-                    "examples": [
-                      true
-                    ],
-                    "type": [
-                      "boolean",
-                      "null"
-                    ]
-                  },
-                  "rewardChannel": {
-                    "description": "The channel this caller's reward is delivered through.",
-                    "examples": [
-                      "stockback"
-                    ],
-                    "type": [
-                      "string",
-                      "null"
-                    ]
-                  },
-                  "selectedStock": {
-                    "description": "Ticker symbol of the stock the caller selected for StockBack, if opted in.",
-                    "examples": [
-                      "AAPL"
-                    ],
-                    "type": [
-                      "string",
-                      "null"
-                    ]
-                  },
-                  "stockbackLifetimeUsd": {
-                    "description": "Lifetime StockBack reward earned, in USD.",
-                    "examples": [
-                      100.5
-                    ],
-                    "format": "double",
-                    "type": [
-                      "number",
-                      "null"
-                    ]
-                  },
-                  "totalLifetimeUsd": {
-                    "description": "Lifetime total reward earned (StockBack + Cashback), in USD.",
-                    "examples": [
-                      150.75
-                    ],
-                    "format": "double",
-                    "type": [
-                      "number",
-                      "null"
-                    ]
-                  }
-                },
-                "type": "object"
-              }
-            }
-          }
-        },
-        {
-          "status": "401",
-          "description": "The gateway did not inject a GCID for this request.",
-          "mediaType": "application/json",
-          "schema": {
-            "$ref": "#/$defs/DataApiError",
-            "$defs": {
-              "DataApiError": {
-                "description": "Error envelope returned by the data platform upstream. Response metadata is not in the body: the correlation id, the request id and the timestamp are returned as the `X-Correlation-Id`, `X-Request-Id` and `X-Timestamp` response headers. Quote `X-Correlation-Id` to eToro support to find the request in logs.",
-                "properties": {
-                  "error": {
-                    "properties": {
-                      "code": {
-                        "description": "Stable machine-readable error code, UPPER_SNAKE_CASE.",
-                        "type": "string"
-                      },
-                      "message": {
-                        "description": "Human-readable description. Not intended for display to end users.",
-                        "type": "string"
-                      }
-                    },
-                    "required": [
-                      "code",
-                      "message"
-                    ],
-                    "type": "object"
-                  },
-                  "success": {
-                    "description": "Always false on an error response.",
-                    "examples": [
-                      false
-                    ],
-                    "type": "boolean"
-                  }
-                },
-                "required": [
-                  "success",
-                  "error"
-                ],
-                "type": "object"
-              }
-            }
-          }
-        },
-        {
-          "status": "404",
-          "description": "No stockback promo status row exists for this GCID.",
-          "mediaType": "application/json",
-          "schema": {
-            "$ref": "#/$defs/DataApiError",
-            "$defs": {
-              "DataApiError": {
-                "description": "Error envelope returned by the data platform upstream. Response metadata is not in the body: the correlation id, the request id and the timestamp are returned as the `X-Correlation-Id`, `X-Request-Id` and `X-Timestamp` response headers. Quote `X-Correlation-Id` to eToro support to find the request in logs.",
-                "properties": {
-                  "error": {
-                    "properties": {
-                      "code": {
-                        "description": "Stable machine-readable error code, UPPER_SNAKE_CASE.",
-                        "type": "string"
-                      },
-                      "message": {
-                        "description": "Human-readable description. Not intended for display to end users.",
-                        "type": "string"
-                      }
-                    },
-                    "required": [
-                      "code",
-                      "message"
-                    ],
-                    "type": "object"
-                  },
-                  "success": {
-                    "description": "Always false on an error response.",
-                    "examples": [
-                      false
-                    ],
-                    "type": "boolean"
-                  }
-                },
-                "required": [
-                  "success",
-                  "error"
-                ],
-                "type": "object"
-              }
-            }
-          }
-        },
-        {
-          "status": "429",
-          "description": "Too Many Requests — the shared rate limit (60 requests / 60s) was exceeded.",
-          "mediaType": null,
-          "schema": null
-        },
-        {
-          "status": "500",
-          "description": "The query returned an inconsistent result for this GCID.",
-          "mediaType": "application/json",
-          "schema": {
-            "$ref": "#/$defs/DataApiError",
-            "$defs": {
-              "DataApiError": {
-                "description": "Error envelope returned by the data platform upstream. Response metadata is not in the body: the correlation id, the request id and the timestamp are returned as the `X-Correlation-Id`, `X-Request-Id` and `X-Timestamp` response headers. Quote `X-Correlation-Id` to eToro support to find the request in logs.",
-                "properties": {
-                  "error": {
-                    "properties": {
-                      "code": {
-                        "description": "Stable machine-readable error code, UPPER_SNAKE_CASE.",
-                        "type": "string"
-                      },
-                      "message": {
-                        "description": "Human-readable description. Not intended for display to end users.",
-                        "type": "string"
-                      }
-                    },
-                    "required": [
-                      "code",
-                      "message"
-                    ],
-                    "type": "object"
-                  },
-                  "success": {
-                    "description": "Always false on an error response.",
-                    "examples": [
-                      false
-                    ],
-                    "type": "boolean"
-                  }
-                },
-                "required": [
-                  "success",
-                  "error"
-                ],
-                "type": "object"
-              }
-            }
-          }
-        },
-        {
-          "status": "503",
-          "description": "The serving dependency is temporarily unavailable; the upstream already retried with backoff before returning this. Safe to retry.",
-          "mediaType": "application/json",
-          "schema": {
-            "$ref": "#/$defs/DataApiError",
-            "$defs": {
-              "DataApiError": {
-                "description": "Error envelope returned by the data platform upstream. Response metadata is not in the body: the correlation id, the request id and the timestamp are returned as the `X-Correlation-Id`, `X-Request-Id` and `X-Timestamp` response headers. Quote `X-Correlation-Id` to eToro support to find the request in logs.",
-                "properties": {
-                  "error": {
-                    "properties": {
-                      "code": {
-                        "description": "Stable machine-readable error code, UPPER_SNAKE_CASE.",
-                        "type": "string"
-                      },
-                      "message": {
-                        "description": "Human-readable description. Not intended for display to end users.",
-                        "type": "string"
-                      }
-                    },
-                    "required": [
-                      "code",
-                      "message"
-                    ],
-                    "type": "object"
-                  },
-                  "success": {
-                    "description": "Always false on an error response.",
-                    "examples": [
-                      false
-                    ],
-                    "type": "boolean"
-                  }
-                },
-                "required": [
-                  "success",
-                  "error"
-                ],
-                "type": "object"
-              }
-            }
-          }
-        }
-      ],
-      "security": [
-        {
-          "apiKeyAuth": [],
-          "userKeyAuth": []
-        },
-        {
-          "oauth2": [
-            "etoro-public:real:read"
-          ]
-        },
-        {
-          "oauth2": [
-            "etoro-public:demo:read"
-          ]
-        },
-        {
-          "oauth2": [
-            "etoro-public:real:write"
-          ]
-        },
-        {
-          "oauth2": [
-            "etoro-public:demo:write"
-          ]
-        },
-        {
-          "oauth2": [
-            "etoro-public:trade.real:read"
-          ]
-        },
-        {
-          "oauth2": [
-            "etoro-public:trade.demo:read"
-          ]
-        }
-      ],
-      "rateLimit": {
-        "limit": 60,
-        "window": 60,
-        "shared": true,
-        "defaultPool": true,
-        "sharedWith": []
-      },
-      "inputSchema": {
-        "type": "object",
-        "additionalProperties": false,
-        "properties": {
-          "headers": {
-            "type": "object",
-            "additionalProperties": false,
-            "properties": {
-              "x-request-id": {
-                "examples": [
-                  "17dff0a5-c65a-46ff-b29d-d85da4fb3ab6"
-                ],
-                "format": "uuid",
-                "type": "string"
-              }
-            }
-          }
-        }
-      },
-      "toolsetId": "data",
-      "deprecated": false,
-      "replacementOperationId": null,
-      "readOnly": true,
-      "realMoneyMutation": false,
-      "oauthScopeAlternatives": [
-        [
-          "etoro-public:real:read"
-        ],
-        [
-          "etoro-public:demo:read"
-        ],
-        [
-          "etoro-public:real:write"
-        ],
-        [
-          "etoro-public:demo:write"
-        ],
-        [
-          "etoro-public:trade.real:read"
-        ],
-        [
-          "etoro-public:trade.demo:read"
-        ]
-      ],
-      "descriptionForTool": "Get the caller's StockBack/Cashback promo status\n\nGET /api/v1/data/stockback/promo-status\n\n**Rate limit:** 60 requests per 60 seconds. This is the **default shared quota** — it is shared with every other endpoint that has no dedicated limit, so requests across those endpoints all draw from the same budget.\n\n---\n\nReturns the calling customer's current StockBack/Cashback promo enrollment and lifetime USD reward figures - opted-in status, selected stock, professional-investor status, reward channel, club tier, country, this month's expected reward, and lifetime StockBack/Cashback/total USD earned. This is user-scoped: the caller is identified by their own gateway-issued GCID, not a path or query parameter, so it always answers for 'me'. A customer who is not (or not yet) enrolled in the promo still returns 200, with every value field null, rather than 404 - a 404 means no row exists for this GCID at all, which is a data-completeness gap, not simply 'not enrolled'.\n\nToolset source tag: Data.\n\nOAuth scope alternatives (any one listed alternative): etoro-public:real:read OR etoro-public:demo:read OR etoro-public:real:write OR etoro-public:demo:write OR etoro-public:trade.real:read OR etoro-public:trade.demo:read.\n\nRate limit: 60 requests per 60 seconds in the default shared pool.\n\nx-request-id is generated when omitted. Reuse the returned request ID when checking an ambiguous outcome; non-idempotent mutations are not automatically retried.",
-      "annotations": {
-        "title": "Get the caller's StockBack/Cashback promo status",
-        "readOnlyHint": true,
-        "destructiveHint": false,
-        "idempotentHint": true,
-        "openWorldHint": true
-      }
-    },
-    {
-      "operationId": "getStrategyPrompt",
-      "method": "GET",
-      "path": "/api/v1/data/strategy-prompts/{id}",
-      "tags": [
-        "Data"
-      ],
-      "summary": "Get one published strategy prompt",
-      "description": "**Rate limit:** 60 requests per 60 seconds. This is the **default shared quota** — it is shared with every other endpoint that has no dedicated limit, so requests across those endpoints all draw from the same budget.\n\n---\n\nReturns the XML research prompt for one published strategy, for another AI to run as a hypothetical backtest template. It is not a live trading instruction and not investment advice. Take the id from the catalog. An unknown id, or a strategy that is not published, returns 404. Not user-scoped.",
-      "sourceDeprecated": false,
-      "readOnlyExtension": false,
-      "realMoneyExtension": false,
-      "parameters": [
-        {
-          "name": "x-request-id",
-          "in": "header",
-          "required": true,
-          "deprecated": false,
-          "description": "A unique request identifier.",
-          "style": "simple",
-          "explode": false,
-          "allowReserved": false,
-          "allowEmptyValue": false,
-          "schema": {
-            "examples": [
-              "eddaa29a-8458-44dd-8a30-3f2d637bce6f"
-            ],
-            "format": "uuid",
-            "type": "string"
-          }
-        },
-        {
-          "name": "id",
-          "in": "path",
-          "required": true,
-          "deprecated": false,
-          "description": "Public id from the strategy prompt catalog.",
-          "style": "simple",
-          "explode": false,
-          "allowReserved": false,
-          "allowEmptyValue": false,
-          "schema": {
-            "format": "int32",
-            "minimum": 1,
-            "type": "integer"
-          }
-        }
-      ],
-      "requestBody": null,
-      "responses": [
-        {
-          "status": "200",
-          "description": "The XML prompt for the requested published strategy.",
-          "mediaType": "application/json",
-          "schema": {
-            "$ref": "#/$defs/StrategyPrompt",
-            "$defs": {
-              "StrategyPrompt": {
-                "description": "The XML research prompt for one published strategy. A hypothetical template, not a live trading instruction.",
-                "properties": {
-                  "id": {
-                    "description": "Stable public id.",
-                    "examples": [
-                      1
-                    ],
-                    "format": "int32",
-                    "type": "integer"
-                  },
-                  "prompt": {
-                    "description": "XML document another AI can run as a backtest template.",
-                    "examples": [
-                      "<?xml version=\"1.0\" encoding=\"UTF-8\"?><strategyPrompt><id>1</id></strategyPrompt>"
-                    ],
-                    "type": "string"
-                  }
-                },
-                "required": [
-                  "id",
-                  "prompt"
-                ],
-                "type": "object"
-              }
-            }
-          }
-        },
-        {
-          "status": "400",
-          "description": "The id is not a positive integer.",
-          "mediaType": "application/json",
-          "schema": {
-            "$ref": "#/$defs/DataApiError",
-            "$defs": {
-              "DataApiError": {
-                "description": "Error envelope returned by the data platform upstream. Response metadata is not in the body: the correlation id, the request id and the timestamp are returned as the `X-Correlation-Id`, `X-Request-Id` and `X-Timestamp` response headers. Quote `X-Correlation-Id` to eToro support to find the request in logs.",
-                "properties": {
-                  "error": {
-                    "properties": {
-                      "code": {
-                        "description": "Stable machine-readable error code, UPPER_SNAKE_CASE.",
-                        "type": "string"
-                      },
-                      "message": {
-                        "description": "Human-readable description. Not intended for display to end users.",
-                        "type": "string"
-                      }
-                    },
-                    "required": [
-                      "code",
-                      "message"
-                    ],
-                    "type": "object"
-                  },
-                  "success": {
-                    "description": "Always false on an error response.",
-                    "examples": [
-                      false
-                    ],
-                    "type": "boolean"
-                  }
-                },
-                "required": [
-                  "success",
-                  "error"
-                ],
-                "type": "object"
-              }
-            }
-          }
-        },
-        {
-          "status": "404",
-          "description": "No published strategy prompt has this id. A draft or in-review strategy answers the same way.",
-          "mediaType": "application/json",
-          "schema": {
-            "$ref": "#/$defs/DataApiError",
-            "$defs": {
-              "DataApiError": {
-                "description": "Error envelope returned by the data platform upstream. Response metadata is not in the body: the correlation id, the request id and the timestamp are returned as the `X-Correlation-Id`, `X-Request-Id` and `X-Timestamp` response headers. Quote `X-Correlation-Id` to eToro support to find the request in logs.",
-                "properties": {
-                  "error": {
-                    "properties": {
-                      "code": {
-                        "description": "Stable machine-readable error code, UPPER_SNAKE_CASE.",
-                        "type": "string"
-                      },
-                      "message": {
-                        "description": "Human-readable description. Not intended for display to end users.",
-                        "type": "string"
-                      }
-                    },
-                    "required": [
-                      "code",
-                      "message"
-                    ],
-                    "type": "object"
-                  },
-                  "success": {
-                    "description": "Always false on an error response.",
-                    "examples": [
-                      false
-                    ],
-                    "type": "boolean"
-                  }
-                },
-                "required": [
-                  "success",
-                  "error"
-                ],
-                "type": "object"
-              }
-            }
-          }
-        },
-        {
-          "status": "429",
-          "description": "Too Many Requests — the shared rate limit (60 requests / 60s) was exceeded.",
-          "mediaType": null,
-          "schema": null
-        },
-        {
-          "status": "500",
-          "description": "The query returned more than one row for this id.",
-          "mediaType": "application/json",
-          "schema": {
-            "$ref": "#/$defs/DataApiError",
-            "$defs": {
-              "DataApiError": {
-                "description": "Error envelope returned by the data platform upstream. Response metadata is not in the body: the correlation id, the request id and the timestamp are returned as the `X-Correlation-Id`, `X-Request-Id` and `X-Timestamp` response headers. Quote `X-Correlation-Id` to eToro support to find the request in logs.",
-                "properties": {
-                  "error": {
-                    "properties": {
-                      "code": {
-                        "description": "Stable machine-readable error code, UPPER_SNAKE_CASE.",
-                        "type": "string"
-                      },
-                      "message": {
-                        "description": "Human-readable description. Not intended for display to end users.",
-                        "type": "string"
-                      }
-                    },
-                    "required": [
-                      "code",
-                      "message"
-                    ],
-                    "type": "object"
-                  },
-                  "success": {
-                    "description": "Always false on an error response.",
-                    "examples": [
-                      false
-                    ],
-                    "type": "boolean"
-                  }
-                },
-                "required": [
-                  "success",
-                  "error"
-                ],
-                "type": "object"
-              }
-            }
-          }
-        },
-        {
-          "status": "503",
-          "description": "The serving dependency is temporarily unavailable. The upstream already retried before returning this. Safe to retry.",
-          "mediaType": "application/json",
-          "schema": {
-            "$ref": "#/$defs/DataApiError",
-            "$defs": {
-              "DataApiError": {
-                "description": "Error envelope returned by the data platform upstream. Response metadata is not in the body: the correlation id, the request id and the timestamp are returned as the `X-Correlation-Id`, `X-Request-Id` and `X-Timestamp` response headers. Quote `X-Correlation-Id` to eToro support to find the request in logs.",
-                "properties": {
-                  "error": {
-                    "properties": {
-                      "code": {
-                        "description": "Stable machine-readable error code, UPPER_SNAKE_CASE.",
-                        "type": "string"
-                      },
-                      "message": {
-                        "description": "Human-readable description. Not intended for display to end users.",
-                        "type": "string"
-                      }
-                    },
-                    "required": [
-                      "code",
-                      "message"
-                    ],
-                    "type": "object"
-                  },
-                  "success": {
-                    "description": "Always false on an error response.",
-                    "examples": [
-                      false
-                    ],
-                    "type": "boolean"
-                  }
-                },
-                "required": [
-                  "success",
-                  "error"
-                ],
-                "type": "object"
-              }
-            }
-          }
-        }
-      ],
-      "security": [
-        {
-          "apiKeyAuth": [],
-          "userKeyAuth": []
-        },
-        {
-          "oauth2": [
-            "etoro-public:real:read"
-          ]
-        },
-        {
-          "oauth2": [
-            "etoro-public:demo:read"
-          ]
-        },
-        {
-          "oauth2": [
-            "etoro-public:market-data:read"
-          ]
-        }
-      ],
-      "rateLimit": {
-        "limit": 60,
-        "window": 60,
-        "shared": true,
-        "defaultPool": true,
-        "sharedWith": []
-      },
-      "inputSchema": {
-        "type": "object",
-        "additionalProperties": false,
-        "properties": {
-          "path": {
-            "type": "object",
-            "additionalProperties": false,
-            "properties": {
-              "id": {
-                "format": "int32",
-                "minimum": 1,
-                "type": "integer"
-              }
-            },
-            "required": [
-              "id"
-            ]
-          },
-          "headers": {
-            "type": "object",
-            "additionalProperties": false,
-            "properties": {
-              "x-request-id": {
-                "examples": [
-                  "eddaa29a-8458-44dd-8a30-3f2d637bce6f"
-                ],
-                "format": "uuid",
-                "type": "string"
-              }
-            }
-          }
-        },
-        "required": [
-          "path"
-        ]
-      },
-      "toolsetId": "data",
-      "deprecated": false,
-      "replacementOperationId": null,
-      "readOnly": true,
-      "realMoneyMutation": false,
-      "oauthScopeAlternatives": [
-        [
-          "etoro-public:real:read"
-        ],
-        [
-          "etoro-public:demo:read"
-        ],
-        [
-          "etoro-public:market-data:read"
-        ]
-      ],
-      "descriptionForTool": "Get one published strategy prompt\n\nGET /api/v1/data/strategy-prompts/{id}\n\n**Rate limit:** 60 requests per 60 seconds. This is the **default shared quota** — it is shared with every other endpoint that has no dedicated limit, so requests across those endpoints all draw from the same budget.\n\n---\n\nReturns the XML research prompt for one published strategy, for another AI to run as a hypothetical backtest template. It is not a live trading instruction and not investment advice. Take the id from the catalog. An unknown id, or a strategy that is not published, returns 404. Not user-scoped.\n\nToolset source tag: Data.\n\nOAuth scope alternatives (any one listed alternative): etoro-public:real:read OR etoro-public:demo:read OR etoro-public:market-data:read.\n\nRate limit: 60 requests per 60 seconds in the default shared pool.\n\nx-request-id is generated when omitted. Reuse the returned request ID when checking an ambiguous outcome; non-idempotent mutations are not automatically retried.",
-      "annotations": {
-        "title": "Get one published strategy prompt",
-        "readOnlyHint": true,
-        "destructiveHint": false,
-        "idempotentHint": true,
-        "openWorldHint": true
-      }
-    },
-    {
       "operationId": "getSubAccountUserTokens",
       "method": "GET",
       "path": "/api/v1/sub-accounts/etoro-trading/user-tokens",
@@ -36284,7 +33459,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "f3989e57-9143-4184-841d-9a1ac8e0f6ca"
+              "1b969288-d04e-437b-8178-6d1b5661011d"
             ],
             "format": "uuid",
             "type": "string"
@@ -36493,7 +33668,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "f3989e57-9143-4184-841d-9a1ac8e0f6ca"
+                  "1b969288-d04e-437b-8178-6d1b5661011d"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -36549,7 +33724,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "1d958a1b-aed6-4565-a8b6-0b54313a6fa7"
+              "6ff416ab-7ff4-4941-8df4-ce652c9ee10f"
             ],
             "format": "uuid",
             "type": "string"
@@ -36684,7 +33859,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "1d958a1b-aed6-4565-a8b6-0b54313a6fa7"
+                  "6ff416ab-7ff4-4941-8df4-ce652c9ee10f"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -36740,7 +33915,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "338148a5-b842-4c53-932d-f567e7a9730a"
+              "aea8c2bb-2ebf-4981-b17d-d4a716ee262d"
             ],
             "format": "uuid",
             "type": "string"
@@ -37163,7 +34338,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "338148a5-b842-4c53-932d-f567e7a9730a"
+                  "aea8c2bb-2ebf-4981-b17d-d4a716ee262d"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -37228,7 +34403,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "99f00371-84a1-44bb-8836-e38aae29cfaf"
+              "54a2912c-7262-4a24-9c37-7a4f4033902c"
             ],
             "format": "uuid",
             "type": "string"
@@ -37831,7 +35006,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "99f00371-84a1-44bb-8836-e38aae29cfaf"
+                  "54a2912c-7262-4a24-9c37-7a4f4033902c"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -37896,7 +35071,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "de450985-d0b5-471e-b6d2-1791e91599d9"
+              "38dabd78-1229-420c-9781-0802be2f447f"
             ],
             "format": "uuid",
             "type": "string"
@@ -38519,7 +35694,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "de450985-d0b5-471e-b6d2-1791e91599d9"
+                  "38dabd78-1229-420c-9781-0802be2f447f"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -38581,7 +35756,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "14201415-6e43-42ef-8a2b-40f016878c76"
+              "e4734989-5799-455d-a204-34bd4455a621"
             ],
             "format": "uuid",
             "type": "string"
@@ -39400,7 +36575,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "14201415-6e43-42ef-8a2b-40f016878c76"
+                  "e4734989-5799-455d-a204-34bd4455a621"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -39462,7 +36637,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "275f47a0-9062-4051-a258-6dbc779d43e8"
+              "1e73f4ba-06b7-47ca-9af1-1c6c4af7c443"
             ],
             "format": "uuid",
             "type": "string"
@@ -39627,7 +36802,7 @@ const catalog = {
                             "positions": {
                               "description": "Positions within this copy trading mirror",
                               "items": {
-                                "$ref": "#/$defs/TradingDemoApi_Position"
+                                "$ref": "#/$defs/TradingRealApi_Position"
                               },
                               "type": "array"
                             },
@@ -39753,7 +36928,7 @@ const catalog = {
                       "positions": {
                         "description": "List of currently open trading positions",
                         "items": {
-                          "$ref": "#/$defs/TradingDemoApi_Position"
+                          "$ref": "#/$defs/TradingRealApi_Position"
                         },
                         "type": "array"
                       },
@@ -39770,7 +36945,7 @@ const catalog = {
                 },
                 "type": "object"
               },
-              "TradingDemoApi_Position": {
+              "TradingRealApi_Position": {
                 "description": "Individual position details",
                 "properties": {
                   "CID": {
@@ -39987,7 +37162,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "275f47a0-9062-4051-a258-6dbc779d43e8"
+                  "1e73f4ba-06b7-47ca-9af1-1c6c4af7c443"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -40049,7 +37224,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "d4e709eb-d6f8-407d-a662-e3f146834080"
+              "e0b7b234-548e-4667-bff6-457a65fb1ca8"
             ],
             "format": "uuid",
             "type": "string"
@@ -40997,7 +38172,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "d4e709eb-d6f8-407d-a662-e3f146834080"
+                  "e0b7b234-548e-4667-bff6-457a65fb1ca8"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -41060,7 +38235,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "318769c0-5314-48f1-b20e-5dc5b82e11a6"
+              "4c02991c-1b64-4e67-9bd6-a3b63558a044"
             ],
             "format": "uuid",
             "type": "string"
@@ -41683,7 +38858,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "318769c0-5314-48f1-b20e-5dc5b82e11a6"
+                  "4c02991c-1b64-4e67-9bd6-a3b63558a044"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -41728,7 +38903,7 @@ const catalog = {
         "Trading - Real"
       ],
       "summary": "Get portfolio breakdown",
-      "description": "**Rate limit:** 60 requests per 60 seconds. This is a **shared quota** — the same budget is consumed by a group of related endpoints, so calling any of them reduces what is left for the others (you cannot call each at the full rate independently). Endpoints sharing this quota:\n- `GET /api/v1/trading/info/real/pnl`\n- `GET /api/v2/trading/info/instrument-breakdown`\n\n---\n\nReturns detailed portfolio information including active positions, pending orders, mirror trading details, and account balances. This endpoint provides a complete overview of the user's trading activity and current market exposure.",
+      "description": "**Rate limit:** 60 requests per 60 seconds. This is a **shared quota** — the same budget is consumed by a group of related endpoints, so calling any of them reduces what is left for the others (you cannot call each at the full rate independently). Endpoints sharing this quota:\n- `GET /api/v1/trading/info/real/pnl`\n- `GET /api/v2/trading/info/instrument-breakdown`\n\n---\n\nReturns detailed portfolio information including active positions, pending orders, mirror trading details, and account balances. This endpoint provides a complete overview of the user's trading activity and current market exposure.\n\nAlso available as `GET /api/v1/trading/info/real/portfolio` (the same operation, permissions and rate limit), matching the `/real/` and `/demo/` naming of the other trading routes.",
       "sourceDeprecated": false,
       "readOnlyExtension": false,
       "realMoneyExtension": false,
@@ -41745,7 +38920,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "1b02b03e-1d86-49b4-85f1-e142b493a417"
+              "8c25b921-ad5b-4e0a-b4a6-dd212829afc0"
             ],
             "format": "uuid",
             "type": "string"
@@ -41910,7 +39085,7 @@ const catalog = {
                             "positions": {
                               "description": "Positions within this copy trading mirror",
                               "items": {
-                                "$ref": "#/$defs/TradingDemoApi_Position"
+                                "$ref": "#/$defs/TradingRealApi_Position"
                               },
                               "type": "array"
                             },
@@ -42036,7 +39211,7 @@ const catalog = {
                       "positions": {
                         "description": "List of currently open trading positions",
                         "items": {
-                          "$ref": "#/$defs/TradingDemoApi_Position"
+                          "$ref": "#/$defs/TradingRealApi_Position"
                         },
                         "type": "array"
                       },
@@ -42053,7 +39228,7 @@ const catalog = {
                 },
                 "type": "object"
               },
-              "TradingDemoApi_Position": {
+              "TradingRealApi_Position": {
                 "description": "Individual position details",
                 "properties": {
                   "CID": {
@@ -42270,7 +39445,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "1b02b03e-1d86-49b4-85f1-e142b493a417"
+                  "8c25b921-ad5b-4e0a-b4a6-dd212829afc0"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -42298,7 +39473,7 @@ const catalog = {
           "etoro-public:trade.real:write"
         ]
       ],
-      "descriptionForTool": "Get portfolio breakdown\n\nGET /api/v1/trading/info/portfolio\n\n**Rate limit:** 60 requests per 60 seconds. This is a **shared quota** — the same budget is consumed by a group of related endpoints, so calling any of them reduces what is left for the others (you cannot call each at the full rate independently). Endpoints sharing this quota:\n- `GET /api/v1/trading/info/real/pnl`\n- `GET /api/v2/trading/info/instrument-breakdown`\n\n---\n\nReturns detailed portfolio information including active positions, pending orders, mirror trading details, and account balances. This endpoint provides a complete overview of the user's trading activity and current market exposure.\n\nToolset source tag: Trading - Real.\n\nOAuth scope alternatives (any one listed alternative): etoro-public:real:read OR etoro-public:real:write OR etoro-public:trade.real:read OR etoro-public:trade.real:write.\n\nRate limit: 60 requests per 60 seconds in a shared pool.\n\nx-request-id is generated when omitted. Reuse the returned request ID when checking an ambiguous outcome; non-idempotent mutations are not automatically retried.",
+      "descriptionForTool": "Get portfolio breakdown\n\nGET /api/v1/trading/info/portfolio\n\n**Rate limit:** 60 requests per 60 seconds. This is a **shared quota** — the same budget is consumed by a group of related endpoints, so calling any of them reduces what is left for the others (you cannot call each at the full rate independently). Endpoints sharing this quota:\n- `GET /api/v1/trading/info/real/pnl`\n- `GET /api/v2/trading/info/instrument-breakdown`\n\n---\n\nReturns detailed portfolio information including active positions, pending orders, mirror trading details, and account balances. This endpoint provides a complete overview of the user's trading activity and current market exposure.\n\nAlso available as `GET /api/v1/trading/info/real/portfolio` (the same operation, permissions and rate limit), matching the `/real/` and `/demo/` naming of the other trading routes.\n\nToolset source tag: Trading - Real.\n\nOAuth scope alternatives (any one listed alternative): etoro-public:real:read OR etoro-public:real:write OR etoro-public:trade.real:read OR etoro-public:trade.real:write.\n\nRate limit: 60 requests per 60 seconds in a shared pool.\n\nx-request-id is generated when omitted. Reuse the returned request ID when checking an ambiguous outcome; non-idempotent mutations are not automatically retried.",
       "annotations": {
         "title": "Get portfolio breakdown",
         "readOnlyHint": true,
@@ -42332,7 +39507,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "00661f18-5702-450e-a9d2-086ed16d90ef"
+              "67f32a55-86b8-481b-a139-6c7d3e6c0e12"
             ],
             "format": "uuid",
             "type": "string"
@@ -43280,7 +40455,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "00661f18-5702-450e-a9d2-086ed16d90ef"
+                  "67f32a55-86b8-481b-a139-6c7d3e6c0e12"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -43343,7 +40518,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "8188b506-354a-4ddc-b5b1-5543ae70ec9e"
+              "e53923c6-e05f-4fae-8066-b092182029be"
             ],
             "format": "uuid",
             "type": "string"
@@ -43766,7 +40941,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "8188b506-354a-4ddc-b5b1-5543ae70ec9e"
+                  "e53923c6-e05f-4fae-8066-b092182029be"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -43831,7 +41006,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "5a30bbbe-4b9a-4c88-977d-fb1aff5f2fb4"
+              "794197f1-82ef-48a0-913e-0e0ac53f451c"
             ],
             "format": "uuid",
             "type": "string"
@@ -44434,7 +41609,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "5a30bbbe-4b9a-4c88-977d-fb1aff5f2fb4"
+                  "794197f1-82ef-48a0-913e-0e0ac53f451c"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -44499,7 +41674,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "7f4d745c-b89e-4ecb-bcc2-469ceeb024db"
+              "711a78ee-fb3d-4c1f-902b-edc306b97484"
             ],
             "format": "uuid",
             "type": "string"
@@ -45318,7 +42493,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "7f4d745c-b89e-4ecb-bcc2-469ceeb024db"
+                  "711a78ee-fb3d-4c1f-902b-edc306b97484"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -45363,7 +42538,7 @@ const catalog = {
         "Trading - Demo"
       ],
       "summary": "List trading history",
-      "description": "**Rate limit:** 60 requests per 60 seconds. This is the **default shared quota** — it is shared with every other endpoint that has no dedicated limit, so requests across those endpoints all draw from the same budget.\n\n---\n\nReturns closed trades for the authenticated account from `minDate` through the present. Keep each request's lookback to less than 1 year (maximum 1 year minus 1 day). For longer history, split the range into successive windows of at most that length (advance `minDate` per batch) and use `page` / `pageSize` within each window.",
+      "description": "**Rate limit:** 60 requests per 60 seconds. This is the **default shared quota** — it is shared with every other endpoint that has no dedicated limit, so requests across those endpoints all draw from the same budget.\n\n---\n\nReturns closed trades for the authenticated account from `minDate` through the present. Keep each request's lookback to less than 1 year (maximum 1 year minus 1 day). For longer history, split the range into successive windows of at most that length (advance `minDate` per batch) and use `page` / `pageSize` within each window.\n\nAlso available as `GET /api/v1/trading/info/demo/trade/history` (the same operation, permissions and rate limit), matching the `/real/` and `/demo/` naming of the other trading routes.",
       "sourceDeprecated": false,
       "readOnlyExtension": false,
       "realMoneyExtension": false,
@@ -45380,7 +42555,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "93952fa6-f1a5-4953-af73-338e15b79aae"
+              "48d6dd68-9dc6-4495-8280-4913d1ec901e"
             ],
             "format": "uuid",
             "type": "string"
@@ -45619,7 +42794,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "93952fa6-f1a5-4953-af73-338e15b79aae"
+                  "48d6dd68-9dc6-4495-8280-4913d1ec901e"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -45650,7 +42825,7 @@ const catalog = {
           "etoro-public:trade.demo:write"
         ]
       ],
-      "descriptionForTool": "List trading history\n\nGET /api/v1/trading/info/trade/demo/history\n\n**Rate limit:** 60 requests per 60 seconds. This is the **default shared quota** — it is shared with every other endpoint that has no dedicated limit, so requests across those endpoints all draw from the same budget.\n\n---\n\nReturns closed trades for the authenticated account from `minDate` through the present. Keep each request's lookback to less than 1 year (maximum 1 year minus 1 day). For longer history, split the range into successive windows of at most that length (advance `minDate` per batch) and use `page` / `pageSize` within each window.\n\nToolset source tag: Trading - Demo.\n\nOAuth scope alternatives (any one listed alternative): etoro-public:demo:read OR etoro-public:demo:write OR etoro-public:trade.demo:read OR etoro-public:trade.demo:write.\n\nRate limit: 60 requests per 60 seconds in the default shared pool.\n\nx-request-id is generated when omitted. Reuse the returned request ID when checking an ambiguous outcome; non-idempotent mutations are not automatically retried.",
+      "descriptionForTool": "List trading history\n\nGET /api/v1/trading/info/trade/demo/history\n\n**Rate limit:** 60 requests per 60 seconds. This is the **default shared quota** — it is shared with every other endpoint that has no dedicated limit, so requests across those endpoints all draw from the same budget.\n\n---\n\nReturns closed trades for the authenticated account from `minDate` through the present. Keep each request's lookback to less than 1 year (maximum 1 year minus 1 day). For longer history, split the range into successive windows of at most that length (advance `minDate` per batch) and use `page` / `pageSize` within each window.\n\nAlso available as `GET /api/v1/trading/info/demo/trade/history` (the same operation, permissions and rate limit), matching the `/real/` and `/demo/` naming of the other trading routes.\n\nToolset source tag: Trading - Demo.\n\nOAuth scope alternatives (any one listed alternative): etoro-public:demo:read OR etoro-public:demo:write OR etoro-public:trade.demo:read OR etoro-public:trade.demo:write.\n\nRate limit: 60 requests per 60 seconds in the default shared pool.\n\nx-request-id is generated when omitted. Reuse the returned request ID when checking an ambiguous outcome; non-idempotent mutations are not automatically retried.",
       "annotations": {
         "title": "List trading history",
         "readOnlyHint": true,
@@ -45667,7 +42842,7 @@ const catalog = {
         "Trading - Real"
       ],
       "summary": "List trading history",
-      "description": "**Rate limit:** 60 requests per 60 seconds. This is the **default shared quota** — it is shared with every other endpoint that has no dedicated limit, so requests across those endpoints all draw from the same budget.\n\n---\n\nReturns closed trades for the authenticated account from `minDate` through the present. Keep each request's lookback to less than 1 year (maximum 1 year minus 1 day). For longer history, split the range into successive windows of at most that length (advance `minDate` per batch) and use `page` / `pageSize` within each window.",
+      "description": "**Rate limit:** 60 requests per 60 seconds. This is the **default shared quota** — it is shared with every other endpoint that has no dedicated limit, so requests across those endpoints all draw from the same budget.\n\n---\n\nReturns closed trades for the authenticated account from `minDate` through the present. Keep each request's lookback to less than 1 year (maximum 1 year minus 1 day). For longer history, split the range into successive windows of at most that length (advance `minDate` per batch) and use `page` / `pageSize` within each window.\n\nAlso available as `GET /api/v1/trading/info/real/trade/history` (the same operation, permissions and rate limit), matching the `/real/` and `/demo/` naming of the other trading routes.",
       "sourceDeprecated": false,
       "readOnlyExtension": false,
       "realMoneyExtension": false,
@@ -45684,7 +42859,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "fe937d56-101a-4cfe-9b39-727ea3fe6664"
+              "4885153a-b1bf-437e-9ca9-8362f280a01f"
             ],
             "format": "uuid",
             "type": "string"
@@ -45923,7 +43098,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "fe937d56-101a-4cfe-9b39-727ea3fe6664"
+                  "4885153a-b1bf-437e-9ca9-8362f280a01f"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -45954,7 +43129,7 @@ const catalog = {
           "etoro-public:trade.real:write"
         ]
       ],
-      "descriptionForTool": "List trading history\n\nGET /api/v1/trading/info/trade/history\n\n**Rate limit:** 60 requests per 60 seconds. This is the **default shared quota** — it is shared with every other endpoint that has no dedicated limit, so requests across those endpoints all draw from the same budget.\n\n---\n\nReturns closed trades for the authenticated account from `minDate` through the present. Keep each request's lookback to less than 1 year (maximum 1 year minus 1 day). For longer history, split the range into successive windows of at most that length (advance `minDate` per batch) and use `page` / `pageSize` within each window.\n\nToolset source tag: Trading - Real.\n\nOAuth scope alternatives (any one listed alternative): etoro-public:real:read OR etoro-public:real:write OR etoro-public:trade.real:read OR etoro-public:trade.real:write.\n\nRate limit: 60 requests per 60 seconds in the default shared pool.\n\nx-request-id is generated when omitted. Reuse the returned request ID when checking an ambiguous outcome; non-idempotent mutations are not automatically retried.",
+      "descriptionForTool": "List trading history\n\nGET /api/v1/trading/info/trade/history\n\n**Rate limit:** 60 requests per 60 seconds. This is the **default shared quota** — it is shared with every other endpoint that has no dedicated limit, so requests across those endpoints all draw from the same budget.\n\n---\n\nReturns closed trades for the authenticated account from `minDate` through the present. Keep each request's lookback to less than 1 year (maximum 1 year minus 1 day). For longer history, split the range into successive windows of at most that length (advance `minDate` per batch) and use `page` / `pageSize` within each window.\n\nAlso available as `GET /api/v1/trading/info/real/trade/history` (the same operation, permissions and rate limit), matching the `/real/` and `/demo/` naming of the other trading routes.\n\nToolset source tag: Trading - Real.\n\nOAuth scope alternatives (any one listed alternative): etoro-public:real:read OR etoro-public:real:write OR etoro-public:trade.real:read OR etoro-public:trade.real:write.\n\nRate limit: 60 requests per 60 seconds in the default shared pool.\n\nx-request-id is generated when omitted. Reuse the returned request ID when checking an ambiguous outcome; non-idempotent mutations are not automatically retried.",
       "annotations": {
         "title": "List trading history",
         "readOnlyHint": true,
@@ -45988,7 +43163,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "cfc3c7a3-cb46-4175-ba6d-cbecf8d639b5"
+              "aa1e0382-4ae9-4ead-84cd-753d6bd68497"
             ],
             "format": "uuid",
             "type": "string"
@@ -46235,7 +43410,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "cfc3c7a3-cb46-4175-ba6d-cbecf8d639b5"
+                  "aa1e0382-4ae9-4ead-84cd-753d6bd68497"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -46302,7 +43477,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "2bfa8616-d107-496b-9715-e6a81cb419de"
+              "0019ad97-a168-46a6-899f-0138c5a8c0c2"
             ],
             "format": "uuid",
             "type": "string"
@@ -46557,7 +43732,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "2bfa8616-d107-496b-9715-e6a81cb419de"
+                  "0019ad97-a168-46a6-899f-0138c5a8c0c2"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -46613,7 +43788,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "494626ae-7f47-4ef3-be04-22d4ae2d6238"
+              "2014a157-17fd-479b-83f2-e3755e508ff3"
             ],
             "format": "uuid",
             "type": "string"
@@ -46732,7 +43907,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "494626ae-7f47-4ef3-be04-22d4ae2d6238"
+                  "2014a157-17fd-479b-83f2-e3755e508ff3"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -46785,7 +43960,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "05f8fbad-25fc-4760-8d7c-0b16d772e2fb"
+              "f4bce0d8-9637-460c-a4f6-b112a0754dc0"
             ],
             "format": "uuid",
             "type": "string"
@@ -46902,7 +44077,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "05f8fbad-25fc-4760-8d7c-0b16d772e2fb"
+                  "f4bce0d8-9637-460c-a4f6-b112a0754dc0"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -46955,7 +44130,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "ee879f2a-1aff-45cd-9e11-5ae31af54239"
+              "12f35d13-9ceb-43d2-861d-7f7f9f9bb7dc"
             ],
             "format": "uuid",
             "type": "string"
@@ -47060,7 +44235,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "ee879f2a-1aff-45cd-9e11-5ae31af54239"
+                  "12f35d13-9ceb-43d2-861d-7f7f9f9bb7dc"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -47113,7 +44288,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "4cb4dd38-98b9-41f8-837f-6b001d211313"
+              "bad1f812-c688-4bc1-80c1-66e2d5141837"
             ],
             "format": "uuid",
             "type": "string"
@@ -47660,7 +44835,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "4cb4dd38-98b9-41f8-837f-6b001d211313"
+                  "bad1f812-c688-4bc1-80c1-66e2d5141837"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -47711,7 +44886,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "884fd475-dda4-4d30-a239-acd51db9c7a4"
+              "3eb68b2f-5747-42bc-a4b4-ae3fe747483e"
             ],
             "format": "uuid",
             "type": "string"
@@ -47915,7 +45090,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "884fd475-dda4-4d30-a239-acd51db9c7a4"
+                  "3eb68b2f-5747-42bc-a4b4-ae3fe747483e"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -47984,7 +45159,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "141ff8b0-0a43-4de8-a7be-4713d966f52d"
+              "0d08f8fe-70f1-45c6-ae0c-86c4fc8ab053"
             ],
             "format": "uuid",
             "type": "string"
@@ -48113,7 +45288,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "141ff8b0-0a43-4de8-a7be-4713d966f52d"
+                  "0d08f8fe-70f1-45c6-ae0c-86c4fc8ab053"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -48181,7 +45356,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "e7a5fb18-8ea4-45e4-8929-b7479bd02547"
+              "690971a5-2ac2-403b-a016-85328903185b"
             ],
             "format": "uuid",
             "type": "string"
@@ -48488,7 +45663,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "e7a5fb18-8ea4-45e4-8929-b7479bd02547"
+                  "690971a5-2ac2-403b-a016-85328903185b"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -48556,7 +45731,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "4d79af10-cebb-4e1a-8c1a-cd24cf03c5fb"
+              "da100d13-6ef7-45a8-8618-a4d850ce9512"
             ],
             "format": "uuid",
             "type": "string"
@@ -48888,7 +46063,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "4d79af10-cebb-4e1a-8c1a-cd24cf03c5fb"
+                  "da100d13-6ef7-45a8-8618-a4d850ce9512"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -48957,7 +46132,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "a7b567ed-a29f-468e-9706-c7fd3ef4021b"
+              "ea1fda9d-435f-4980-91df-40773af0a33f"
             ],
             "format": "uuid",
             "type": "string"
@@ -48987,48 +46162,6 @@ const catalog = {
               "OneYearAgo"
             ],
             "type": "string"
-          }
-        },
-        {
-          "name": "isTestAccount",
-          "in": "query",
-          "required": false,
-          "deprecated": false,
-          "description": "When set to true, filters results to include only test/demo accounts. When false, shows only live accounts. Optional filter.",
-          "style": "form",
-          "explode": true,
-          "allowReserved": false,
-          "allowEmptyValue": false,
-          "schema": {
-            "type": "boolean"
-          }
-        },
-        {
-          "name": "optIn",
-          "in": "query",
-          "required": false,
-          "deprecated": false,
-          "description": "Filter for users who have explicitly opted in to specific features or programs. Used for compliance and feature-specific filtering.",
-          "style": "form",
-          "explode": true,
-          "allowReserved": false,
-          "allowEmptyValue": false,
-          "schema": {
-            "type": "boolean"
-          }
-        },
-        {
-          "name": "blocked",
-          "in": "query",
-          "required": false,
-          "deprecated": false,
-          "description": "When true, includes only blocked accounts in the results. Used for compliance and risk management purposes.",
-          "style": "form",
-          "explode": true,
-          "allowReserved": false,
-          "allowEmptyValue": false,
-          "schema": {
-            "type": "boolean"
           }
         },
         {
@@ -49087,7 +46220,7 @@ const catalog = {
           "in": "query",
           "required": false,
           "deprecated": false,
-          "description": "Filter for popular investors.",
+          "description": "Set to true to return only Popular Investors, false to leave them out.",
           "style": "form",
           "explode": true,
           "allowReserved": false,
@@ -49265,6 +46398,145 @@ const catalog = {
             ],
             "type": "integer"
           }
+        },
+        {
+          "name": "gainMin",
+          "in": "query",
+          "required": false,
+          "deprecated": false,
+          "description": "Minimum gain (%) in the requested period.",
+          "style": "form",
+          "explode": true,
+          "allowReserved": false,
+          "allowEmptyValue": false,
+          "schema": {
+            "examples": [
+              10
+            ],
+            "format": "float",
+            "type": "number"
+          }
+        },
+        {
+          "name": "riskScoreMin",
+          "in": "query",
+          "required": false,
+          "deprecated": false,
+          "description": "Minimum current risk score (1-10).",
+          "style": "form",
+          "explode": true,
+          "allowReserved": false,
+          "allowEmptyValue": false,
+          "schema": {
+            "examples": [
+              1
+            ],
+            "type": "integer"
+          }
+        },
+        {
+          "name": "riskScoreMax",
+          "in": "query",
+          "required": false,
+          "deprecated": false,
+          "description": "Maximum current risk score (1-10).",
+          "style": "form",
+          "explode": true,
+          "allowReserved": false,
+          "allowEmptyValue": false,
+          "schema": {
+            "examples": [
+              5
+            ],
+            "type": "integer"
+          }
+        },
+        {
+          "name": "copiersMin",
+          "in": "query",
+          "required": false,
+          "deprecated": false,
+          "description": "Minimum current number of copiers.",
+          "style": "form",
+          "explode": true,
+          "allowReserved": false,
+          "allowEmptyValue": false,
+          "schema": {
+            "examples": [
+              100
+            ],
+            "type": "integer"
+          }
+        },
+        {
+          "name": "copiersMax",
+          "in": "query",
+          "required": false,
+          "deprecated": false,
+          "description": "Maximum current number of copiers.",
+          "style": "form",
+          "explode": true,
+          "allowReserved": false,
+          "allowEmptyValue": false,
+          "schema": {
+            "examples": [
+              10000
+            ],
+            "type": "integer"
+          }
+        },
+        {
+          "name": "winRatioMin",
+          "in": "query",
+          "required": false,
+          "deprecated": false,
+          "description": "Minimum percentage of winning closed trades in the requested period.",
+          "style": "form",
+          "explode": true,
+          "allowReserved": false,
+          "allowEmptyValue": false,
+          "schema": {
+            "examples": [
+              50
+            ],
+            "format": "float",
+            "type": "number"
+          }
+        },
+        {
+          "name": "profitableMonthsPctMin",
+          "in": "query",
+          "required": false,
+          "deprecated": false,
+          "description": "Minimum percentage of profitable months in the requested period.",
+          "style": "form",
+          "explode": true,
+          "allowReserved": false,
+          "allowEmptyValue": false,
+          "schema": {
+            "examples": [
+              60
+            ],
+            "format": "float",
+            "type": "number"
+          }
+        },
+        {
+          "name": "tradesMin",
+          "in": "query",
+          "required": false,
+          "deprecated": false,
+          "description": "Minimum number of trades in the requested period.",
+          "style": "form",
+          "explode": true,
+          "allowReserved": false,
+          "allowEmptyValue": false,
+          "schema": {
+            "examples": [
+              10
+            ],
+            "type": "integer"
+          }
         }
       ],
       "requestBody": null,
@@ -49278,9 +46550,6 @@ const catalog = {
               "items": {
                 "items": {
                   "properties": {
-                    "activeWeeks": {
-                      "type": "integer"
-                    },
                     "activeWeeksPct": {
                       "format": "float",
                       "type": "number"
@@ -49297,21 +46566,12 @@ const catalog = {
                         "null"
                       ]
                     },
-                    "aumTierV2": {
-                      "type": "integer"
-                    },
                     "avgPosSize": {
                       "format": "float",
                       "type": "number"
                     },
                     "baseLineCopiers": {
                       "type": "integer"
-                    },
-                    "blocked": {
-                      "type": "boolean"
-                    },
-                    "bonusOnly": {
-                      "type": "boolean"
                     },
                     "copiedTrades": {
                       "type": "integer"
@@ -49323,9 +46583,6 @@ const catalog = {
                       "format": "float",
                       "type": "number"
                     },
-                    "copyBlock": {
-                      "type": "boolean"
-                    },
                     "copyInvestmentPct": {
                       "format": "float",
                       "type": "number"
@@ -49334,14 +46591,8 @@ const catalog = {
                       "format": "float",
                       "type": "number"
                     },
-                    "country": {
-                      "type": "string"
-                    },
                     "countryId": {
                       "description": "The registered country ID of the user",
-                      "type": "integer"
-                    },
-                    "customerId": {
                       "type": "integer"
                     },
                     "dailyDd": {
@@ -49349,13 +46600,6 @@ const catalog = {
                       "type": "number"
                     },
                     "dailyGain": {
-                      "format": "float",
-                      "type": "number"
-                    },
-                    "displayFullName": {
-                      "type": "boolean"
-                    },
-                    "exposure": {
                       "format": "float",
                       "type": "number"
                     },
@@ -49384,9 +46628,6 @@ const catalog = {
                       "format": "float",
                       "type": "number"
                     },
-                    "isBronze": {
-                      "type": "boolean"
-                    },
                     "isFund": {
                       "type": "boolean"
                     },
@@ -49394,19 +46635,9 @@ const catalog = {
                       "description": "Indicates if the user is a popular investor",
                       "type": "boolean"
                     },
-                    "isSocialConnected": {
-                      "type": "boolean"
-                    },
-                    "isTestAccount": {
-                      "type": "boolean"
-                    },
                     "lastActivity": {
                       "description": "Number of days from the last trading activity till the end of the interval",
                       "type": "integer"
-                    },
-                    "longPosPct": {
-                      "format": "float",
-                      "type": "number"
                     },
                     "lowLeveragePct": {
                       "format": "float",
@@ -49422,24 +46653,9 @@ const catalog = {
                       "format": "float",
                       "type": "number"
                     },
-                    "optimalCopyPosSize": {
-                      "format": "float",
-                      "type": "number"
-                    },
                     "peakToValley": {
                       "format": "float",
                       "type": "number"
-                    },
-                    "peakToValleyEnd": {
-                      "format": "date-time",
-                      "type": "string"
-                    },
-                    "peakToValleyStart": {
-                      "format": "date-time",
-                      "type": "string"
-                    },
-                    "popularInvestor": {
-                      "type": "boolean"
                     },
                     "profitableMonthsPct": {
                       "format": "float",
@@ -49452,18 +46668,9 @@ const catalog = {
                     "riskScore": {
                       "type": "integer"
                     },
-                    "tags": {
-                      "items": {
-                        "type": "integer"
-                      },
-                      "type": "array"
-                    },
                     "thisWeekGain": {
                       "format": "float",
                       "type": "number"
-                    },
-                    "topTradedAssetClassId": {
-                      "type": "integer"
                     },
                     "topTradedAssetId": {
                       "description": "Top traded asset class ID in this interval",
@@ -49472,25 +46679,11 @@ const catalog = {
                     "topTradedInstrumentId": {
                       "type": "integer"
                     },
-                    "topTradedInstrumentPct": {
-                      "format": "float",
-                      "type": "number"
-                    },
-                    "totalTradedInstruments": {
-                      "type": "integer"
-                    },
                     "trades": {
                       "type": "integer"
                     },
                     "userName": {
                       "type": "string"
-                    },
-                    "velocity": {
-                      "format": "float",
-                      "type": "number"
-                    },
-                    "verified": {
-                      "type": "boolean"
                     },
                     "virtualCopiers": {
                       "type": "integer"
@@ -49590,15 +46783,6 @@ const catalog = {
                 ],
                 "type": "string"
               },
-              "isTestAccount": {
-                "type": "boolean"
-              },
-              "optIn": {
-                "type": "boolean"
-              },
-              "blocked": {
-                "type": "boolean"
-              },
               "page": {
                 "examples": [
                   1
@@ -49679,6 +46863,57 @@ const catalog = {
                   100
                 ],
                 "type": "integer"
+              },
+              "gainMin": {
+                "examples": [
+                  10
+                ],
+                "format": "float",
+                "type": "number"
+              },
+              "riskScoreMin": {
+                "examples": [
+                  1
+                ],
+                "type": "integer"
+              },
+              "riskScoreMax": {
+                "examples": [
+                  5
+                ],
+                "type": "integer"
+              },
+              "copiersMin": {
+                "examples": [
+                  100
+                ],
+                "type": "integer"
+              },
+              "copiersMax": {
+                "examples": [
+                  10000
+                ],
+                "type": "integer"
+              },
+              "winRatioMin": {
+                "examples": [
+                  50
+                ],
+                "format": "float",
+                "type": "number"
+              },
+              "profitableMonthsPctMin": {
+                "examples": [
+                  60
+                ],
+                "format": "float",
+                "type": "number"
+              },
+              "tradesMin": {
+                "examples": [
+                  10
+                ],
+                "type": "integer"
               }
             },
             "required": [
@@ -49691,7 +46926,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "a7b567ed-a29f-468e-9706-c7fd3ef4021b"
+                  "ea1fda9d-435f-4980-91df-40773af0a33f"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -49759,7 +46994,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "8696c018-c348-43a7-83e3-f3bb5d0ab22f"
+              "17f5ac1a-3509-4f16-bc6c-60f7cc907353"
             ],
             "format": "uuid",
             "type": "string"
@@ -50239,7 +47474,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "8696c018-c348-43a7-83e3-f3bb5d0ab22f"
+                  "17f5ac1a-3509-4f16-bc6c-60f7cc907353"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -50307,7 +47542,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "d8d652bb-160f-4d15-8c5d-e057bf765b36"
+              "1afdbb7a-e1eb-4e62-af98-6cc8e8a3872e"
             ],
             "format": "uuid",
             "type": "string"
@@ -50780,7 +48015,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "d8d652bb-160f-4d15-8c5d-e057bf765b36"
+                  "1afdbb7a-e1eb-4e62-af98-6cc8e8a3872e"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -50851,7 +48086,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "b8dd8b84-90a3-4419-b872-5311260ad821"
+              "ef9774f9-b82f-4aae-b771-8078c9428e91"
             ],
             "format": "uuid",
             "type": "string"
@@ -51095,7 +48330,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "b8dd8b84-90a3-4419-b872-5311260ad821"
+                  "ef9774f9-b82f-4aae-b771-8078c9428e91"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -51163,7 +48398,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "d0701b3a-0501-4279-aacc-c647a90093c0"
+              "51587b67-5c05-41c2-adae-d12147932cd8"
             ],
             "format": "uuid",
             "type": "string"
@@ -51611,7 +48846,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "d0701b3a-0501-4279-aacc-c647a90093c0"
+                  "51587b67-5c05-41c2-adae-d12147932cd8"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -51682,7 +48917,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "5660c804-56c1-4921-8a34-ce78d66f93f8"
+              "3a59afe5-ec85-4c50-85a8-e1f92e627720"
             ],
             "format": "uuid",
             "type": "string"
@@ -52082,7 +49317,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "5660c804-56c1-4921-8a34-ce78d66f93f8"
+                  "3a59afe5-ec85-4c50-85a8-e1f92e627720"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -52153,7 +49388,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "a4328c1a-9778-4a6a-b152-55ccedb4294a"
+              "54f1e504-e2ff-47c3-a160-78f44442f3c0"
             ],
             "format": "uuid",
             "type": "string"
@@ -53581,7 +50816,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "a4328c1a-9778-4a6a-b152-55ccedb4294a"
+                  "54f1e504-e2ff-47c3-a160-78f44442f3c0"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -53741,7 +50976,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "4766189f-d442-4304-a103-4ad539fe6b1b"
+              "be598bfd-c0fe-470e-9044-0b0cc6316067"
             ],
             "format": "uuid",
             "type": "string"
@@ -54237,7 +51472,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "4766189f-d442-4304-a103-4ad539fe6b1b"
+                  "be598bfd-c0fe-470e-9044-0b0cc6316067"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -54293,7 +51528,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "ed015362-aaf5-4fb9-a35c-7e4e67a55cbb"
+              "c7bc248c-bef8-4c0a-afce-32cc7cb6740c"
             ],
             "format": "uuid",
             "type": "string"
@@ -54411,7 +51646,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "ed015362-aaf5-4fb9-a35c-7e4e67a55cbb"
+                  "c7bc248c-bef8-4c0a-afce-32cc7cb6740c"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -54462,7 +51697,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "1ae043a5-73b9-492a-bf9a-256b8c1df7e0"
+              "6f54107d-0da9-46f7-ad0a-da648534a715"
             ],
             "format": "uuid",
             "type": "string"
@@ -54672,7 +51907,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "1ae043a5-73b9-492a-bf9a-256b8c1df7e0"
+                  "6f54107d-0da9-46f7-ad0a-da648534a715"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -54692,214 +51927,6 @@ const catalog = {
       "descriptionForTool": "List all ranking tags\n\nGET /api/v2/portfolios/rankings/tags\n\n**Rate limit:** 60 requests per 60 seconds. This is the **default shared quota** — it is shared with every other endpoint that has no dedicated limit, so requests across those endpoints all draw from the same budget.\n\n---\n\nReturns the full catalog of ranking tags (industries and sectors) with resolved names. Optionally filter to a single dimension via the `type` query parameter. No pagination.\n\nToolset source tag: Rankings.\n\nOAuth scope alternatives (any one listed alternative): unscoped OAuth alternative.\n\nRate limit: 60 requests per 60 seconds in the default shared pool.\n\nx-request-id is generated when omitted. Reuse the returned request ID when checking an ambiguous outcome; non-idempotent mutations are not automatically retried.",
       "annotations": {
         "title": "List all ranking tags",
-        "readOnlyHint": true,
-        "destructiveHint": false,
-        "idempotentHint": true,
-        "openWorldHint": true
-      }
-    },
-    {
-      "operationId": "listStrategyPrompts",
-      "method": "GET",
-      "path": "/api/v1/data/strategy-prompts",
-      "tags": [
-        "Data"
-      ],
-      "summary": "List published strategy prompts",
-      "description": "**Rate limit:** 60 requests per 60 seconds. This is the **default shared quota** — it is shared with every other endpoint that has no dedicated limit, so requests across those endpoints all draw from the same budget.\n\n---\n\nReturns every strategy prompt approved for publication, as an integer id and a one-line description, ordered by id. Call this first, then fetch one id to get the XML prompt another AI should run. Draft and in-review strategies are omitted. An empty results array means nothing is published yet, not an error. These are hypothetical research templates, not live trading instructions or investment advice. Not user-scoped: the same catalog for every caller.",
-      "sourceDeprecated": false,
-      "readOnlyExtension": false,
-      "realMoneyExtension": false,
-      "parameters": [
-        {
-          "name": "x-request-id",
-          "in": "header",
-          "required": true,
-          "deprecated": false,
-          "description": "A unique request identifier.",
-          "style": "simple",
-          "explode": false,
-          "allowReserved": false,
-          "allowEmptyValue": false,
-          "schema": {
-            "examples": [
-              "91dc694a-a0fb-4267-9f5c-3de83bd05360"
-            ],
-            "format": "uuid",
-            "type": "string"
-          }
-        }
-      ],
-      "requestBody": null,
-      "responses": [
-        {
-          "status": "200",
-          "description": "The full published catalog. Empty when nothing is published.",
-          "mediaType": "application/json",
-          "schema": {
-            "$ref": "#/$defs/StrategyPromptCatalog",
-            "$defs": {
-              "StrategyPromptCatalog": {
-                "description": "Every published strategy prompt. This is the full catalog, not a page.",
-                "properties": {
-                  "results": {
-                    "description": "Published prompts, ordered by id. Empty when nothing is published.",
-                    "items": {
-                      "$ref": "#/$defs/StrategyPromptSummary"
-                    },
-                    "type": "array"
-                  }
-                },
-                "required": [
-                  "results"
-                ],
-                "type": "object"
-              },
-              "StrategyPromptSummary": {
-                "description": "One published strategy prompt, enough to choose which prompt to fetch.",
-                "properties": {
-                  "id": {
-                    "description": "Stable public id.",
-                    "examples": [
-                      1
-                    ],
-                    "format": "int32",
-                    "type": "integer"
-                  },
-                  "shortDescription": {
-                    "description": "One-line name of the strategy.",
-                    "examples": [
-                      "Time-Series Momentum (TSMOM 12/1)"
-                    ],
-                    "type": "string"
-                  }
-                },
-                "required": [
-                  "id",
-                  "shortDescription"
-                ],
-                "type": "object"
-              }
-            }
-          }
-        },
-        {
-          "status": "429",
-          "description": "Too Many Requests — the shared rate limit (60 requests / 60s) was exceeded.",
-          "mediaType": null,
-          "schema": null
-        },
-        {
-          "status": "503",
-          "description": "The serving dependency is temporarily unavailable. The upstream already retried before returning this. Safe to retry.",
-          "mediaType": "application/json",
-          "schema": {
-            "$ref": "#/$defs/DataApiError",
-            "$defs": {
-              "DataApiError": {
-                "description": "Error envelope returned by the data platform upstream. Response metadata is not in the body: the correlation id, the request id and the timestamp are returned as the `X-Correlation-Id`, `X-Request-Id` and `X-Timestamp` response headers. Quote `X-Correlation-Id` to eToro support to find the request in logs.",
-                "properties": {
-                  "error": {
-                    "properties": {
-                      "code": {
-                        "description": "Stable machine-readable error code, UPPER_SNAKE_CASE.",
-                        "type": "string"
-                      },
-                      "message": {
-                        "description": "Human-readable description. Not intended for display to end users.",
-                        "type": "string"
-                      }
-                    },
-                    "required": [
-                      "code",
-                      "message"
-                    ],
-                    "type": "object"
-                  },
-                  "success": {
-                    "description": "Always false on an error response.",
-                    "examples": [
-                      false
-                    ],
-                    "type": "boolean"
-                  }
-                },
-                "required": [
-                  "success",
-                  "error"
-                ],
-                "type": "object"
-              }
-            }
-          }
-        }
-      ],
-      "security": [
-        {
-          "apiKeyAuth": [],
-          "userKeyAuth": []
-        },
-        {
-          "oauth2": [
-            "etoro-public:real:read"
-          ]
-        },
-        {
-          "oauth2": [
-            "etoro-public:demo:read"
-          ]
-        },
-        {
-          "oauth2": [
-            "etoro-public:market-data:read"
-          ]
-        }
-      ],
-      "rateLimit": {
-        "limit": 60,
-        "window": 60,
-        "shared": true,
-        "defaultPool": true,
-        "sharedWith": []
-      },
-      "inputSchema": {
-        "type": "object",
-        "additionalProperties": false,
-        "properties": {
-          "headers": {
-            "type": "object",
-            "additionalProperties": false,
-            "properties": {
-              "x-request-id": {
-                "examples": [
-                  "91dc694a-a0fb-4267-9f5c-3de83bd05360"
-                ],
-                "format": "uuid",
-                "type": "string"
-              }
-            }
-          }
-        }
-      },
-      "toolsetId": "data",
-      "deprecated": false,
-      "replacementOperationId": null,
-      "readOnly": true,
-      "realMoneyMutation": false,
-      "oauthScopeAlternatives": [
-        [
-          "etoro-public:real:read"
-        ],
-        [
-          "etoro-public:demo:read"
-        ],
-        [
-          "etoro-public:market-data:read"
-        ]
-      ],
-      "descriptionForTool": "List published strategy prompts\n\nGET /api/v1/data/strategy-prompts\n\n**Rate limit:** 60 requests per 60 seconds. This is the **default shared quota** — it is shared with every other endpoint that has no dedicated limit, so requests across those endpoints all draw from the same budget.\n\n---\n\nReturns every strategy prompt approved for publication, as an integer id and a one-line description, ordered by id. Call this first, then fetch one id to get the XML prompt another AI should run. Draft and in-review strategies are omitted. An empty results array means nothing is published yet, not an error. These are hypothetical research templates, not live trading instructions or investment advice. Not user-scoped: the same catalog for every caller.\n\nToolset source tag: Data.\n\nOAuth scope alternatives (any one listed alternative): etoro-public:real:read OR etoro-public:demo:read OR etoro-public:market-data:read.\n\nRate limit: 60 requests per 60 seconds in the default shared pool.\n\nx-request-id is generated when omitted. Reuse the returned request ID when checking an ambiguous outcome; non-idempotent mutations are not automatically retried.",
-      "annotations": {
-        "title": "List published strategy prompts",
         "readOnlyHint": true,
         "destructiveHint": false,
         "idempotentHint": true,
@@ -54931,7 +51958,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "88bd291e-20ea-4d4b-9b2b-504dd7c57dc3"
+              "966567c9-9a53-4544-a716-222cd754106f"
             ],
             "format": "uuid",
             "type": "string"
@@ -55184,7 +52211,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "88bd291e-20ea-4d4b-9b2b-504dd7c57dc3"
+                  "966567c9-9a53-4544-a716-222cd754106f"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -55240,7 +52267,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "93047c49-25a4-47f4-ac82-f22e6b5fe067"
+              "9253cd76-c65e-47e0-b54a-83ffbe918a96"
             ],
             "format": "uuid",
             "type": "string"
@@ -55302,7 +52329,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "93047c49-25a4-47f4-ac82-f22e6b5fe067"
+                  "9253cd76-c65e-47e0-b54a-83ffbe918a96"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -55355,7 +52382,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "0392358b-d646-4d3c-8c13-e5a25738237b"
+              "7849508b-17d2-443c-89b6-624f56dc8d80"
             ],
             "format": "uuid",
             "type": "string"
@@ -55788,7 +52815,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "0392358b-d646-4d3c-8c13-e5a25738237b"
+                  "7849508b-17d2-443c-89b6-624f56dc8d80"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -55851,7 +52878,7 @@ const catalog = {
         "Trading - Real"
       ],
       "summary": "Get a filtered aggregated portfolio snapshot",
-      "description": "**Rate limit:** 60 requests per 60 seconds. This is a **shared quota** — the same budget is consumed by a group of related endpoints, so calling any of them reduces what is left for the others (you cannot call each at the full rate independently). Endpoints sharing this quota:\n- `GET /api/v1/trading/info/aggregate-portfolio`\n\n---\n\nReturns the portfolio using aggregation levels and structured per-mirror instrument filters from the request body. This filter does not affect the account totals, that are still calculated based on the full portfolio.",
+      "description": "**Rate limit:** 60 requests per 60 seconds. This is a **shared quota** — the same budget is consumed by a group of related endpoints, so calling any of them reduces what is left for the others (you cannot call each at the full rate independently). Endpoints sharing this quota:\n- `GET /api/v1/trading/info/aggregate-portfolio`\n\n---\n\nReturns the portfolio using aggregation levels and structured per-mirror instrument filters from the request body. This filter does not affect the account totals, that are still calculated based on the full portfolio.\n\nAlso available as `POST /api/v1/trading/info/real/aggregate-portfolio` (the same operation, permissions and rate limit), matching the `/real/` and `/demo/` naming of the other trading routes.",
       "sourceDeprecated": false,
       "readOnlyExtension": false,
       "realMoneyExtension": false,
@@ -55868,7 +52895,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "d3e3a262-3e5b-4a00-92ca-ec36cb84c257"
+              "fd574a8b-fb7b-4945-9a1c-f5043a6744d8"
             ],
             "format": "uuid",
             "type": "string"
@@ -56275,7 +53302,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "d3e3a262-3e5b-4a00-92ca-ec36cb84c257"
+                  "fd574a8b-fb7b-4945-9a1c-f5043a6744d8"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -56413,7 +53440,7 @@ const catalog = {
           "etoro-public:trade.real:read"
         ]
       ],
-      "descriptionForTool": "Get a filtered aggregated portfolio snapshot\n\nPOST /api/v1/trading/info/aggregate-portfolio\n\n**Rate limit:** 60 requests per 60 seconds. This is a **shared quota** — the same budget is consumed by a group of related endpoints, so calling any of them reduces what is left for the others (you cannot call each at the full rate independently). Endpoints sharing this quota:\n- `GET /api/v1/trading/info/aggregate-portfolio`\n\n---\n\nReturns the portfolio using aggregation levels and structured per-mirror instrument filters from the request body. This filter does not affect the account totals, that are still calculated based on the full portfolio.\n\nToolset source tag: Trading - Real.\n\nOAuth scope alternatives (any one listed alternative): etoro-public:trade.real:read.\n\nRate limit: 60 requests per 60 seconds in a shared pool.\n\nx-request-id is generated when omitted. Reuse the returned request ID when checking an ambiguous outcome; non-idempotent mutations are not automatically retried.",
+      "descriptionForTool": "Get a filtered aggregated portfolio snapshot\n\nPOST /api/v1/trading/info/aggregate-portfolio\n\n**Rate limit:** 60 requests per 60 seconds. This is a **shared quota** — the same budget is consumed by a group of related endpoints, so calling any of them reduces what is left for the others (you cannot call each at the full rate independently). Endpoints sharing this quota:\n- `GET /api/v1/trading/info/aggregate-portfolio`\n\n---\n\nReturns the portfolio using aggregation levels and structured per-mirror instrument filters from the request body. This filter does not affect the account totals, that are still calculated based on the full portfolio.\n\nAlso available as `POST /api/v1/trading/info/real/aggregate-portfolio` (the same operation, permissions and rate limit), matching the `/real/` and `/demo/` naming of the other trading routes.\n\nToolset source tag: Trading - Real.\n\nOAuth scope alternatives (any one listed alternative): etoro-public:trade.real:read.\n\nRate limit: 60 requests per 60 seconds in a shared pool.\n\nx-request-id is generated when omitted. Reuse the returned request ID when checking an ambiguous outcome; non-idempotent mutations are not automatically retried.",
       "annotations": {
         "title": "Get a filtered aggregated portfolio snapshot",
         "readOnlyHint": true,
@@ -56447,7 +53474,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "cddab271-bc03-48bc-8918-1b108a0c1f6f"
+              "72e11c2d-0801-46ef-b53a-3b6b0c5dba5c"
             ],
             "format": "uuid",
             "type": "string"
@@ -56854,7 +53881,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "cddab271-bc03-48bc-8918-1b108a0c1f6f"
+                  "72e11c2d-0801-46ef-b53a-3b6b0c5dba5c"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -57026,7 +54053,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "7b713141-aef6-4e48-9081-84b98cab123c"
+              "c705c474-bffc-452c-b24b-76562bf846d1"
             ],
             "format": "uuid",
             "type": "string"
@@ -57145,7 +54172,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "7b713141-aef6-4e48-9081-84b98cab123c"
+                  "c705c474-bffc-452c-b24b-76562bf846d1"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -57287,7 +54314,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "c5d45e78-601f-4b51-8c4f-4d4c241070f5"
+              "b8eac198-4383-491a-b070-0f65f5d9d854"
             ],
             "format": "uuid",
             "type": "string"
@@ -57756,7 +54783,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "c5d45e78-601f-4b51-8c4f-4d4c241070f5"
+                  "b8eac198-4383-491a-b070-0f65f5d9d854"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -57843,7 +54870,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "e3f1db92-71ff-4773-8df4-ee3a1ded94f7"
+              "6c580405-e4a6-43db-b200-07bdef712a55"
             ],
             "format": "uuid",
             "type": "string"
@@ -58310,7 +55337,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "e3f1db92-71ff-4773-8df4-ee3a1ded94f7"
+                  "6c580405-e4a6-43db-b200-07bdef712a55"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -58372,7 +55399,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "427f811e-ac27-4d3c-9a30-2a1aa023acf1"
+              "0274d4e8-9d2d-4886-ab07-7c2e78f6b688"
             ],
             "format": "uuid",
             "type": "string"
@@ -58479,7 +55506,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "427f811e-ac27-4d3c-9a30-2a1aa023acf1"
+                  "0274d4e8-9d2d-4886-ab07-7c2e78f6b688"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -58661,7 +55688,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "9fd579f1-6867-43a0-8ed4-42fa80a6cb0c"
+              "1dd4fce0-be0a-4f74-8cb2-a332c6d5e9e5"
             ],
             "format": "uuid",
             "type": "string"
@@ -59055,7 +56082,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "9fd579f1-6867-43a0-8ed4-42fa80a6cb0c"
+                  "1dd4fce0-be0a-4f74-8cb2-a332c6d5e9e5"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -59236,7 +56263,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "7198f09d-e1a0-490a-9d1d-81657a0b8f3b"
+              "bed52e03-9f53-41b1-9905-bcf3893cf98a"
             ],
             "format": "uuid",
             "type": "string"
@@ -59691,7 +56718,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "7198f09d-e1a0-490a-9d1d-81657a0b8f3b"
+                  "bed52e03-9f53-41b1-9905-bcf3893cf98a"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -59753,7 +56780,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "de74d351-cf17-473e-87d2-a7244b7b42dd"
+              "6c450aa3-6323-4bc6-b065-acd65b6b407f"
             ],
             "format": "uuid",
             "type": "string"
@@ -59877,7 +56904,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "de74d351-cf17-473e-87d2-a7244b7b42dd"
+                  "6c450aa3-6323-4bc6-b065-acd65b6b407f"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -59940,7 +56967,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "0756c6c1-6c63-4d79-862d-3221ac97d629"
+              "a492be97-c18e-4143-a46e-ef4b6542dd9c"
             ],
             "format": "uuid",
             "type": "string"
@@ -60047,7 +57074,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "0756c6c1-6c63-4d79-862d-3221ac97d629"
+                  "a492be97-c18e-4143-a46e-ef4b6542dd9c"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -60229,7 +57256,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "745cef1e-5fcd-4fdc-8e13-34d94014ef85"
+              "186614c2-f016-4caa-82c5-a091262a6804"
             ],
             "format": "uuid",
             "type": "string"
@@ -60359,7 +57386,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "745cef1e-5fcd-4fdc-8e13-34d94014ef85"
+                  "186614c2-f016-4caa-82c5-a091262a6804"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -60422,7 +57449,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "049cc589-4f37-4981-8bf8-f3d67b086467"
+              "61a4e0af-4e19-418e-a400-ea92ee5b3af0"
             ],
             "format": "uuid",
             "type": "string"
@@ -60518,7 +57545,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "049cc589-4f37-4981-8bf8-f3d67b086467"
+                  "61a4e0af-4e19-418e-a400-ea92ee5b3af0"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -60580,7 +57607,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "dd5ffb23-5526-4130-9b15-6d83c0325749"
+              "ff32ef0b-56b2-42c9-9276-630d829ba916"
             ],
             "format": "uuid",
             "type": "string"
@@ -60808,7 +57835,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "dd5ffb23-5526-4130-9b15-6d83c0325749"
+                  "ff32ef0b-56b2-42c9-9276-630d829ba916"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -60915,7 +57942,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "2d843dcd-5c17-4f65-a55c-09dfc8d3a381"
+              "77bf611a-e881-4526-8262-a63223fb4119"
             ],
             "format": "uuid",
             "type": "string"
@@ -61143,7 +58170,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "2d843dcd-5c17-4f65-a55c-09dfc8d3a381"
+                  "77bf611a-e881-4526-8262-a63223fb4119"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -61250,7 +58277,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "2200fda1-34ce-4503-8408-7c85fa6d4ac6"
+              "afe128d8-2013-4228-8ab6-d6035fe971ef"
             ],
             "format": "uuid",
             "type": "string"
@@ -61388,7 +58415,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "2200fda1-34ce-4503-8408-7c85fa6d4ac6"
+                  "afe128d8-2013-4228-8ab6-d6035fe971ef"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -61444,7 +58471,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "89933489-cc7d-44b6-8611-06f6225eb250"
+              "08e6574e-4022-4674-876a-bfc4a197fac5"
             ],
             "format": "uuid",
             "type": "string"
@@ -61765,7 +58792,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "89933489-cc7d-44b6-8611-06f6225eb250"
+                  "08e6574e-4022-4674-876a-bfc4a197fac5"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -61819,7 +58846,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "602ca8a0-fa55-4008-9211-14aa413107e7"
+              "be4eff6b-7fcd-4ce0-99ac-c432ab60bde6"
             ],
             "format": "uuid",
             "type": "string"
@@ -62029,7 +59056,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "602ca8a0-fa55-4008-9211-14aa413107e7"
+                  "be4eff6b-7fcd-4ce0-99ac-c432ab60bde6"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -62146,7 +59173,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "eb5f7c13-6e78-4565-889a-6e9ee6d3e4ce"
+              "20ac165c-430a-4b46-b2ce-aa5342508eca"
             ],
             "format": "uuid",
             "type": "string"
@@ -62372,7 +59399,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "eb5f7c13-6e78-4565-889a-6e9ee6d3e4ce"
+                  "20ac165c-430a-4b46-b2ce-aa5342508eca"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -62472,7 +59499,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "b8983041-495c-4cfb-8a7d-c3dc0ed52f07"
+              "ed22eb3b-6654-4f4c-968a-f53b4db682c4"
             ],
             "format": "uuid",
             "type": "string"
@@ -62736,7 +59763,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "b8983041-495c-4cfb-8a7d-c3dc0ed52f07"
+                  "ed22eb3b-6654-4f4c-968a-f53b4db682c4"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -62859,7 +59886,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "7819299f-7cee-4076-bbc7-5960fb56be2d"
+              "59e95c2a-5f5d-494e-94e9-0cf1a89498ed"
             ],
             "format": "uuid",
             "type": "string"
@@ -63174,7 +60201,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "7819299f-7cee-4076-bbc7-5960fb56be2d"
+                  "59e95c2a-5f5d-494e-94e9-0cf1a89498ed"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -63288,7 +60315,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "f6b084cd-f012-4fe4-aa4a-78e82b6bae72"
+              "b19cf56a-b948-4199-b5a5-2658834b6e37"
             ],
             "format": "uuid",
             "type": "string"
@@ -63603,7 +60630,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "f6b084cd-f012-4fe4-aa4a-78e82b6bae72"
+                  "b19cf56a-b948-4199-b5a5-2658834b6e37"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -63717,7 +60744,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "6783f0d5-670e-4dce-a4a3-b323da4ff84c"
+              "ff54eee6-b808-4a61-bdbc-287d2d467b62"
             ],
             "format": "uuid",
             "type": "string"
@@ -63937,7 +60964,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "6783f0d5-670e-4dce-a4a3-b323da4ff84c"
+                  "ff54eee6-b808-4a61-bdbc-287d2d467b62"
                 ],
                 "format": "uuid",
                 "type": "string"

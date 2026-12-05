@@ -1,8 +1,8 @@
 # Tool reference
 
-This file is generated from eToro Swagger UI **v1.427.0** (canonical SHA-256 `772583956fb6b574ffff4b054045b55450f1f84a26d8156f2b62fa42b439b654`). Do not edit it directly; run `npm run generate`.
+This file is generated from eToro Swagger UI **v1.441.0** (canonical SHA-256 `dc8fafd4f2a10362837d5b05e60b4d879d5c80378d03d1f5fcc152c693d21798`). Do not edit it directly; run `npm run generate`.
 
-The catalog contains **159 tools** in **26 toolsets**. All toolsets are disabled by default; enable toolsets or individual tools through configuration. See the README quick look for a sample configuration.
+The catalog contains **151 tools** in **24 toolsets**. All toolsets are disabled by default; enable toolsets or individual tools through configuration. See the README quick look for a sample configuration.
 
 - OAuth scopes listed in one alternative are alternatives to the key-pair authentication method; separate rows separated by OR are alternatives to each other. See [trading.md](trading.md).
 - Real-money mutations require the separate `allowRealMoney` opt-in in addition to tool selection.
@@ -62,7 +62,6 @@ The catalog contains **159 tools** in **26 toolsets**. All toolsets are disabled
 | `getBalanceByAccount` | balances | `GET /api/v1/balances/{accountType}/{accountId}` | no | yes | no | 60/60s, default shared pool | etoro-public:money.balance:read | --- |
 | `getBalances` | balances | `GET /api/v1/balances` | no | yes | no | 60/60s, default shared pool | etoro-public:money.balance:read | --- |
 | `getBalancesByAccountType` | balances | `GET /api/v1/balances/{accountType}` | no | yes | no | 60/60s, default shared pool | etoro-public:money.balance:read | --- |
-| `getClosedPositionEventsHistory` | data | `GET /api/v1/data/positions/closed-events/history` | no | yes | no | 60/60s, default shared pool | etoro-public:real:read<br>OR etoro-public:demo:read<br>OR etoro-public:real:write<br>OR etoro-public:demo:write<br>OR etoro-public:trade.real:read<br>OR etoro-public:trade.demo:read | --- |
 | `getClubs` | clubs | `GET /api/v1/clubs` | no | yes | no | 60/60s, default shared pool | etoro-public:club:read | --- |
 | `getCopyTradingStatus` | copy-trading | `GET /api/v2/trading/copy/{referenceId}` | no | yes | no | 60/60s, default shared pool | etoro-public:real:read<br>OR etoro-public:real:write<br>OR etoro-public:trade.real:read<br>OR etoro-public:trade.real:write | --- |
 | `getCopyTradingStatusDemo` | copy-trading-demo | `GET /api/v2/trading/copy/demo/{referenceId}` | no | yes | no | 60/60s, default shared pool | etoro-public:demo:read<br>OR etoro-public:demo:write<br>OR etoro-public:trade.demo:read<br>OR etoro-public:trade.demo:write | --- |
@@ -78,7 +77,6 @@ The catalog contains **159 tools** in **26 toolsets**. All toolsets are disabled
 | `getInstrumentEligibility` | trading-real | `POST /api/v2/trading/info/eligibility` | no | yes | no | 20/60s | etoro-public:real:read<br>OR etoro-public:real:write<br>OR etoro-public:trade.real:read<br>OR etoro-public:trade.real:write | --- |
 | `getInstrumentEligibilityDemo` | trading-demo | `POST /api/v2/trading/info/demo/eligibility` | no | yes | no | 20/60s | etoro-public:demo:read<br>OR etoro-public:demo:write<br>OR etoro-public:trade.demo:read<br>OR etoro-public:trade.demo:write | --- |
 | `getInstrumentsSearch` | market-data | `GET /api/v2/market-data/instruments/search` | no | yes | no | 120/60s, shared pool | etoro-public:real:read<br>OR etoro-public:demo:read<br>OR etoro-public:real:write<br>OR etoro-public:demo:write<br>OR etoro-public:market-data:read | --- |
-| `getKeydataByApplication` | app-data | `GET /api/v1/keydata/{application}` | no | yes | no | 60/60s, default shared pool | etoro-public:real:write<br>OR etoro-public:demo:write<br>OR etoro-public:real:read<br>OR etoro-public:demo:read<br>OR etoro-public:user-info:read | --- |
 | `getMarketDataExchanges` | market-data | `GET /api/v1/market-data/exchanges` | no | yes | no | 120/60s, shared pool | (unscoped OAuth) | --- |
 | `getMarketDataInstruments` | market-data | `GET /api/v1/market-data/instruments` | no | yes | no | 120/60s, shared pool | (unscoped OAuth) | --- |
 | `getMarketDataInstrumentsByInstrumentIdHistoryCandlesByDirectionByIntervalByCandlesCount` | market-data | `GET /api/v1/market-data/instruments/{instrumentId}/history/candles/{direction}/{interval}/{candlesCount}` | no | yes | no | 120/60s, shared pool | (unscoped OAuth) | --- |
@@ -99,14 +97,9 @@ The catalog contains **159 tools** in **26 toolsets**. All toolsets are disabled
 | `getPortfoliosRankings` | rankings | `GET /api/v2/portfolios/rankings` | no | yes | no | 60/60s, default shared pool | (unscoped OAuth) | --- |
 | `getPortfoliosRankingsSummary` | rankings | `GET /api/v2/portfolios/rankings/summary` | no | yes | no | 60/60s, default shared pool | (unscoped OAuth) | --- |
 | `getPriceAlerts` | price-alerts | `GET /api/v1/price-alerts` | no | yes | no | 60/60s, default shared pool | etoro-public:price-alerts:read | --- |
-| `getPriceCandleCoverage` | data | `GET /api/v1/data/instruments/{instrumentId}/candles/coverage` | no | yes | no | 120/60s, shared pool | etoro-public:real:read<br>OR etoro-public:demo:read<br>OR etoro-public:real:write<br>OR etoro-public:demo:write<br>OR etoro-public:market-data:read | --- |
-| `getPriceCandles` | data | `GET /api/v1/data/instruments/{instrumentId}/candles` | no | yes | no | 120/60s, shared pool | etoro-public:real:read<br>OR etoro-public:demo:read<br>OR etoro-public:real:write<br>OR etoro-public:demo:write<br>OR etoro-public:market-data:read | --- |
 | `getRates` | market-data | `GET /api/v2/market-data/rates` | no | yes | no | 120/60s, shared pool | etoro-public:real:read<br>OR etoro-public:demo:read<br>OR etoro-public:real:write<br>OR etoro-public:demo:write<br>OR etoro-public:market-data:read | --- |
 | `getScopes` | sso-scopes | `GET /api/v1/sso/scopes` | no | yes | no | 60/60s, default shared pool | etoro-public:sso-scopes:read<br>OR etoro-public:sso-scopes:write | --- |
 | `getSecurities` | market-data | `GET /api/v2/market-data/instruments` | no | yes | no | 120/60s, shared pool | etoro-public:real:read<br>OR etoro-public:demo:read<br>OR etoro-public:real:write<br>OR etoro-public:demo:write<br>OR etoro-public:market-data:read | --- |
-| `getStockbackPayments` | data | `GET /api/v1/data/stockback/payments` | no | yes | no | 60/60s, default shared pool | etoro-public:real:read<br>OR etoro-public:demo:read<br>OR etoro-public:trade.real:read<br>OR etoro-public:trade.demo:read | --- |
-| `getStockbackPromoStatus` | data | `GET /api/v1/data/stockback/promo-status` | no | yes | no | 60/60s, default shared pool | etoro-public:real:read<br>OR etoro-public:demo:read<br>OR etoro-public:real:write<br>OR etoro-public:demo:write<br>OR etoro-public:trade.real:read<br>OR etoro-public:trade.demo:read | --- |
-| `getStrategyPrompt` | data | `GET /api/v1/data/strategy-prompts/{id}` | no | yes | no | 60/60s, default shared pool | etoro-public:real:read<br>OR etoro-public:demo:read<br>OR etoro-public:market-data:read | --- |
 | `getSubAccountUserTokens` | sub-accounts-etoro-trading | `GET /api/v1/sub-accounts/etoro-trading/user-tokens` | no | yes | no | 60/60s, default shared pool | etoro-public:sub-accounts:read<br>OR etoro-public:sub-accounts:write | --- |
 | `getSubAccountUserTokenScopes` | sub-accounts-etoro-trading | `GET /api/v1/sub-accounts/etoro-trading/user-tokens/scopes` | no | yes | no | 60/60s, default shared pool | etoro-public:sub-accounts:read<br>OR etoro-public:sub-accounts:write | --- |
 | `getTradingInfoDemoCloseOrdersByOrderId` | trading-demo | `GET /api/v1/trading/info/demo/close-orders/{orderId}` | no | yes | no | 60/60s, shared pool | etoro-public:demo:read<br>OR etoro-public:demo:write<br>OR etoro-public:trade.demo:read<br>OR etoro-public:trade.demo:write | --- |
@@ -143,7 +136,6 @@ The catalog contains **159 tools** in **26 toolsets**. All toolsets are disabled
 | `listCashAccountTransactions` | cash-accounts | `GET /api/v1/money/accounts/cash/{accountId}/transactions` | no | yes | no | 60/60s, default shared pool | etoro-public:money.cash-transactions:read | --- |
 | `listPortfolioRankingsPresets` | rankings | `GET /api/v2/portfolios/rankings/presets` | no | yes | no | 60/60s, default shared pool | (unscoped OAuth) | --- |
 | `listPortfolioRankingsTags` | rankings | `GET /api/v2/portfolios/rankings/tags` | no | yes | no | 60/60s, default shared pool | (unscoped OAuth) | --- |
-| `listStrategyPrompts` | data | `GET /api/v1/data/strategy-prompts` | no | yes | no | 60/60s, default shared pool | etoro-public:real:read<br>OR etoro-public:demo:read<br>OR etoro-public:market-data:read | --- |
 | `lookupTransfersByRequestReferenceId` | transfer | `GET /api/v1/money/transfers:lookup` | no | yes | no | 60/60s, default shared pool | etoro-public:money.transfer:read | --- |
 | `patchNotificationsMessages` | notifications | `PATCH /api/v1/notifications/messages` | no | no | no | 60/60s, default shared pool | etoro-public:notifications:write | --- |
 | `patchPriceAlertsByAlertId` | price-alerts | `PATCH /api/v1/price-alerts/{alertId}` | no | no | no | 60/60s, default shared pool | etoro-public:price-alerts:write | --- |
