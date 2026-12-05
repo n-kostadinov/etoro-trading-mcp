@@ -1,4 +1,5 @@
 ---
+
 name: swagger-drift-triage
 description: Unattended daily handling of eToro Swagger drift — detect upstream OpenAPI changes, apply the update, verify, commit to main and cut a release with no human approval. Use when the Swagger drift workflow failed or when asked to run the daily drift triage.
 ---
@@ -92,9 +93,9 @@ do not block a release. Apply this rule:
      `missing=<tag>`): update the tag-to-toolset mapping per the diff;
    - `format:check`: `npm run format`; `docs:check`: fix docs / add real words to
      `cspell.json`.
-   Re-run `npm run verify` until it passes. If after a genuine attempt it still
-   fails for reasons the upstream change does not explain, discard the changes
-   and stop with a report including the failing output.
+     Re-run `npm run verify` until it passes. If after a genuine attempt it still
+     fails for reasons the upstream change does not explain, discard the changes
+     and stop with a report including the failing output.
 2. Stage only the files you changed (`git add <paths>`; never `git add -A`).
    Commit as `chore: sync eToro Swagger v<to>` with a body describing the delta
    in the style of earlier sync commits (`git log --grep "sync eToro Swagger"`).
