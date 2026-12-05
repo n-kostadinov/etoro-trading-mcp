@@ -4,6 +4,22 @@ All notable changes to this project are documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.7.0] - 2026-12-05
+
+### Removed
+
+- `app-data` toolset (1 tool): eToro withdrew `GET /api/v1/keydata/{application}` (`getKeydataByApplication`) from the published API documents in Swagger v1.437.0.
+- `data` toolset (7 tools): eToro withdrew `getPriceCandles`, `getPriceCandleCoverage`, `getClosedPositionEventsHistory`, `getStockbackPayments`, `getStockbackPromoStatus`, `listStrategyPrompts` and `getStrategyPrompt` (every `/api/v1/data/...` endpoint) in Swagger v1.441.0.
+- eToro has not published a deprecation or withdrawal notice for either removal (the newest Core API changelog entry is v1.393.0). Both were absent from every upstream version for at least a day before this release. Configurations that reference `app-data`, `data` or any of the eight operation IDs now fail validation with the offending name.
+
+### Changed
+
+- Catalog refreshed from eToro Swagger UI v1.427.0 to v1.441.0: 151 tools across 24 toolsets.
+- `getUserInfoPeopleSearch` (`GET /api/v1/user-info/people/search`) no longer accepts the `isTestAccount`, `optIn` and `blocked` filters. It adds `gainMin`, `riskScoreMin`, `riskScoreMax`, `copiersMin`, `copiersMax`, `winRatioMin`, `profitableMonthsPctMin` and `tradesMin`. Its response items no longer document 23 fields, among them `activeWeeks`, `aumTierV2`, `blocked`, `country`, `customerId`, `tags` and `verified`.
+- The order execution tools (v1, v2 and v3 create and cancel, real and demo) document higher rate limits for eToro Club members (Silver and Gold 50, Platinum and Platinum+ 100, Diamond 200 requests per 60 seconds). The base 20 requests per 60 seconds shared quota is unchanged. The real-money ones among these tools remain real-money mutations; no read-only or real-money classification changed.
+- `getMe` no longer marks `gender` and `dateOfBirth` as required: eToro omits them when the user has none on record.
+- `getTradingInfoPortfolio` and `getTradingInfoDemoPortfolio` response schemas reference `TradingRealApi_Position` again, which has the same content as `TradingDemoApi_Position`. The remaining upstream delta is regenerated `x-request-id` example values.
+
 ## [1.6.0] - 2026-11-28
 
 ### Changed
