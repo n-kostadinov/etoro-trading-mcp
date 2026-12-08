@@ -1,36 +1,36 @@
 {
   "schemaVersion": 1,
-  "retrievedAt": "2026-12-07T13:10:17.011Z",
+  "retrievedAt": "2026-12-08T13:10:34.122Z",
   "sources": {
     "swagger": {
       "id": "swagger",
       "file": "etoro.swagger.json",
       "url": "https://public-api.etoro.com/swagger/swagger.json",
-      "apiVersion": "v1.456.0",
+      "apiVersion": "v1.457.0",
       "openApiVersion": "3.0.1",
       "operations": 151,
-      "rawSha256": "065d3f8730ae90853df14ef253eea606829bf2770338c82c4b6e91aa3321b0ab",
-      "canonicalSha256": "da793a11c46d442720a627e64629daf4011feba848c3380ed106c984dd288bea"
+      "rawSha256": "af1d8d8f6c6bd871f5c67e0a7c638a8151232cadc4b39fdbba7660c3ef491174",
+      "canonicalSha256": "286e52d7fb420e10ba3178dd09c77c471f1380221d675b28ef0ecabd766af9f6"
     },
     "core": {
       "id": "core",
       "file": "etoro.core.json",
       "url": "https://api-portal.etoro.com/api-reference/openapi.json",
-      "apiVersion": "v1.456.0",
+      "apiVersion": "v1.457.0",
       "openApiVersion": "3.0.1",
       "operations": 136,
-      "rawSha256": "c7312427f506be6a9170df47d1a826b7b083c13a26a7de2e6b8884ab04b71ed1",
-      "canonicalSha256": "2b4d42f6cf239664210a553ee082d2b7ee7e050661deab80f541fbd066d1a374"
+      "rawSha256": "804d686296557db677919e24dbdcd5cf791cbdd9ec56c0d1905c63b07afa6c5c",
+      "canonicalSha256": "6a94ae9c0b3438c217ae083aa18d08138ec8953ff7bf05b5a64fae6a0c0848c0"
     },
     "deprecated": {
       "id": "deprecated",
       "file": "etoro.deprecated.json",
       "url": "https://api-portal.etoro.com/api-reference/deprecated-openapi.json",
-      "apiVersion": "v1.456.0",
+      "apiVersion": "v1.457.0",
       "openApiVersion": "3.0.1",
       "operations": 15,
-      "rawSha256": "73b6c15193da59ce1bfd337d2883f28abb29e80dac6239c8270906be90b7cda5",
-      "canonicalSha256": "77908e3172a20f91657413b935f904174d67bd2de0d39e5fe9f23711164c3322"
+      "rawSha256": "189b16fb820af85f66b00ed18b057ff5e39ee5c59ab243da3c94c12008dd9592",
+      "canonicalSha256": "44ae232f8aa23e649d71f7901280cb6df578f1530477caa028d883bb75769173"
     }
   }
 }
