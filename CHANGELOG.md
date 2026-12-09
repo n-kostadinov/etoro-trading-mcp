@@ -4,6 +4,12 @@ All notable changes to this project are documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.7.4] - 2026-12-09
+
+### Changed
+
+- Catalog refreshed from eToro Swagger UI v1.457.0 to v1.459.0: 151 tools across 24 toolsets (unchanged). No operations were added or removed upstream, no request or response schema changed, and no read-only or real-money classification changed. The upstream delta is regenerated `x-request-id` example values.
+
 ## [1.7.3] - 2026-12-08
 
 ### Changed
