@@ -1,36 +1,36 @@
 {
   "schemaVersion": 1,
-  "retrievedAt": "2026-12-08T13:10:34.122Z",
+  "retrievedAt": "2026-12-09T13:10:25.757Z",
   "sources": {
     "swagger": {
       "id": "swagger",
       "file": "etoro.swagger.json",
       "url": "https://public-api.etoro.com/swagger/swagger.json",
-      "apiVersion": "v1.457.0",
+      "apiVersion": "v1.459.0",
       "openApiVersion": "3.0.1",
       "operations": 151,
-      "rawSha256": "af1d8d8f6c6bd871f5c67e0a7c638a8151232cadc4b39fdbba7660c3ef491174",
-      "canonicalSha256": "286e52d7fb420e10ba3178dd09c77c471f1380221d675b28ef0ecabd766af9f6"
+      "rawSha256": "9d85c181988d41b607a998cd555aeb234049465b744321d5a761b746707a2bd2",
+      "canonicalSha256": "d659c328b91f30208fc6c5293e8976bbbb545418392d0576cc952ebfa9fd931c"
     },
     "core": {
       "id": "core",
       "file": "etoro.core.json",
       "url": "https://api-portal.etoro.com/api-reference/openapi.json",
-      "apiVersion": "v1.457.0",
+      "apiVersion": "v1.459.0",
       "openApiVersion": "3.0.1",
       "operations": 136,
-      "rawSha256": "804d686296557db677919e24dbdcd5cf791cbdd9ec56c0d1905c63b07afa6c5c",
-      "canonicalSha256": "6a94ae9c0b3438c217ae083aa18d08138ec8953ff7bf05b5a64fae6a0c0848c0"
+      "rawSha256": "cdc9fc0a7aa2a54bbccf91fe7f3577947a22fcf057408ccf4e9eff05b2af5ab0",
+      "canonicalSha256": "7a2b870bc699c42e3330d6f16714622b8cec0f96a4a91d8e99c7e1458dae5f91"
     },
     "deprecated": {
       "id": "deprecated",
       "file": "etoro.deprecated.json",
       "url": "https://api-portal.etoro.com/api-reference/deprecated-openapi.json",
-      "apiVersion": "v1.457.0",
+      "apiVersion": "v1.459.0",
       "openApiVersion": "3.0.1",
       "operations": 15,
-      "rawSha256": "189b16fb820af85f66b00ed18b057ff5e39ee5c59ab243da3c94c12008dd9592",
-      "canonicalSha256": "44ae232f8aa23e649d71f7901280cb6df578f1530477caa028d883bb75769173"
+      "rawSha256": "ba03a1271f63f8d49ffb223032dba20692f01380c5220843ecc719ce8518a5ac",
+      "canonicalSha256": "d6732f05a61883d5467c449e6e51c64b6c34b47e5eb4383c3bbeb8e578ee667b"
     }
   }
 }
