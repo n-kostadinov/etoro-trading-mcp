@@ -8,12 +8,12 @@
     "url": "https://github.com/n-kostadinov/etoro-trading-mcp",
     "source": "github"
   },
-  "version": "1.7.4",
+  "version": "1.7.5",
   "packages": [
     {
       "registryType": "npm",
       "identifier": "etoro-trading-mcp",
-      "version": "1.7.4",
+      "version": "1.7.5",
       "transport": {
         "type": "stdio"
       },
