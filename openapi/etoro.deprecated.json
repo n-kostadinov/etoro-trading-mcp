@@ -801,7 +801,7 @@
   "info": {
     "description": "etoro’s public API provides access to real-time financial data, trading insights, and account management features, allowing developers to integrate etoro’s services into their applications. With access to market prices, historical data, and social trading information, the API empowers users to enhance their trading strategies. Designed for security and scalability, the etoro API ensures smooth and reliable integration for a variety of financial applications.\n\nFor more details on integrating with etoro's public WebSocket service, please refer to the dedicated [WebSocket documentation](./websocket/websocket-doc.html).\n\n## Authentication\n\nEvery request must be authenticated with exactly one of two options: an OAuth 2.0 access token (`Authorization: Bearer <token>`), or the non-interactive credential pair (`x-api-key` + `x-user-key` headers). The two options are mutually exclusive — a request carrying both is rejected. Each operation lists the OAuth scopes that grant access as alternative security requirements: a bearer token needs only ONE of them, and the same permissions govern the credential pair.\n\n<!-- ReDoc-Inject: <security-definitions> -->",
     "title": "etoro Api",
-    "version": "v1.461.0"
+    "version": "v1.465.1"
   },
   "openapi": "3.0.1",
   "paths": {
@@ -813,12 +813,12 @@
         "parameters": [
           {
             "description": "A unique request identifier.",
-            "example": "7f2afa7a-02e6-40f6-ab0b-d09efed35222",
+            "example": "b34d4050-76f1-43ab-b040-4f3092e140e1",
             "in": "header",
             "name": "x-request-id",
             "required": true,
             "schema": {
-              "example": "7f2afa7a-02e6-40f6-ab0b-d09efed35222",
+              "example": "b34d4050-76f1-43ab-b040-4f3092e140e1",
               "format": "uuid",
               "type": "string"
             }
@@ -1051,12 +1051,12 @@
         "parameters": [
           {
             "description": "A unique request identifier.",
-            "example": "74c44a0c-bff7-46c5-ba57-e48d01abd1ef",
+            "example": "d9d372ec-a10e-4db9-9fde-3dc5646856a0",
             "in": "header",
             "name": "x-request-id",
             "required": true,
             "schema": {
-              "example": "74c44a0c-bff7-46c5-ba57-e48d01abd1ef",
+              "example": "d9d372ec-a10e-4db9-9fde-3dc5646856a0",
               "format": "uuid",
               "type": "string"
             }
@@ -1289,12 +1289,12 @@
         "parameters": [
           {
             "description": "A unique request identifier.",
-            "example": "2edcc433-eca4-4909-a2b8-f0980b92d622",
+            "example": "0f6b7978-1764-4816-9ab6-2d378047d8db",
             "in": "header",
             "name": "x-request-id",
             "required": true,
             "schema": {
-              "example": "2edcc433-eca4-4909-a2b8-f0980b92d622",
+              "example": "0f6b7978-1764-4816-9ab6-2d378047d8db",
               "format": "uuid",
               "type": "string"
             }
@@ -1528,12 +1528,12 @@
         "parameters": [
           {
             "description": "A unique request identifier.",
-            "example": "b92e77e4-dd69-4f5f-b363-6622dc10fb13",
+            "example": "fc469557-edfc-400e-80ef-03fc079bfe0f",
             "in": "header",
             "name": "x-request-id",
             "required": true,
             "schema": {
-              "example": "b92e77e4-dd69-4f5f-b363-6622dc10fb13",
+              "example": "fc469557-edfc-400e-80ef-03fc079bfe0f",
               "format": "uuid",
               "type": "string"
             }
@@ -1786,12 +1786,12 @@
         "parameters": [
           {
             "description": "A unique request identifier.",
-            "example": "14ef8818-249b-4198-b1d3-4ac60bd49239",
+            "example": "700efac0-67f6-4cad-a232-4ba0e38686e4",
             "in": "header",
             "name": "x-request-id",
             "required": true,
             "schema": {
-              "example": "14ef8818-249b-4198-b1d3-4ac60bd49239",
+              "example": "700efac0-67f6-4cad-a232-4ba0e38686e4",
               "format": "uuid",
               "type": "string"
             }
@@ -1969,12 +1969,12 @@
         "parameters": [
           {
             "description": "A unique request identifier.",
-            "example": "56db5d12-2229-4263-b371-5fe5a10f3ff0",
+            "example": "ff95e8dd-24ac-4c22-906f-4726fcf30cd6",
             "in": "header",
             "name": "x-request-id",
             "required": true,
             "schema": {
-              "example": "56db5d12-2229-4263-b371-5fe5a10f3ff0",
+              "example": "ff95e8dd-24ac-4c22-906f-4726fcf30cd6",
               "format": "uuid",
               "type": "string"
             }
@@ -2286,12 +2286,12 @@
         "parameters": [
           {
             "description": "A unique request identifier.",
-            "example": "5cef444a-70c4-4b22-9a88-b48a7b557125",
+            "example": "8792afb9-ae43-46c0-9517-545b4f8944e3",
             "in": "header",
             "name": "x-request-id",
             "required": true,
             "schema": {
-              "example": "5cef444a-70c4-4b22-9a88-b48a7b557125",
+              "example": "8792afb9-ae43-46c0-9517-545b4f8944e3",
               "format": "uuid",
               "type": "string"
             }
@@ -2614,12 +2614,12 @@
         "parameters": [
           {
             "description": "A unique request identifier.",
-            "example": "d614fbce-fc39-442b-be65-a6ccc17b8d30",
+            "example": "633f33f3-69ba-4efe-b649-6271f0907376",
             "in": "header",
             "name": "x-request-id",
             "required": true,
             "schema": {
-              "example": "d614fbce-fc39-442b-be65-a6ccc17b8d30",
+              "example": "633f33f3-69ba-4efe-b649-6271f0907376",
               "format": "uuid",
               "type": "string"
             }
@@ -2797,12 +2797,12 @@
         "parameters": [
           {
             "description": "A unique request identifier.",
-            "example": "7581f4a2-092f-4ed9-90a7-96135cd22329",
+            "example": "2d23f14e-13ae-459a-9819-3ad62f04873d",
             "in": "header",
             "name": "x-request-id",
             "required": true,
             "schema": {
-              "example": "7581f4a2-092f-4ed9-90a7-96135cd22329",
+              "example": "2d23f14e-13ae-459a-9819-3ad62f04873d",
               "format": "uuid",
               "type": "string"
             }
@@ -3055,12 +3055,12 @@
         "parameters": [
           {
             "description": "A unique request identifier.",
-            "example": "208ae0c6-9f4a-4462-bfd8-90b255bb9984",
+            "example": "04530496-15d4-43a4-8f60-eabee896b9cf",
             "in": "header",
             "name": "x-request-id",
             "required": true,
             "schema": {
-              "example": "208ae0c6-9f4a-4462-bfd8-90b255bb9984",
+              "example": "04530496-15d4-43a4-8f60-eabee896b9cf",
               "format": "uuid",
               "type": "string"
             }
@@ -3238,12 +3238,12 @@
         "parameters": [
           {
             "description": "A unique request identifier.",
-            "example": "cde8984e-5a36-430c-b2f6-ac3d0b24ccdd",
+            "example": "307f0dc5-2559-4c41-a784-efdfc4016b74",
             "in": "header",
             "name": "x-request-id",
             "required": true,
             "schema": {
-              "example": "cde8984e-5a36-430c-b2f6-ac3d0b24ccdd",
+              "example": "307f0dc5-2559-4c41-a784-efdfc4016b74",
               "format": "uuid",
               "type": "string"
             }
@@ -3555,12 +3555,12 @@
         "parameters": [
           {
             "description": "A unique request identifier.",
-            "example": "f61524a9-5fe3-432e-bc32-3313d1e63037",
+            "example": "d952b14f-7836-4665-897f-549b4d0379e2",
             "in": "header",
             "name": "x-request-id",
             "required": true,
             "schema": {
-              "example": "f61524a9-5fe3-432e-bc32-3313d1e63037",
+              "example": "d952b14f-7836-4665-897f-549b4d0379e2",
               "format": "uuid",
               "type": "string"
             }
@@ -3883,12 +3883,12 @@
         "parameters": [
           {
             "description": "A unique request identifier.",
-            "example": "1b83dcf7-ba55-4b0d-a3fb-0391b7b6036f",
+            "example": "5a668ea6-ee90-4329-9f4c-200c905574e7",
             "in": "header",
             "name": "x-request-id",
             "required": true,
             "schema": {
-              "example": "1b83dcf7-ba55-4b0d-a3fb-0391b7b6036f",
+              "example": "5a668ea6-ee90-4329-9f4c-200c905574e7",
               "format": "uuid",
               "type": "string"
             }
@@ -4066,12 +4066,12 @@
         "parameters": [
           {
             "description": "A unique request identifier.",
-            "example": "ac4aa247-6367-4d21-8701-8ed478d9fbf4",
+            "example": "46d297fa-80f4-4d9d-ae8f-3fbb6d4fb111",
             "in": "header",
             "name": "x-request-id",
             "required": true,
             "schema": {
-              "example": "ac4aa247-6367-4d21-8701-8ed478d9fbf4",
+              "example": "46d297fa-80f4-4d9d-ae8f-3fbb6d4fb111",
               "format": "uuid",
               "type": "string"
             }
@@ -4245,12 +4245,12 @@
         "parameters": [
           {
             "description": "A unique request identifier.",
-            "example": "5c7df40f-97b7-4d43-aafd-f007c851e008",
+            "example": "e23eaf50-3473-4c7c-9a90-c3e150576054",
             "in": "header",
             "name": "x-request-id",
             "required": true,
             "schema": {
-              "example": "5c7df40f-97b7-4d43-aafd-f007c851e008",
+              "example": "e23eaf50-3473-4c7c-9a90-c3e150576054",
               "format": "uuid",
               "type": "string"
             }

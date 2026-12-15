@@ -1,36 +1,36 @@
 {
   "schemaVersion": 1,
-  "retrievedAt": "2026-12-11T13:10:11.770Z",
+  "retrievedAt": "2026-12-15T13:10:07.560Z",
   "sources": {
     "swagger": {
       "id": "swagger",
       "file": "etoro.swagger.json",
       "url": "https://public-api.etoro.com/swagger/swagger.json",
-      "apiVersion": "v1.461.0",
+      "apiVersion": "v1.465.1",
       "openApiVersion": "3.0.1",
       "operations": 151,
-      "rawSha256": "55443d7e7a8e4e71dae301676d29f54d65f7e2b1e0d79cb47752e18b2f05b947",
-      "canonicalSha256": "b5922be950248fa0d199732fb147a2ab913c03f74d45c39b582fde042b29432d"
+      "rawSha256": "cbac785ad518ba5029402a3e5ff11c043af15f90d21ab64612f9d13e18fc8715",
+      "canonicalSha256": "6db875cb0e039c1379b19990ef27f53539a6489bce92c7c8ddadb9ba9930b666"
     },
     "core": {
       "id": "core",
       "file": "etoro.core.json",
       "url": "https://api-portal.etoro.com/api-reference/openapi.json",
-      "apiVersion": "v1.461.0",
+      "apiVersion": "v1.465.1",
       "openApiVersion": "3.0.1",
       "operations": 136,
-      "rawSha256": "a0540f9eb1856b7d153ac9e448c27ae585c21bb1c3010f886b99a554a01f985f",
-      "canonicalSha256": "b273b66e39e9876af59a074285f0a76897f39345dc0c4e3759a5fffcefeb9d31"
+      "rawSha256": "a705430a1dad54526c5ab424281b3ac8d3d8b3f0eedf6e6409611bdbe8094e18",
+      "canonicalSha256": "8ac29c2a3daf741f0f9115c5df35a250174a9e2362ac92e4773146a184257d38"
     },
     "deprecated": {
       "id": "deprecated",
       "file": "etoro.deprecated.json",
       "url": "https://api-portal.etoro.com/api-reference/deprecated-openapi.json",
-      "apiVersion": "v1.461.0",
+      "apiVersion": "v1.465.1",
       "openApiVersion": "3.0.1",
       "operations": 15,
-      "rawSha256": "ec1a4a9740695becc7e49349501940f742d584bccf64689b793b06796152b924",
-      "canonicalSha256": "d0b986ffc638d4d5f7c3942d3e2cc7e2bb92d9540779123c1db7f906f5491099"
+      "rawSha256": "a5506c16d4e22535db0b76881ead0b8f67bd280444116c7c879072e7d1a77dfd",
+      "canonicalSha256": "dc7a1aea453982ee986ac7dfc7f4f40cf6c151d7c7a50d6ff84d8ef565bbe3fc"
     }
   }
 }
