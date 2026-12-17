@@ -3,6 +3,7 @@
   "toolsets": {
     "Agent Portfolios": "agent-portfolios",
     "Balances": "balances",
+    "Beta examples": "beta-examples",
     "Cash Accounts": "cash-accounts",
     "Clubs": "clubs",
     "Copy Trading": "copy-trading",

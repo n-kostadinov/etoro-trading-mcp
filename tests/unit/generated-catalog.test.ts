@@ -27,18 +27,20 @@ describe("generated OpenAPI and tool catalogs", () => {
       .sort();
     const source = sourceIdentities();
     expect(generated).toEqual(source);
-    expect(new Set(manifest.operations.map((operation) => operation.operationId)).size).toBe(151);
+    expect(new Set(manifest.operations.map((operation) => operation.operationId)).size).toBe(153);
     expect(Math.max(...manifest.operations.map((operation) => operation.operationId.length))).toBe(
       87,
     );
   });
 
   it("preserves the complete toolset and safety baseline", () => {
-    expect(catalog.toolsets).toHaveLength(24);
-    expect(catalog.operations).toHaveLength(151);
+    expect(catalog.toolsets).toHaveLength(25);
+    expect(catalog.operations).toHaveLength(153);
     expect(catalog.operations.filter((operation) => operation.deprecated)).toHaveLength(15);
     expect(catalog.operations.filter((operation) => operation.sourceDeprecated)).toHaveLength(3);
-    expect(catalog.warnings).toEqual([]);
+    expect(catalog.warnings).toEqual([
+      "Swagger UI operations absent from both portal documents: getBetaExampleBar, getBetaExampleFoo",
+    ]);
     const count = (toolset: string) =>
       catalog.operations.filter((operation) => operation.toolsetId === toolset).length;
     expect(count("market-data")).toBe(11);

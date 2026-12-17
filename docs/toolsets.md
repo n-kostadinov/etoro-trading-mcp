@@ -1,6 +1,6 @@
 # Toolsets
 
-This file is generated from eToro Swagger UI **v1.465.1**. Do not edit it directly; run `npm run generate`.
+This file is generated from eToro Swagger UI **v1.471.0**. Do not edit it directly; run `npm run generate`.
 
 All toolsets are disabled by default. Enable them through `enabledToolsets` / `ETORO_ENABLED_TOOLSETS`; enabling a toolset enables all of its tools. See the README quick look for a sample configuration and [configuration.md](configuration.md) for precedence and safety gates.
 
@@ -8,6 +8,7 @@ All toolsets are disabled by default. Enable them through `enabledToolsets` / `E
 |---|---|---:|---:|---:|
 | `agent-portfolios` | Agent Portfolios | 7 | 3 | 10 |
 | `balances` | Balances | 6 | 0 | 6 |
+| `beta-examples` | Beta examples | 2 | 0 | 2 |
 | `cash-accounts` | Cash Accounts | 1 | 0 | 1 |
 | `clubs` | Clubs | 1 | 0 | 1 |
 | `copy-trading` | Copy Trading | 5 | 0 | 5 |
@@ -35,6 +36,7 @@ All toolsets are disabled by default. Enable them through `enabledToolsets` / `E
 
 - `agent-portfolios`
 - `balances`
+- `beta-examples`
 - `cash-accounts`
 - `clubs`
 - `copy-trading`

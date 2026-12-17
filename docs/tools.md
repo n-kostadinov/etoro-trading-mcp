@@ -1,8 +1,8 @@
 # Tool reference
 
-This file is generated from eToro Swagger UI **v1.465.1** (canonical SHA-256 `6db875cb0e039c1379b19990ef27f53539a6489bce92c7c8ddadb9ba9930b666`). Do not edit it directly; run `npm run generate`.
+This file is generated from eToro Swagger UI **v1.471.0** (canonical SHA-256 `074799ec10ea351de91b40cc9c00372dc5198e15dd78bcc2479707c1363a69ef`). Do not edit it directly; run `npm run generate`.
 
-The catalog contains **151 tools** in **24 toolsets**. All toolsets are disabled by default; enable toolsets or individual tools through configuration. See the README quick look for a sample configuration.
+The catalog contains **153 tools** in **25 toolsets**. All toolsets are disabled by default; enable toolsets or individual tools through configuration. See the README quick look for a sample configuration.
 
 - OAuth scopes listed in one alternative are alternatives to the key-pair authentication method; separate rows separated by OR are alternatives to each other. See [trading.md](trading.md).
 - Real-money mutations require the separate `allowRealMoney` opt-in in addition to tool selection.
@@ -62,6 +62,8 @@ The catalog contains **151 tools** in **24 toolsets**. All toolsets are disabled
 | `getBalanceByAccount` | balances | `GET /api/v1/balances/{accountType}/{accountId}` | no | yes | no | 60/60s, default shared pool | etoro-public:money.balance:read | --- |
 | `getBalances` | balances | `GET /api/v1/balances` | no | yes | no | 60/60s, default shared pool | etoro-public:money.balance:read | --- |
 | `getBalancesByAccountType` | balances | `GET /api/v1/balances/{accountType}` | no | yes | no | 60/60s, default shared pool | etoro-public:money.balance:read | --- |
+| `getBetaExampleBar` | beta-examples | `GET /api/v1/beta-example/bar` | no | yes | no | 60/60s, default shared pool | etoro-public:real:read<br>OR etoro-public:demo:read<br>OR etoro-public:real:write<br>OR etoro-public:demo:write<br>OR etoro-public:user-info:read | --- |
+| `getBetaExampleFoo` | beta-examples | `GET /api/v1/beta-example/foo` | no | yes | no | 60/60s, default shared pool | etoro-public:real:read<br>OR etoro-public:demo:read<br>OR etoro-public:real:write<br>OR etoro-public:demo:write<br>OR etoro-public:user-info:read | --- |
 | `getClubs` | clubs | `GET /api/v1/clubs` | no | yes | no | 60/60s, default shared pool | etoro-public:club:read | --- |
 | `getCopyTradingStatus` | copy-trading | `GET /api/v2/trading/copy/{referenceId}` | no | yes | no | 60/60s, default shared pool | etoro-public:real:read<br>OR etoro-public:real:write<br>OR etoro-public:trade.real:read<br>OR etoro-public:trade.real:write | --- |
 | `getCopyTradingStatusDemo` | copy-trading-demo | `GET /api/v2/trading/copy/demo/{referenceId}` | no | yes | no | 60/60s, default shared pool | etoro-public:demo:read<br>OR etoro-public:demo:write<br>OR etoro-public:trade.demo:read<br>OR etoro-public:trade.demo:write | --- |

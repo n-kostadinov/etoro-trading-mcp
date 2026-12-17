@@ -3,8 +3,8 @@ import type { ToolCatalog } from "../catalog/types.js";
 
 const catalog = {
   "schemaVersion": 1,
-  "sourceVersion": "v1.465.1",
-  "sourceCanonicalSha256": "6db875cb0e039c1379b19990ef27f53539a6489bce92c7c8ddadb9ba9930b666",
+  "sourceVersion": "v1.471.0",
+  "sourceCanonicalSha256": "074799ec10ea351de91b40cc9c00372dc5198e15dd78bcc2479707c1363a69ef",
   "toolsets": [
     {
       "id": "agent-portfolios",
@@ -16,6 +16,12 @@ const catalog = {
       "id": "balances",
       "sourceTag": "Balances",
       "currentOperations": 6,
+      "legacyOperations": 0
+    },
+    {
+      "id": "beta-examples",
+      "sourceTag": "Beta examples",
+      "currentOperations": 2,
       "legacyOperations": 0
     },
     {
@@ -177,7 +183,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "a8f95a12-124c-4fde-86ac-37bcfc73acdd"
+              "ed7c66a9-1e80-40a3-ad6c-ac5d6864d91c"
             ],
             "format": "uuid",
             "type": "string"
@@ -468,7 +474,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "a8f95a12-124c-4fde-86ac-37bcfc73acdd"
+                  "ed7c66a9-1e80-40a3-ad6c-ac5d6864d91c"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -562,7 +568,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "c12730df-d472-4c53-9fe7-aa5ee5b2c526"
+              "a2742c5c-8de5-48f9-a706-aba052a7d062"
             ],
             "format": "uuid",
             "type": "string"
@@ -853,7 +859,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "c12730df-d472-4c53-9fe7-aa5ee5b2c526"
+                  "a2742c5c-8de5-48f9-a706-aba052a7d062"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -947,7 +953,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "e897fa86-c2c6-4bdd-9cfa-b4dea7136ce4"
+              "3760357d-fec2-46e3-b236-ef60e0d0b2b0"
             ],
             "format": "uuid",
             "type": "string"
@@ -1282,7 +1288,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "e897fa86-c2c6-4bdd-9cfa-b4dea7136ce4"
+                  "3760357d-fec2-46e3-b236-ef60e0d0b2b0"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -1338,7 +1344,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "e33a4c4f-f2fe-4286-b44e-94f040586702"
+              "1ec39949-ebc7-460a-84cb-95b41ddb3f74"
             ],
             "format": "uuid",
             "type": "string"
@@ -1673,7 +1679,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "e33a4c4f-f2fe-4286-b44e-94f040586702"
+                  "1ec39949-ebc7-460a-84cb-95b41ddb3f74"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -1729,7 +1735,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "89dc7c56-e688-4b71-9113-7ea3265ef79e"
+              "68c9ab27-0970-4795-849b-9cb8da3200f7"
             ],
             "format": "uuid",
             "type": "string"
@@ -1957,7 +1963,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "89dc7c56-e688-4b71-9113-7ea3265ef79e"
+                  "68c9ab27-0970-4795-849b-9cb8da3200f7"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -2061,7 +2067,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "5c4be1b6-ae2e-4c45-b977-c9cab89b4c65"
+              "733a92d3-c08a-4784-a0f4-ae92c9ab399a"
             ],
             "format": "uuid",
             "type": "string"
@@ -2289,7 +2295,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "5c4be1b6-ae2e-4c45-b977-c9cab89b4c65"
+                  "733a92d3-c08a-4784-a0f4-ae92c9ab399a"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -2393,7 +2399,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "b34d4050-76f1-43ab-b040-4f3092e140e1"
+              "d7aef0e8-2953-41fc-8815-caf7cf40e571"
             ],
             "format": "uuid",
             "type": "string"
@@ -2726,7 +2732,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "b34d4050-76f1-43ab-b040-4f3092e140e1"
+                  "d7aef0e8-2953-41fc-8815-caf7cf40e571"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -2875,7 +2881,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "d9d372ec-a10e-4db9-9fde-3dc5646856a0"
+              "0cca5cc6-b36d-4a82-bcdb-72eeddd6044a"
             ],
             "format": "uuid",
             "type": "string"
@@ -3168,7 +3174,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "d9d372ec-a10e-4db9-9fde-3dc5646856a0"
+                  "0cca5cc6-b36d-4a82-bcdb-72eeddd6044a"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -3295,7 +3301,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "e567386b-a4f9-470d-a800-b4e3a66959a1"
+              "85258401-80b0-4c3b-89f9-e60a4f81e422"
             ],
             "format": "uuid",
             "type": "string"
@@ -3604,7 +3610,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "e567386b-a4f9-470d-a800-b4e3a66959a1"
+                  "85258401-80b0-4c3b-89f9-e60a4f81e422"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -3715,7 +3721,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "c041881c-524a-42b3-8167-3d05c064a123"
+              "a311b2b3-6aa3-42bc-b4c8-3e4673ec0816"
             ],
             "format": "uuid",
             "type": "string"
@@ -4042,7 +4048,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "c041881c-524a-42b3-8167-3d05c064a123"
+                  "a311b2b3-6aa3-42bc-b4c8-3e4673ec0816"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -4175,7 +4181,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "27e06038-5121-45c5-8763-5c79cd2d9582"
+              "a9484748-9f3e-4d3e-a40b-72c08ef2335c"
             ],
             "format": "uuid",
             "type": "string"
@@ -4456,7 +4462,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "27e06038-5121-45c5-8763-5c79cd2d9582"
+                  "a9484748-9f3e-4d3e-a40b-72c08ef2335c"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -4596,7 +4602,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "c7e8c041-d08f-41d9-bd43-cb27b7b3253a"
+              "0d97495a-39cb-45f2-be2d-125f31bc6eb5"
             ],
             "format": "uuid",
             "type": "string"
@@ -4676,7 +4682,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "c7e8c041-d08f-41d9-bd43-cb27b7b3253a"
+                  "0d97495a-39cb-45f2-be2d-125f31bc6eb5"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -4733,7 +4739,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "07d1dc61-7353-4741-8361-7136601a37f9"
+              "b0eb094f-8f24-4149-997d-c64f61bfc297"
             ],
             "format": "uuid",
             "type": "string"
@@ -4904,7 +4910,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "07d1dc61-7353-4741-8361-7136601a37f9"
+                  "b0eb094f-8f24-4149-997d-c64f61bfc297"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -4999,7 +5005,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "836d3a6a-19d3-4143-aca7-9cd11d104f18"
+              "311e28b3-914e-4abc-a472-191f6dd3c91d"
             ],
             "format": "uuid",
             "type": "string"
@@ -5280,7 +5286,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "836d3a6a-19d3-4143-aca7-9cd11d104f18"
+                  "311e28b3-914e-4abc-a472-191f6dd3c91d"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -5397,7 +5403,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "fc469557-edfc-400e-80ef-03fc079bfe0f"
+              "d3d9b198-3558-466b-9d80-819d41f5f1a7"
             ],
             "format": "uuid",
             "type": "string"
@@ -5570,7 +5576,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "fc469557-edfc-400e-80ef-03fc079bfe0f"
+                  "d3d9b198-3558-466b-9d80-819d41f5f1a7"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -5710,7 +5716,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "5037c200-e435-4522-b3ab-00dc6e8cf007"
+              "3487dbc5-c531-42cd-823f-599d16e1c572"
             ],
             "format": "uuid",
             "type": "string"
@@ -5883,7 +5889,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "5037c200-e435-4522-b3ab-00dc6e8cf007"
+                  "3487dbc5-c531-42cd-823f-599d16e1c572"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -5963,7 +5969,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "ff95e8dd-24ac-4c22-906f-4726fcf30cd6"
+              "e659514a-1ef1-4a8c-8f91-d08d5f037565"
             ],
             "format": "uuid",
             "type": "string"
@@ -6177,7 +6183,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "ff95e8dd-24ac-4c22-906f-4726fcf30cd6"
+                  "e659514a-1ef1-4a8c-8f91-d08d5f037565"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -6300,7 +6306,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "8792afb9-ae43-46c0-9517-545b4f8944e3"
+              "513dd858-29c8-4c37-8c65-73e442bd91e6"
             ],
             "format": "uuid",
             "type": "string"
@@ -6523,7 +6529,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "8792afb9-ae43-46c0-9517-545b4f8944e3"
+                  "513dd858-29c8-4c37-8c65-73e442bd91e6"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -6646,7 +6652,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "7780adc7-a911-44b3-b943-34abfa6dfd56"
+              "b78210be-b234-40b8-afbd-f8091bd1b332"
             ],
             "format": "uuid",
             "type": "string"
@@ -6901,7 +6907,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "7780adc7-a911-44b3-b943-34abfa6dfd56"
+                  "b78210be-b234-40b8-afbd-f8091bd1b332"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -7169,7 +7175,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "1a467c71-d097-4fbb-b6f3-e614ab79caad"
+              "965c20ee-7f7a-4886-b6e9-58bc4982a03f"
             ],
             "format": "uuid",
             "type": "string"
@@ -7471,7 +7477,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "1a467c71-d097-4fbb-b6f3-e614ab79caad"
+                  "965c20ee-7f7a-4886-b6e9-58bc4982a03f"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -7739,7 +7745,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "2d23f14e-13ae-459a-9819-3ad62f04873d"
+              "3799b2bb-7360-4003-b493-4d55f57b373f"
             ],
             "format": "uuid",
             "type": "string"
@@ -7912,7 +7918,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "2d23f14e-13ae-459a-9819-3ad62f04873d"
+                  "3799b2bb-7360-4003-b493-4d55f57b373f"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -8052,7 +8058,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "8dd93b59-8dc5-4350-a859-e3f3cb2eebc4"
+              "d8302146-b659-4534-865e-0b5a059d8b3c"
             ],
             "format": "uuid",
             "type": "string"
@@ -8225,7 +8231,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "8dd93b59-8dc5-4350-a859-e3f3cb2eebc4"
+                  "d8302146-b659-4534-865e-0b5a059d8b3c"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -8305,7 +8311,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "307f0dc5-2559-4c41-a784-efdfc4016b74"
+              "f1213717-b03a-45be-ac86-29eaf64d3aea"
             ],
             "format": "uuid",
             "type": "string"
@@ -8519,7 +8525,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "307f0dc5-2559-4c41-a784-efdfc4016b74"
+                  "f1213717-b03a-45be-ac86-29eaf64d3aea"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -8642,7 +8648,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "d952b14f-7836-4665-897f-549b4d0379e2"
+              "88a89428-6a3b-4492-8888-90af2d333a56"
             ],
             "format": "uuid",
             "type": "string"
@@ -8865,7 +8871,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "d952b14f-7836-4665-897f-549b4d0379e2"
+                  "88a89428-6a3b-4492-8888-90af2d333a56"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -8988,7 +8994,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "9de52b9c-a97d-4d43-9977-4d817e46a108"
+              "5c4cffac-6c5c-42ba-b6c0-d3d1e8fd2c8a"
             ],
             "format": "uuid",
             "type": "string"
@@ -9243,7 +9249,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "9de52b9c-a97d-4d43-9977-4d817e46a108"
+                  "5c4cffac-6c5c-42ba-b6c0-d3d1e8fd2c8a"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -9511,7 +9517,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "14206b61-ea34-4806-920f-762c91ab560d"
+              "307bfed4-4d9f-4926-a69d-db312edeae77"
             ],
             "format": "uuid",
             "type": "string"
@@ -9813,7 +9819,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "14206b61-ea34-4806-920f-762c91ab560d"
+                  "307bfed4-4d9f-4926-a69d-db312edeae77"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -10081,7 +10087,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "1aa8faaa-bc3f-4503-bc75-9957d811c876"
+              "04fe771e-aa45-43e5-bee8-7d263e0f31e2"
             ],
             "format": "uuid",
             "type": "string"
@@ -10263,7 +10269,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "1aa8faaa-bc3f-4503-bc75-9957d811c876"
+                  "04fe771e-aa45-43e5-bee8-7d263e0f31e2"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -10322,7 +10328,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "2440babb-f655-4f20-85d6-1c48fcb1e25c"
+              "137b82ae-9c4c-41cf-a7c6-3afc30617ac5"
             ],
             "format": "uuid",
             "type": "string"
@@ -10509,7 +10515,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "2440babb-f655-4f20-85d6-1c48fcb1e25c"
+                  "137b82ae-9c4c-41cf-a7c6-3afc30617ac5"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -10568,7 +10574,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "9360339d-f6dc-4fce-a94e-9508fc0dcfe7"
+              "358869e7-018f-4f88-9dda-706b02fb2000"
             ],
             "format": "uuid",
             "type": "string"
@@ -10681,7 +10687,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "9360339d-f6dc-4fce-a94e-9508fc0dcfe7"
+                  "358869e7-018f-4f88-9dda-706b02fb2000"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -10737,7 +10743,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "52ace0db-22c4-494b-b677-5ecc04cf2a74"
+              "b7eb7297-7b87-4d72-8662-c46257181cfa"
             ],
             "format": "uuid",
             "type": "string"
@@ -11039,7 +11045,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "52ace0db-22c4-494b-b677-5ecc04cf2a74"
+                  "b7eb7297-7b87-4d72-8662-c46257181cfa"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -11095,7 +11101,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "266ef02a-63cf-45c5-a0ab-fc5b87f91dff"
+              "ce48a52d-c77b-4d94-bafe-d8c9a658e443"
             ],
             "format": "uuid",
             "type": "string"
@@ -11286,7 +11292,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "266ef02a-63cf-45c5-a0ab-fc5b87f91dff"
+                  "ce48a52d-c77b-4d94-bafe-d8c9a658e443"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -11349,7 +11355,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "700efac0-67f6-4cad-a232-4ba0e38686e4"
+              "4ab21edc-6a52-4f5e-9f0c-42acd460dc81"
             ],
             "format": "uuid",
             "type": "string"
@@ -11455,7 +11461,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "700efac0-67f6-4cad-a232-4ba0e38686e4"
+                  "4ab21edc-6a52-4f5e-9f0c-42acd460dc81"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -11514,7 +11520,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "fce3adcc-3a20-4676-8113-6de788ca8dc4"
+              "a69ff7e6-5f5b-46b7-b27b-2882f1e28591"
             ],
             "format": "uuid",
             "type": "string"
@@ -11620,7 +11626,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "fce3adcc-3a20-4676-8113-6de788ca8dc4"
+                  "a69ff7e6-5f5b-46b7-b27b-2882f1e28591"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -11679,7 +11685,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "633f33f3-69ba-4efe-b649-6271f0907376"
+              "db8e18a4-758b-4a77-80c0-38591c03d331"
             ],
             "format": "uuid",
             "type": "string"
@@ -11785,7 +11791,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "633f33f3-69ba-4efe-b649-6271f0907376"
+                  "db8e18a4-758b-4a77-80c0-38591c03d331"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -11844,7 +11850,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "6a5fc8ce-dc00-47b9-a1a8-52061b4e1bda"
+              "87759c33-cd34-4192-8a5c-e8c88e521bd9"
             ],
             "format": "uuid",
             "type": "string"
@@ -12095,7 +12101,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "6a5fc8ce-dc00-47b9-a1a8-52061b4e1bda"
+                  "87759c33-cd34-4192-8a5c-e8c88e521bd9"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -12154,7 +12160,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "fc51107f-b5d9-41a9-af1c-5fe28a60744b"
+              "10286948-c597-4c5d-a04a-0a0ad5d8f58e"
             ],
             "format": "uuid",
             "type": "string"
@@ -12467,7 +12473,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "fc51107f-b5d9-41a9-af1c-5fe28a60744b"
+                  "10286948-c597-4c5d-a04a-0a0ad5d8f58e"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -12526,7 +12532,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "04530496-15d4-43a4-8f60-eabee896b9cf"
+              "3c77124a-d6aa-45d8-9e91-e2647cb0be3e"
             ],
             "format": "uuid",
             "type": "string"
@@ -12632,7 +12638,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "04530496-15d4-43a4-8f60-eabee896b9cf"
+                  "3c77124a-d6aa-45d8-9e91-e2647cb0be3e"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -12691,7 +12697,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "180208e5-38f6-49d3-ad8c-ed0452025de1"
+              "bd54b9ca-07a9-49d0-8ec9-93e97d40361f"
             ],
             "format": "uuid",
             "type": "string"
@@ -12797,7 +12803,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "180208e5-38f6-49d3-ad8c-ed0452025de1"
+                  "bd54b9ca-07a9-49d0-8ec9-93e97d40361f"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -12856,7 +12862,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "5a668ea6-ee90-4329-9f4c-200c905574e7"
+              "870554e2-fbfa-425e-8e23-2a8f45faf86e"
             ],
             "format": "uuid",
             "type": "string"
@@ -12962,7 +12968,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "5a668ea6-ee90-4329-9f4c-200c905574e7"
+                  "870554e2-fbfa-425e-8e23-2a8f45faf86e"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -13021,7 +13027,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "69be45e0-b659-4463-9d8d-635d5a63d51a"
+              "f59b6a03-0e3c-4d09-bf9e-bff5255cb93c"
             ],
             "format": "uuid",
             "type": "string"
@@ -13272,7 +13278,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "69be45e0-b659-4463-9d8d-635d5a63d51a"
+                  "f59b6a03-0e3c-4d09-bf9e-bff5255cb93c"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -13331,7 +13337,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "d732b80b-3613-41d9-a2a0-0377f69caa48"
+              "33ae2530-5fdf-4725-8adf-da4b4536b60d"
             ],
             "format": "uuid",
             "type": "string"
@@ -13644,7 +13650,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "d732b80b-3613-41d9-a2a0-0377f69caa48"
+                  "33ae2530-5fdf-4725-8adf-da4b4536b60d"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -13703,7 +13709,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "de6b96be-d07d-4187-92a5-ef7c01009b02"
+              "1c3daa22-6dfa-4e5b-821c-9cb5092a106a"
             ],
             "format": "uuid",
             "type": "string"
@@ -13799,7 +13805,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "de6b96be-d07d-4187-92a5-ef7c01009b02"
+                  "1c3daa22-6dfa-4e5b-821c-9cb5092a106a"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -13861,7 +13867,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "72cbc898-0335-4bac-a0d6-9ed299ec8613"
+              "0bc3a996-8e12-4137-9269-212c5f41a051"
             ],
             "format": "uuid",
             "type": "string"
@@ -13968,7 +13974,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "72cbc898-0335-4bac-a0d6-9ed299ec8613"
+                  "0bc3a996-8e12-4137-9269-212c5f41a051"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -14150,7 +14156,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "6294025c-82a5-47fd-b1d6-df2f8df35e64"
+              "63a404e5-033a-420e-9e2b-4fce95ca367d"
             ],
             "format": "uuid",
             "type": "string"
@@ -14434,7 +14440,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "6294025c-82a5-47fd-b1d6-df2f8df35e64"
+                  "63a404e5-033a-420e-9e2b-4fce95ca367d"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -14496,7 +14502,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "e42a01f0-cbb7-4cce-b9f7-5f04b5a85841"
+              "3aa5f3d2-5fc3-4fb7-8149-8a3d27fb23b1"
             ],
             "format": "uuid",
             "type": "string"
@@ -14646,7 +14652,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "e42a01f0-cbb7-4cce-b9f7-5f04b5a85841"
+                  "3aa5f3d2-5fc3-4fb7-8149-8a3d27fb23b1"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -14702,7 +14708,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "ca3374e9-95db-4a24-8a8e-691c0d5c25fd"
+              "608e7a51-d052-4de8-935d-b83aa0951265"
             ],
             "format": "uuid",
             "type": "string"
@@ -15232,7 +15238,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "ca3374e9-95db-4a24-8a8e-691c0d5c25fd"
+                  "608e7a51-d052-4de8-935d-b83aa0951265"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -15285,7 +15291,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "d00496d7-d652-4605-be0c-be7907db63db"
+              "34bf198b-b118-4537-8c8e-8d2b8dc2e168"
             ],
             "format": "uuid",
             "type": "string"
@@ -15815,7 +15821,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "d00496d7-d652-4605-be0c-be7907db63db"
+                  "34bf198b-b118-4537-8c8e-8d2b8dc2e168"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -15868,7 +15874,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "3ee8c3bb-c16c-4489-bc8c-9a30890a92ce"
+              "cefb6129-7497-48d8-89b0-c5dcd07a2bae"
             ],
             "format": "uuid",
             "type": "string"
@@ -16053,7 +16059,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "3ee8c3bb-c16c-4489-bc8c-9a30890a92ce"
+                  "cefb6129-7497-48d8-89b0-c5dcd07a2bae"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -16109,7 +16115,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "a1f0d83d-dba2-4db1-8370-75d61cbd4582"
+              "f1a470c7-e8c0-48f5-9da1-c70874016910"
             ],
             "format": "uuid",
             "type": "string"
@@ -16667,7 +16673,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "a1f0d83d-dba2-4db1-8370-75d61cbd4582"
+                  "f1a470c7-e8c0-48f5-9da1-c70874016910"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -16738,7 +16744,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "c2437d26-aefd-4c79-a4bd-58f4ea14815f"
+              "a474c359-8785-42ad-ab45-e7e0466dc3e8"
             ],
             "format": "uuid",
             "type": "string"
@@ -17313,7 +17319,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "c2437d26-aefd-4c79-a4bd-58f4ea14815f"
+                  "a474c359-8785-42ad-ab45-e7e0466dc3e8"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -17387,7 +17393,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "2b3548c7-8651-4c59-a4e3-1cec55b0a571"
+              "09efe21d-fbfb-41fa-884e-36f8bfff2a71"
             ],
             "format": "uuid",
             "type": "string"
@@ -17929,7 +17935,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "2b3548c7-8651-4c59-a4e3-1cec55b0a571"
+                  "09efe21d-fbfb-41fa-884e-36f8bfff2a71"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -17982,7 +17988,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "71e59f66-176d-4454-86df-5de1c6f7d5c1"
+              "09e182ee-f4f5-4069-9b05-b1cd8b87c24c"
             ],
             "format": "uuid",
             "type": "string"
@@ -18550,7 +18556,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "71e59f66-176d-4454-86df-5de1c6f7d5c1"
+                  "09e182ee-f4f5-4069-9b05-b1cd8b87c24c"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -18600,6 +18606,472 @@ const catalog = {
       }
     },
     {
+      "operationId": "getBetaExampleBar",
+      "method": "GET",
+      "path": "/api/v1/beta-example/bar",
+      "tags": [
+        "Beta examples"
+      ],
+      "summary": "Beta example route (end-to-end run)",
+      "description": "**Rate limit:** 60 requests per 60 seconds. This is the **default shared quota** — it is shared with every other endpoint that has no dedicated limit, so requests across those endpoints all draw from the same budget.\n\n---\n\nDummy beta example route for the end-to-end beta flow run: added as beta, approved in the docs, then promoted to official and deprecated. Returns the same authenticated user profile as GET /api/v1/me.",
+      "sourceDeprecated": false,
+      "readOnlyExtension": false,
+      "realMoneyExtension": false,
+      "parameters": [
+        {
+          "name": "x-request-id",
+          "in": "header",
+          "required": true,
+          "deprecated": false,
+          "description": "A unique request identifier.",
+          "style": "simple",
+          "explode": false,
+          "allowReserved": false,
+          "allowEmptyValue": false,
+          "schema": {
+            "examples": [
+              "d765ae0f-f3a9-4c7d-b8d3-623af8c4eece"
+            ],
+            "format": "uuid",
+            "type": "string"
+          }
+        }
+      ],
+      "requestBody": null,
+      "responses": [
+        {
+          "status": "200",
+          "description": "OK",
+          "mediaType": "application/json",
+          "schema": {
+            "$ref": "#/$defs/BetaExampleResponse",
+            "$defs": {
+              "BetaExampleResponse": {
+                "description": "Profile of the authenticated user across eToro account types, including granted OAuth scopes.",
+                "properties": {
+                  "avatarUrl": {
+                    "description": "Absolute URL of the user's profile avatar image.",
+                    "type": [
+                      "string",
+                      "null"
+                    ]
+                  },
+                  "dateOfBirth": {
+                    "description": "Date of birth (yyyy-MM-dd). Omitted when the user has no date of birth on record.",
+                    "type": "string"
+                  },
+                  "demoCid": {
+                    "description": "Demo account Customer ID - the identifier for the user's virtual/demo trading account.",
+                    "type": "integer"
+                  },
+                  "firstName": {
+                    "description": "The user's first name.",
+                    "type": [
+                      "string",
+                      "null"
+                    ]
+                  },
+                  "gcid": {
+                    "description": "Global Customer ID - the unique identifier for the user across all eToro systems.",
+                    "type": "integer"
+                  },
+                  "gender": {
+                    "description": "Gender. Possible values: 0 (Unknown), 1 (Male), 2 (Female). Omitted when the user has no gender on record.",
+                    "type": "integer"
+                  },
+                  "language": {
+                    "description": "Language ID (e.g. 1 = English, 2 = German).",
+                    "type": "integer"
+                  },
+                  "lastName": {
+                    "description": "The user's last name.",
+                    "type": [
+                      "string",
+                      "null"
+                    ]
+                  },
+                  "middleName": {
+                    "description": "The user's middle name.",
+                    "type": [
+                      "string",
+                      "null"
+                    ]
+                  },
+                  "playerLevel": {
+                    "description": "Player level. Possible values: 1 (Bronze), 2 (Platinum), 3 (Gold), 4 (Internal), 5 (Silver), 6 (PlatinumPlus), 7 (Diamond).",
+                    "type": "integer"
+                  },
+                  "realCid": {
+                    "description": "Real account Customer ID - the identifier for the user's real trading account.",
+                    "type": "integer"
+                  },
+                  "scopes": {
+                    "description": "OAuth scopes granted to the authenticated token.",
+                    "items": {
+                      "type": "string"
+                    },
+                    "type": "array"
+                  },
+                  "username": {
+                    "description": "The user's unique username.",
+                    "type": "string"
+                  }
+                },
+                "required": [
+                  "gcid",
+                  "realCid",
+                  "demoCid",
+                  "username",
+                  "playerLevel",
+                  "language",
+                  "scopes"
+                ],
+                "type": "object"
+              }
+            }
+          }
+        },
+        {
+          "status": "401",
+          "description": "Unauthorized - Missing or invalid authentication credentials",
+          "mediaType": null,
+          "schema": null
+        },
+        {
+          "status": "403",
+          "description": "Forbidden - Insufficient permissions",
+          "mediaType": null,
+          "schema": null
+        },
+        {
+          "status": "429",
+          "description": "Too Many Requests — the shared rate limit (60 requests / 60s) was exceeded.",
+          "mediaType": null,
+          "schema": null
+        }
+      ],
+      "security": [
+        {
+          "apiKeyAuth": [],
+          "userKeyAuth": []
+        },
+        {
+          "oauth2": [
+            "etoro-public:real:read"
+          ]
+        },
+        {
+          "oauth2": [
+            "etoro-public:demo:read"
+          ]
+        },
+        {
+          "oauth2": [
+            "etoro-public:real:write"
+          ]
+        },
+        {
+          "oauth2": [
+            "etoro-public:demo:write"
+          ]
+        },
+        {
+          "oauth2": [
+            "etoro-public:user-info:read"
+          ]
+        }
+      ],
+      "rateLimit": {
+        "limit": 60,
+        "window": 60,
+        "shared": true,
+        "defaultPool": true,
+        "sharedWith": []
+      },
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "headers": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "x-request-id": {
+                "examples": [
+                  "d765ae0f-f3a9-4c7d-b8d3-623af8c4eece"
+                ],
+                "format": "uuid",
+                "type": "string"
+              }
+            }
+          }
+        }
+      },
+      "toolsetId": "beta-examples",
+      "deprecated": false,
+      "replacementOperationId": null,
+      "readOnly": true,
+      "realMoneyMutation": false,
+      "oauthScopeAlternatives": [
+        [
+          "etoro-public:real:read"
+        ],
+        [
+          "etoro-public:demo:read"
+        ],
+        [
+          "etoro-public:real:write"
+        ],
+        [
+          "etoro-public:demo:write"
+        ],
+        [
+          "etoro-public:user-info:read"
+        ]
+      ],
+      "descriptionForTool": "Beta example route (end-to-end run)\n\nGET /api/v1/beta-example/bar\n\n**Rate limit:** 60 requests per 60 seconds. This is the **default shared quota** — it is shared with every other endpoint that has no dedicated limit, so requests across those endpoints all draw from the same budget.\n\n---\n\nDummy beta example route for the end-to-end beta flow run: added as beta, approved in the docs, then promoted to official and deprecated. Returns the same authenticated user profile as GET /api/v1/me.\n\nToolset source tag: Beta examples.\n\nOAuth scope alternatives (any one listed alternative): etoro-public:real:read OR etoro-public:demo:read OR etoro-public:real:write OR etoro-public:demo:write OR etoro-public:user-info:read.\n\nRate limit: 60 requests per 60 seconds in the default shared pool.\n\nx-request-id is generated when omitted. Reuse the returned request ID when checking an ambiguous outcome; non-idempotent mutations are not automatically retried.",
+      "annotations": {
+        "title": "Beta example route (end-to-end run)",
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": true,
+        "openWorldHint": true
+      }
+    },
+    {
+      "operationId": "getBetaExampleFoo",
+      "method": "GET",
+      "path": "/api/v1/beta-example/foo",
+      "tags": [
+        "Beta examples"
+      ],
+      "summary": "Beta example route (public docs)",
+      "description": "**Rate limit:** 60 requests per 60 seconds. This is the **default shared quota** — it is shared with every other endpoint that has no dedicated limit, so requests across those endpoints all draw from the same budget.\n\n---\n\nDummy beta example route on the beta docs site: it is excluded from the default public document and appears only when the document is requested with `?isBeta=true`. Returns the same authenticated user profile as GET /api/v1/me.",
+      "sourceDeprecated": false,
+      "readOnlyExtension": false,
+      "realMoneyExtension": false,
+      "parameters": [
+        {
+          "name": "x-request-id",
+          "in": "header",
+          "required": true,
+          "deprecated": false,
+          "description": "A unique request identifier.",
+          "style": "simple",
+          "explode": false,
+          "allowReserved": false,
+          "allowEmptyValue": false,
+          "schema": {
+            "examples": [
+              "45359deb-09ec-4b8a-8262-1db22444b904"
+            ],
+            "format": "uuid",
+            "type": "string"
+          }
+        }
+      ],
+      "requestBody": null,
+      "responses": [
+        {
+          "status": "200",
+          "description": "OK",
+          "mediaType": "application/json",
+          "schema": {
+            "$ref": "#/$defs/BetaExampleResponse",
+            "$defs": {
+              "BetaExampleResponse": {
+                "description": "Profile of the authenticated user across eToro account types, including granted OAuth scopes.",
+                "properties": {
+                  "avatarUrl": {
+                    "description": "Absolute URL of the user's profile avatar image.",
+                    "type": [
+                      "string",
+                      "null"
+                    ]
+                  },
+                  "dateOfBirth": {
+                    "description": "Date of birth (yyyy-MM-dd). Omitted when the user has no date of birth on record.",
+                    "type": "string"
+                  },
+                  "demoCid": {
+                    "description": "Demo account Customer ID - the identifier for the user's virtual/demo trading account.",
+                    "type": "integer"
+                  },
+                  "firstName": {
+                    "description": "The user's first name.",
+                    "type": [
+                      "string",
+                      "null"
+                    ]
+                  },
+                  "gcid": {
+                    "description": "Global Customer ID - the unique identifier for the user across all eToro systems.",
+                    "type": "integer"
+                  },
+                  "gender": {
+                    "description": "Gender. Possible values: 0 (Unknown), 1 (Male), 2 (Female). Omitted when the user has no gender on record.",
+                    "type": "integer"
+                  },
+                  "language": {
+                    "description": "Language ID (e.g. 1 = English, 2 = German).",
+                    "type": "integer"
+                  },
+                  "lastName": {
+                    "description": "The user's last name.",
+                    "type": [
+                      "string",
+                      "null"
+                    ]
+                  },
+                  "middleName": {
+                    "description": "The user's middle name.",
+                    "type": [
+                      "string",
+                      "null"
+                    ]
+                  },
+                  "playerLevel": {
+                    "description": "Player level. Possible values: 1 (Bronze), 2 (Platinum), 3 (Gold), 4 (Internal), 5 (Silver), 6 (PlatinumPlus), 7 (Diamond).",
+                    "type": "integer"
+                  },
+                  "realCid": {
+                    "description": "Real account Customer ID - the identifier for the user's real trading account.",
+                    "type": "integer"
+                  },
+                  "scopes": {
+                    "description": "OAuth scopes granted to the authenticated token.",
+                    "items": {
+                      "type": "string"
+                    },
+                    "type": "array"
+                  },
+                  "username": {
+                    "description": "The user's unique username.",
+                    "type": "string"
+                  }
+                },
+                "required": [
+                  "gcid",
+                  "realCid",
+                  "demoCid",
+                  "username",
+                  "playerLevel",
+                  "language",
+                  "scopes"
+                ],
+                "type": "object"
+              }
+            }
+          }
+        },
+        {
+          "status": "401",
+          "description": "Unauthorized - Missing or invalid authentication credentials",
+          "mediaType": null,
+          "schema": null
+        },
+        {
+          "status": "403",
+          "description": "Forbidden - Insufficient permissions",
+          "mediaType": null,
+          "schema": null
+        },
+        {
+          "status": "429",
+          "description": "Too Many Requests — the shared rate limit (60 requests / 60s) was exceeded.",
+          "mediaType": null,
+          "schema": null
+        }
+      ],
+      "security": [
+        {
+          "apiKeyAuth": [],
+          "userKeyAuth": []
+        },
+        {
+          "oauth2": [
+            "etoro-public:real:read"
+          ]
+        },
+        {
+          "oauth2": [
+            "etoro-public:demo:read"
+          ]
+        },
+        {
+          "oauth2": [
+            "etoro-public:real:write"
+          ]
+        },
+        {
+          "oauth2": [
+            "etoro-public:demo:write"
+          ]
+        },
+        {
+          "oauth2": [
+            "etoro-public:user-info:read"
+          ]
+        }
+      ],
+      "rateLimit": {
+        "limit": 60,
+        "window": 60,
+        "shared": true,
+        "defaultPool": true,
+        "sharedWith": []
+      },
+      "inputSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "headers": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "x-request-id": {
+                "examples": [
+                  "45359deb-09ec-4b8a-8262-1db22444b904"
+                ],
+                "format": "uuid",
+                "type": "string"
+              }
+            }
+          }
+        }
+      },
+      "toolsetId": "beta-examples",
+      "deprecated": false,
+      "replacementOperationId": null,
+      "readOnly": true,
+      "realMoneyMutation": false,
+      "oauthScopeAlternatives": [
+        [
+          "etoro-public:real:read"
+        ],
+        [
+          "etoro-public:demo:read"
+        ],
+        [
+          "etoro-public:real:write"
+        ],
+        [
+          "etoro-public:demo:write"
+        ],
+        [
+          "etoro-public:user-info:read"
+        ]
+      ],
+      "descriptionForTool": "Beta example route (public docs)\n\nGET /api/v1/beta-example/foo\n\n**Rate limit:** 60 requests per 60 seconds. This is the **default shared quota** — it is shared with every other endpoint that has no dedicated limit, so requests across those endpoints all draw from the same budget.\n\n---\n\nDummy beta example route on the beta docs site: it is excluded from the default public document and appears only when the document is requested with `?isBeta=true`. Returns the same authenticated user profile as GET /api/v1/me.\n\nToolset source tag: Beta examples.\n\nOAuth scope alternatives (any one listed alternative): etoro-public:real:read OR etoro-public:demo:read OR etoro-public:real:write OR etoro-public:demo:write OR etoro-public:user-info:read.\n\nRate limit: 60 requests per 60 seconds in the default shared pool.\n\nx-request-id is generated when omitted. Reuse the returned request ID when checking an ambiguous outcome; non-idempotent mutations are not automatically retried.",
+      "annotations": {
+        "title": "Beta example route (public docs)",
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": true,
+        "openWorldHint": true
+      }
+    },
+    {
       "operationId": "getClubs",
       "method": "GET",
       "path": "/api/v1/clubs",
@@ -18624,7 +19096,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "859199fb-b78e-4cf7-8be9-a69d31933bcd"
+              "1c89659a-a82e-4978-8ff9-b96fbd8acdff"
             ],
             "format": "uuid",
             "type": "string"
@@ -19394,7 +19866,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "859199fb-b78e-4cf7-8be9-a69d31933bcd"
+                  "1c89659a-a82e-4978-8ff9-b96fbd8acdff"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -19447,7 +19919,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "df08e0fa-0687-4d06-be90-a13fc8b4cc30"
+              "611fa39c-9d28-4c2e-8187-1249f45e3f6a"
             ],
             "format": "uuid",
             "type": "string"
@@ -19746,7 +20218,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "df08e0fa-0687-4d06-be90-a13fc8b4cc30"
+                  "611fa39c-9d28-4c2e-8187-1249f45e3f6a"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -19811,7 +20283,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "4ac1c666-7b35-419c-8e80-4309d89d381c"
+              "250622e9-d9f4-4b9c-bf76-afd5906a8f94"
             ],
             "format": "uuid",
             "type": "string"
@@ -20110,7 +20582,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "4ac1c666-7b35-419c-8e80-4309d89d381c"
+                  "250622e9-d9f4-4b9c-bf76-afd5906a8f94"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -20175,7 +20647,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "2bc7194b-dfb4-4a54-a7c7-23b5c8675044"
+              "a2382011-0f49-4062-9500-9802bff69159"
             ],
             "format": "uuid",
             "type": "string"
@@ -20415,7 +20887,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "2bc7194b-dfb4-4a54-a7c7-23b5c8675044"
+                  "a2382011-0f49-4062-9500-9802bff69159"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -20689,7 +21161,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "fbc35ccb-555c-440d-954b-100771ee6d40"
+              "c39c0775-c877-4523-b3fe-35d5502f329d"
             ],
             "format": "uuid",
             "type": "string"
@@ -20929,7 +21401,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "fbc35ccb-555c-440d-954b-100771ee6d40"
+                  "c39c0775-c877-4523-b3fe-35d5502f329d"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -21203,7 +21675,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "c0c5a787-3697-4519-88fe-0197ce1b7a1e"
+              "736f52c3-7f50-4ca0-855e-9f12a364634e"
             ],
             "format": "uuid",
             "type": "string"
@@ -21363,7 +21835,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "c0c5a787-3697-4519-88fe-0197ce1b7a1e"
+                  "736f52c3-7f50-4ca0-855e-9f12a364634e"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -21431,7 +21903,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "ffe9b3db-804f-4738-821b-c0521bdb1d6d"
+              "18d2e84d-3b81-49eb-843b-c550cd88981b"
             ],
             "format": "uuid",
             "type": "string"
@@ -21984,7 +22456,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "ffe9b3db-804f-4738-821b-c0521bdb1d6d"
+                  "18d2e84d-3b81-49eb-843b-c550cd88981b"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -22055,7 +22527,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "f98a5a18-79b1-45c0-813b-44c279288707"
+              "dc01aa69-31ec-4637-b6ad-285f2469fc18"
             ],
             "format": "uuid",
             "type": "string"
@@ -22456,7 +22928,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "f98a5a18-79b1-45c0-813b-44c279288707"
+                  "dc01aa69-31ec-4637-b6ad-285f2469fc18"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -22510,7 +22982,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "90e7bfd0-1713-4d6c-825e-cde856324bed"
+              "beb918dc-6541-493f-a6b1-bffa3ba12536"
             ],
             "format": "uuid",
             "type": "string"
@@ -23065,7 +23537,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "90e7bfd0-1713-4d6c-825e-cde856324bed"
+                  "beb918dc-6541-493f-a6b1-bffa3ba12536"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -23139,7 +23611,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "0b755c1d-db9f-49e2-94bb-fc20c3835182"
+              "b7435527-c56c-475d-8a1d-f0050dcc3393"
             ],
             "format": "uuid",
             "type": "string"
@@ -23667,7 +24139,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "0b755c1d-db9f-49e2-94bb-fc20c3835182"
+                  "b7435527-c56c-475d-8a1d-f0050dcc3393"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -23720,7 +24192,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "a491996e-9632-46d2-a21f-12af0ebd51af"
+              "767921cc-ec0b-47dd-93a5-a2047e3556b2"
             ],
             "format": "uuid",
             "type": "string"
@@ -24274,7 +24746,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "a491996e-9632-46d2-a21f-12af0ebd51af"
+                  "767921cc-ec0b-47dd-93a5-a2047e3556b2"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -24348,7 +24820,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "950c47a9-4e23-4edc-8fc1-127b97125dbc"
+              "5d239c5a-046e-4efa-ae05-0505b5a7e3e6"
             ],
             "format": "uuid",
             "type": "string"
@@ -24475,7 +24947,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "950c47a9-4e23-4edc-8fc1-127b97125dbc"
+                  "5d239c5a-046e-4efa-ae05-0505b5a7e3e6"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -24531,7 +25003,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "89aa5452-ac3c-4417-9152-8416fa0a7e15"
+              "d4082875-0f1f-483c-8ccc-1c39ab6d88bd"
             ],
             "format": "uuid",
             "type": "string"
@@ -24920,7 +25392,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "89aa5452-ac3c-4417-9152-8416fa0a7e15"
+                  "d4082875-0f1f-483c-8ccc-1c39ab6d88bd"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -25022,7 +25494,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "6910f45f-f2b1-4855-8e7c-b11dc1cfcf16"
+              "fbda5aa8-3275-4074-9f80-076d8da45073"
             ],
             "format": "uuid",
             "type": "string"
@@ -25411,7 +25883,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "6910f45f-f2b1-4855-8e7c-b11dc1cfcf16"
+                  "fbda5aa8-3275-4074-9f80-076d8da45073"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -25513,7 +25985,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "f4485df8-a319-4b8d-b73c-987ccc536103"
+              "91a3495f-f89b-4efc-82b7-1d2c2375c582"
             ],
             "format": "uuid",
             "type": "string"
@@ -25851,7 +26323,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "f4485df8-a319-4b8d-b73c-987ccc536103"
+                  "91a3495f-f89b-4efc-82b7-1d2c2375c582"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -25919,7 +26391,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "eaaf9486-a28d-4afe-a18f-beaae9bdf2dc"
+              "8f7e7286-8a34-4e0b-b3b8-b9f117befd32"
             ],
             "format": "uuid",
             "type": "string"
@@ -26032,7 +26504,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "eaaf9486-a28d-4afe-a18f-beaae9bdf2dc"
+                  "8f7e7286-8a34-4e0b-b3b8-b9f117befd32"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -26083,7 +26555,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "8e248983-c780-449e-bdec-88b6425986e4"
+              "e6630bc6-c274-4ca4-85a4-fa0e05bc91fb"
             ],
             "format": "uuid",
             "type": "string"
@@ -26320,7 +26792,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "8e248983-c780-449e-bdec-88b6425986e4"
+                  "e6630bc6-c274-4ca4-85a4-fa0e05bc91fb"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -26371,7 +26843,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "4e055930-fd9b-4060-a89d-274125262966"
+              "5b90f31d-dbc4-4954-aedf-5267e719586e"
             ],
             "format": "uuid",
             "type": "string"
@@ -26652,7 +27124,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "4e055930-fd9b-4060-a89d-274125262966"
+                  "5b90f31d-dbc4-4954-aedf-5267e719586e"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -26706,7 +27178,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "d5d1172f-13d6-4677-bc0e-8f5e586390d8"
+              "ae8536b7-754c-4ffa-bbe2-0fc637b3f8d9"
             ],
             "format": "uuid",
             "type": "string"
@@ -26846,7 +27318,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "d5d1172f-13d6-4677-bc0e-8f5e586390d8"
+                  "ae8536b7-754c-4ffa-bbe2-0fc637b3f8d9"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -26897,7 +27369,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "37f4a24a-9527-4578-92e6-7f749dfc9946"
+              "31f989d6-455c-4e1f-ac2f-246277eef511"
             ],
             "format": "uuid",
             "type": "string"
@@ -27090,7 +27562,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "37f4a24a-9527-4578-92e6-7f749dfc9946"
+                  "31f989d6-455c-4e1f-ac2f-246277eef511"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -27144,7 +27616,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "18308938-092a-4df3-b3a8-e2b1aff45ba5"
+              "5dcfa359-5f47-4937-8b0d-a9ea024311aa"
             ],
             "format": "uuid",
             "type": "string"
@@ -27257,7 +27729,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "18308938-092a-4df3-b3a8-e2b1aff45ba5"
+                  "5dcfa359-5f47-4937-8b0d-a9ea024311aa"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -27308,7 +27780,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "b49c1096-c650-4090-88de-e1080520ed57"
+              "a7034596-6814-4e6c-abe1-c912f7d4cc4f"
             ],
             "format": "uuid",
             "type": "string"
@@ -27740,7 +28212,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "b49c1096-c650-4090-88de-e1080520ed57"
+                  "a7034596-6814-4e6c-abe1-c912f7d4cc4f"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -27794,7 +28266,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "3bc66fdc-5d2a-4d91-9804-02f60cd62cac"
+              "21c79be7-2e1f-4b28-b129-740c9520e6a3"
             ],
             "format": "uuid",
             "type": "string"
@@ -27907,7 +28379,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "3bc66fdc-5d2a-4d91-9804-02f60cd62cac"
+                  "21c79be7-2e1f-4b28-b129-740c9520e6a3"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -27958,7 +28430,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "88905841-780f-4a63-8546-80bb0f29d059"
+              "b26f262a-20fa-4a67-9f28-ef94d6013e89"
             ],
             "format": "uuid",
             "type": "string"
@@ -28104,7 +28576,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "88905841-780f-4a63-8546-80bb0f29d059"
+                  "b26f262a-20fa-4a67-9f28-ef94d6013e89"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -28175,7 +28647,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "2f0cbdb4-7ac5-4487-a7b9-7c1fdafc99bf"
+              "ce8c1083-04f7-4885-94dc-ecd86c64f04e"
             ],
             "format": "uuid",
             "type": "string"
@@ -28343,7 +28815,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "2f0cbdb4-7ac5-4487-a7b9-7c1fdafc99bf"
+                  "ce8c1083-04f7-4885-94dc-ecd86c64f04e"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -28408,7 +28880,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "826e563d-bd06-4c26-b6b1-5a13b793147e"
+              "eacbe14e-12bf-4ff3-9b20-a6754c8ca6bc"
             ],
             "format": "uuid",
             "type": "string"
@@ -28857,7 +29329,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "826e563d-bd06-4c26-b6b1-5a13b793147e"
+                  "eacbe14e-12bf-4ff3-9b20-a6754c8ca6bc"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -28954,7 +29426,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "10a4a876-f85c-40eb-8d68-1caa2b931031"
+              "cc9c4407-e9e9-4b7f-b331-96949bf546bd"
             ],
             "format": "uuid",
             "type": "string"
@@ -29015,7 +29487,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "10a4a876-f85c-40eb-8d68-1caa2b931031"
+                  "cc9c4407-e9e9-4b7f-b331-96949bf546bd"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -29071,7 +29543,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "7864ebb4-d2d9-49dc-af02-37e8f90f7a07"
+              "eb6132f8-6743-49de-897b-cb0bbf0572ed"
             ],
             "format": "uuid",
             "type": "string"
@@ -29252,7 +29724,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "7864ebb4-d2d9-49dc-af02-37e8f90f7a07"
+                  "eb6132f8-6743-49de-897b-cb0bbf0572ed"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -29305,7 +29777,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "a310e062-8116-405e-a43d-d300ce005e18"
+              "3d8dedc2-4742-4823-a78d-29cfb55b8300"
             ],
             "format": "uuid",
             "type": "string"
@@ -29466,7 +29938,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "a310e062-8116-405e-a43d-d300ce005e18"
+                  "3d8dedc2-4742-4823-a78d-29cfb55b8300"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -29525,7 +29997,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "193f8841-a87e-4d10-9e82-612ce0cc9bc0"
+              "054f12d1-5539-4f28-8e51-4b521e225f84"
             ],
             "format": "uuid",
             "type": "string"
@@ -29892,7 +30364,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "193f8841-a87e-4d10-9e82-612ce0cc9bc0"
+                  "054f12d1-5539-4f28-8e51-4b521e225f84"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -29946,7 +30418,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "57d5c6cc-6dcf-47cb-8e7e-0e50bbf75560"
+              "f6b55aae-4899-4af5-ae12-c8d26f3e580f"
             ],
             "format": "uuid",
             "type": "string"
@@ -30419,7 +30891,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "57d5c6cc-6dcf-47cb-8e7e-0e50bbf75560"
+                  "f6b55aae-4899-4af5-ae12-c8d26f3e580f"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -30494,7 +30966,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "f0b715e7-3156-4e03-9dc8-4319933532c7"
+              "f7ae38e2-6908-43f3-a29f-4dbbaf160cdd"
             ],
             "format": "uuid",
             "type": "string"
@@ -30984,7 +31456,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "f0b715e7-3156-4e03-9dc8-4319933532c7"
+                  "f7ae38e2-6908-43f3-a29f-4dbbaf160cdd"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -31038,7 +31510,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "09101d55-4a87-4678-b430-33cc8493cd44"
+              "00bc3899-d671-4e27-aaef-320d182d96ec"
             ],
             "format": "uuid",
             "type": "string"
@@ -31698,7 +32170,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "09101d55-4a87-4678-b430-33cc8493cd44"
+                  "00bc3899-d671-4e27-aaef-320d182d96ec"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -31772,7 +32244,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "479ce07d-ce7c-47f4-951e-d47f56cb192c"
+              "d70d1101-1258-4019-82b8-9bc54747fa2c"
             ],
             "format": "uuid",
             "type": "string"
@@ -31971,7 +32443,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "479ce07d-ce7c-47f4-951e-d47f56cb192c"
+                  "d70d1101-1258-4019-82b8-9bc54747fa2c"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -32025,7 +32497,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "eb8967b5-217f-48fe-b2e1-118f4b0467d8"
+              "c79fb19b-daed-448f-9f91-88cb66ee5d4c"
             ],
             "format": "uuid",
             "type": "string"
@@ -32412,7 +32884,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "eb8967b5-217f-48fe-b2e1-118f4b0467d8"
+                  "c79fb19b-daed-448f-9f91-88cb66ee5d4c"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -32465,7 +32937,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "ab232b0e-17d5-48fd-8732-0bcbf93efbaf"
+              "348b6a85-2924-414b-bc25-d85bd98c504d"
             ],
             "format": "uuid",
             "type": "string"
@@ -32770,7 +33242,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "ab232b0e-17d5-48fd-8732-0bcbf93efbaf"
+                  "348b6a85-2924-414b-bc25-d85bd98c504d"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -32838,7 +33310,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "c0506d1a-2e86-4372-8e05-b2c4b01c41a8"
+              "caac46c5-b67b-42f5-9d14-56aedb7109e1"
             ],
             "format": "uuid",
             "type": "string"
@@ -32928,7 +33400,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "c0506d1a-2e86-4372-8e05-b2c4b01c41a8"
+                  "caac46c5-b67b-42f5-9d14-56aedb7109e1"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -32984,7 +33456,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "800b06a1-0a16-49d6-b3b7-1a745be14e9a"
+              "4f437770-0c6c-4a5f-8773-5acffee5298e"
             ],
             "format": "uuid",
             "type": "string"
@@ -33394,7 +33866,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "800b06a1-0a16-49d6-b3b7-1a745be14e9a"
+                  "4f437770-0c6c-4a5f-8773-5acffee5298e"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -33459,7 +33931,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "fcf36dd8-ac9b-4ad2-bef3-49fb0a8c35f4"
+              "67bb1209-9211-46d8-a81b-934057cc9514"
             ],
             "format": "uuid",
             "type": "string"
@@ -33668,7 +34140,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "fcf36dd8-ac9b-4ad2-bef3-49fb0a8c35f4"
+                  "67bb1209-9211-46d8-a81b-934057cc9514"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -33724,7 +34196,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "3f739bd0-b0bc-4c9a-9fe1-e93690cb6f07"
+              "ac63de30-d040-49f6-a901-96d7db7fe8ae"
             ],
             "format": "uuid",
             "type": "string"
@@ -33859,7 +34331,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "3f739bd0-b0bc-4c9a-9fe1-e93690cb6f07"
+                  "ac63de30-d040-49f6-a901-96d7db7fe8ae"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -33915,7 +34387,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "37a1acfb-6d4d-4d0f-b6e5-1d6a2ce37297"
+              "40daf99c-e573-40bd-b528-38adbb6dcb68"
             ],
             "format": "uuid",
             "type": "string"
@@ -34338,7 +34810,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "37a1acfb-6d4d-4d0f-b6e5-1d6a2ce37297"
+                  "40daf99c-e573-40bd-b528-38adbb6dcb68"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -34403,7 +34875,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "46d297fa-80f4-4d9d-ae8f-3fbb6d4fb111"
+              "fcedd40e-7be5-425f-a5a2-9bf696286961"
             ],
             "format": "uuid",
             "type": "string"
@@ -35006,7 +35478,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "46d297fa-80f4-4d9d-ae8f-3fbb6d4fb111"
+                  "fcedd40e-7be5-425f-a5a2-9bf696286961"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -35071,7 +35543,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "dcd2cfe1-21e0-4900-bdbc-64a580d4b456"
+              "b545540b-cf88-4fa7-bd36-6974b7289567"
             ],
             "format": "uuid",
             "type": "string"
@@ -35694,7 +36166,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "dcd2cfe1-21e0-4900-bdbc-64a580d4b456"
+                  "b545540b-cf88-4fa7-bd36-6974b7289567"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -35756,7 +36228,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "3aa66f7e-acaa-4e64-b542-e566bcf0be8e"
+              "d7a69162-93e6-4823-9416-277b48a1c2cf"
             ],
             "format": "uuid",
             "type": "string"
@@ -36575,7 +37047,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "3aa66f7e-acaa-4e64-b542-e566bcf0be8e"
+                  "d7a69162-93e6-4823-9416-277b48a1c2cf"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -36637,7 +37109,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "b61103e6-c934-4ec3-9e09-2b3af1fcfef9"
+              "9fd089c6-41d5-417f-9dfb-0bb35e4c8113"
             ],
             "format": "uuid",
             "type": "string"
@@ -36802,7 +37274,7 @@ const catalog = {
                             "positions": {
                               "description": "Positions within this copy trading mirror",
                               "items": {
-                                "$ref": "#/$defs/TradingDemoApi_Position"
+                                "$ref": "#/$defs/TradingRealApi_Position"
                               },
                               "type": "array"
                             },
@@ -36928,7 +37400,7 @@ const catalog = {
                       "positions": {
                         "description": "List of currently open trading positions",
                         "items": {
-                          "$ref": "#/$defs/TradingDemoApi_Position"
+                          "$ref": "#/$defs/TradingRealApi_Position"
                         },
                         "type": "array"
                       },
@@ -36945,7 +37417,7 @@ const catalog = {
                 },
                 "type": "object"
               },
-              "TradingDemoApi_Position": {
+              "TradingRealApi_Position": {
                 "description": "Individual position details",
                 "properties": {
                   "CID": {
@@ -37162,7 +37634,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "b61103e6-c934-4ec3-9e09-2b3af1fcfef9"
+                  "9fd089c6-41d5-417f-9dfb-0bb35e4c8113"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -37224,7 +37696,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "6e9919d5-22ca-4f92-b8af-8be3722632a5"
+              "ba3c6882-b2c7-4f7e-91f4-ba091278043d"
             ],
             "format": "uuid",
             "type": "string"
@@ -38172,7 +38644,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "6e9919d5-22ca-4f92-b8af-8be3722632a5"
+                  "ba3c6882-b2c7-4f7e-91f4-ba091278043d"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -38235,7 +38707,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "d258e499-c76a-4b74-9692-3a1c9b046e2f"
+              "b2ff7253-287e-4fb7-a2d9-782d8189558c"
             ],
             "format": "uuid",
             "type": "string"
@@ -38858,7 +39330,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "d258e499-c76a-4b74-9692-3a1c9b046e2f"
+                  "b2ff7253-287e-4fb7-a2d9-782d8189558c"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -38920,7 +39392,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "f9c4a31f-0e1e-47a9-8bc2-b134ab5be1c6"
+              "ce892430-518a-44ed-90f4-f117b5c72f55"
             ],
             "format": "uuid",
             "type": "string"
@@ -39085,7 +39557,7 @@ const catalog = {
                             "positions": {
                               "description": "Positions within this copy trading mirror",
                               "items": {
-                                "$ref": "#/$defs/TradingDemoApi_Position"
+                                "$ref": "#/$defs/TradingRealApi_Position"
                               },
                               "type": "array"
                             },
@@ -39211,7 +39683,7 @@ const catalog = {
                       "positions": {
                         "description": "List of currently open trading positions",
                         "items": {
-                          "$ref": "#/$defs/TradingDemoApi_Position"
+                          "$ref": "#/$defs/TradingRealApi_Position"
                         },
                         "type": "array"
                       },
@@ -39228,7 +39700,7 @@ const catalog = {
                 },
                 "type": "object"
               },
-              "TradingDemoApi_Position": {
+              "TradingRealApi_Position": {
                 "description": "Individual position details",
                 "properties": {
                   "CID": {
@@ -39445,7 +39917,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "f9c4a31f-0e1e-47a9-8bc2-b134ab5be1c6"
+                  "ce892430-518a-44ed-90f4-f117b5c72f55"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -39507,7 +39979,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "774ece74-1c08-49de-89d4-9739b948a616"
+              "3f201b63-fb1c-4211-8ed0-8129097b1809"
             ],
             "format": "uuid",
             "type": "string"
@@ -40455,7 +40927,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "774ece74-1c08-49de-89d4-9739b948a616"
+                  "3f201b63-fb1c-4211-8ed0-8129097b1809"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -40518,7 +40990,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "e0a24fc9-594e-4da9-bc27-59b9a78e7914"
+              "7706d1b4-5a48-47b1-ad7e-80dbe6168c21"
             ],
             "format": "uuid",
             "type": "string"
@@ -40941,7 +41413,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "e0a24fc9-594e-4da9-bc27-59b9a78e7914"
+                  "7706d1b4-5a48-47b1-ad7e-80dbe6168c21"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -41006,7 +41478,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "e23eaf50-3473-4c7c-9a90-c3e150576054"
+              "ba638157-f47b-454e-a564-c1b713593290"
             ],
             "format": "uuid",
             "type": "string"
@@ -41609,7 +42081,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "e23eaf50-3473-4c7c-9a90-c3e150576054"
+                  "ba638157-f47b-454e-a564-c1b713593290"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -41674,7 +42146,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "9054995c-4415-44be-9b03-e0853600ce39"
+              "a0f0a214-4b3d-4269-b363-1ca9605ddca4"
             ],
             "format": "uuid",
             "type": "string"
@@ -42493,7 +42965,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "9054995c-4415-44be-9b03-e0853600ce39"
+                  "a0f0a214-4b3d-4269-b363-1ca9605ddca4"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -42555,7 +43027,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "4b621fe5-34fe-453c-b294-ab77fe952063"
+              "6b47af8c-d31f-46dc-9661-472ff505eea6"
             ],
             "format": "uuid",
             "type": "string"
@@ -42794,7 +43266,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "4b621fe5-34fe-453c-b294-ab77fe952063"
+                  "6b47af8c-d31f-46dc-9661-472ff505eea6"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -42859,7 +43331,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "062fdad1-cb61-4c33-9c15-27e61fb8683a"
+              "7c0b8193-5780-4cf5-bf6e-bb02d23ec9cb"
             ],
             "format": "uuid",
             "type": "string"
@@ -43098,7 +43570,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "062fdad1-cb61-4c33-9c15-27e61fb8683a"
+                  "7c0b8193-5780-4cf5-bf6e-bb02d23ec9cb"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -43163,7 +43635,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "d4814863-eb9d-4539-8721-18d1a9f13ee8"
+              "459d3c7c-7d82-40f3-adf3-6a7e6320611b"
             ],
             "format": "uuid",
             "type": "string"
@@ -43410,7 +43882,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "d4814863-eb9d-4539-8721-18d1a9f13ee8"
+                  "459d3c7c-7d82-40f3-adf3-6a7e6320611b"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -43477,7 +43949,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "2f9e934c-8af6-4778-b6ce-408cd09b7c2a"
+              "89a90181-ca5e-49ec-a4dc-c26082ac2f43"
             ],
             "format": "uuid",
             "type": "string"
@@ -43732,7 +44204,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "2f9e934c-8af6-4778-b6ce-408cd09b7c2a"
+                  "89a90181-ca5e-49ec-a4dc-c26082ac2f43"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -43788,7 +44260,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "7e2db127-c1d9-42cc-a37f-bf89dae551c3"
+              "efa8dddc-06bd-4269-a9da-1329add3643b"
             ],
             "format": "uuid",
             "type": "string"
@@ -43907,7 +44379,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "7e2db127-c1d9-42cc-a37f-bf89dae551c3"
+                  "efa8dddc-06bd-4269-a9da-1329add3643b"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -43960,7 +44432,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "5c92124f-8322-44e7-b101-bd5265d5355c"
+              "59387e88-8b8b-43ae-ae5c-99c0d6923227"
             ],
             "format": "uuid",
             "type": "string"
@@ -44077,7 +44549,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "5c92124f-8322-44e7-b101-bd5265d5355c"
+                  "59387e88-8b8b-43ae-ae5c-99c0d6923227"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -44130,7 +44602,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "badc0314-30df-420c-8ca3-b1322aecf7ba"
+              "cb36221e-bc7f-4f32-999b-2b139f7414e7"
             ],
             "format": "uuid",
             "type": "string"
@@ -44235,7 +44707,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "badc0314-30df-420c-8ca3-b1322aecf7ba"
+                  "cb36221e-bc7f-4f32-999b-2b139f7414e7"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -44288,7 +44760,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "d1999012-fa78-4eab-be75-d8081e3f69ba"
+              "4a76a406-b060-4a7f-a55d-d618472f368d"
             ],
             "format": "uuid",
             "type": "string"
@@ -44835,7 +45307,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "d1999012-fa78-4eab-be75-d8081e3f69ba"
+                  "4a76a406-b060-4a7f-a55d-d618472f368d"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -44886,7 +45358,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "17080b6d-3073-4a54-bf47-6b4d3d32cdb8"
+              "598acf3d-6d9c-4bff-82ea-1dcb33c0e7ce"
             ],
             "format": "uuid",
             "type": "string"
@@ -45090,7 +45562,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "17080b6d-3073-4a54-bf47-6b4d3d32cdb8"
+                  "598acf3d-6d9c-4bff-82ea-1dcb33c0e7ce"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -45159,7 +45631,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "88935f5c-034e-4752-a024-59d2f82b756c"
+              "30633e9e-e6df-4435-85af-1d200820010a"
             ],
             "format": "uuid",
             "type": "string"
@@ -45288,7 +45760,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "88935f5c-034e-4752-a024-59d2f82b756c"
+                  "30633e9e-e6df-4435-85af-1d200820010a"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -45356,7 +45828,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "d6cb630b-1b40-4863-99d8-c8bfd554c4b7"
+              "f21df312-0c26-4d38-b8dc-b1a5588310f4"
             ],
             "format": "uuid",
             "type": "string"
@@ -45663,7 +46135,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "d6cb630b-1b40-4863-99d8-c8bfd554c4b7"
+                  "f21df312-0c26-4d38-b8dc-b1a5588310f4"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -45731,7 +46203,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "4bbc1345-aa90-4297-a160-949785f0a8e9"
+              "e08f2c66-58c4-4332-b546-1044fc028c4f"
             ],
             "format": "uuid",
             "type": "string"
@@ -46063,7 +46535,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "4bbc1345-aa90-4297-a160-949785f0a8e9"
+                  "e08f2c66-58c4-4332-b546-1044fc028c4f"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -46132,7 +46604,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "c1033a40-106e-4edf-b100-c47df6ff6859"
+              "e977f596-67ad-4b4a-a0b7-f7cf779a6d76"
             ],
             "format": "uuid",
             "type": "string"
@@ -46926,7 +47398,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "c1033a40-106e-4edf-b100-c47df6ff6859"
+                  "e977f596-67ad-4b4a-a0b7-f7cf779a6d76"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -46994,7 +47466,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "c16d8877-8664-4c5e-9dc9-33a18c2246e5"
+              "ffe8fafd-c460-46c6-827f-9292d398fd0b"
             ],
             "format": "uuid",
             "type": "string"
@@ -47474,7 +47946,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "c16d8877-8664-4c5e-9dc9-33a18c2246e5"
+                  "ffe8fafd-c460-46c6-827f-9292d398fd0b"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -47542,7 +48014,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "1d2a89b7-9a4f-499c-8b95-f045e39c65e4"
+              "2a95908a-d6ee-408b-b5e3-b5ea98931c7b"
             ],
             "format": "uuid",
             "type": "string"
@@ -48015,7 +48487,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "1d2a89b7-9a4f-499c-8b95-f045e39c65e4"
+                  "2a95908a-d6ee-408b-b5e3-b5ea98931c7b"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -48086,7 +48558,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "3d1e21c6-b3e5-460b-a7a4-712ebbfc3f27"
+              "7ce8dedc-5ecd-49d9-9e9e-7f1ae03bd407"
             ],
             "format": "uuid",
             "type": "string"
@@ -48330,7 +48802,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "3d1e21c6-b3e5-460b-a7a4-712ebbfc3f27"
+                  "7ce8dedc-5ecd-49d9-9e9e-7f1ae03bd407"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -48398,7 +48870,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "99a14968-3713-4997-8638-47d761b70a1d"
+              "a7a33b79-36d0-46ed-afc0-0f5668fcb256"
             ],
             "format": "uuid",
             "type": "string"
@@ -48846,7 +49318,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "99a14968-3713-4997-8638-47d761b70a1d"
+                  "a7a33b79-36d0-46ed-afc0-0f5668fcb256"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -48917,7 +49389,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "81d2a4c0-7eca-47e8-b7ab-a8065155c71c"
+              "80b21bb6-d051-47de-8eb9-41b512bc4637"
             ],
             "format": "uuid",
             "type": "string"
@@ -49317,7 +49789,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "81d2a4c0-7eca-47e8-b7ab-a8065155c71c"
+                  "80b21bb6-d051-47de-8eb9-41b512bc4637"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -49388,7 +49860,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "b1657292-934c-43cb-b0d3-eb059e5bf042"
+              "d20c3049-d39f-4351-bba4-4e3896a7cfbd"
             ],
             "format": "uuid",
             "type": "string"
@@ -50816,7 +51288,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "b1657292-934c-43cb-b0d3-eb059e5bf042"
+                  "d20c3049-d39f-4351-bba4-4e3896a7cfbd"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -50976,7 +51448,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "d4755d50-37af-412c-b5ea-c90bda2e2a93"
+              "a2d28380-678c-4287-adb1-a26f318254c6"
             ],
             "format": "uuid",
             "type": "string"
@@ -51472,7 +51944,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "d4755d50-37af-412c-b5ea-c90bda2e2a93"
+                  "a2d28380-678c-4287-adb1-a26f318254c6"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -51528,7 +52000,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "ef4b4f6f-b0f8-4490-a064-f62334b10909"
+              "7fbf56c6-8cf7-4fab-9c0b-125cfd919882"
             ],
             "format": "uuid",
             "type": "string"
@@ -51646,7 +52118,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "ef4b4f6f-b0f8-4490-a064-f62334b10909"
+                  "7fbf56c6-8cf7-4fab-9c0b-125cfd919882"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -51697,7 +52169,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "96c912f5-5034-467d-a32a-066ede04f573"
+              "d4eb234a-267f-4ee4-b44e-41b8d4105c7b"
             ],
             "format": "uuid",
             "type": "string"
@@ -51907,7 +52379,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "96c912f5-5034-467d-a32a-066ede04f573"
+                  "d4eb234a-267f-4ee4-b44e-41b8d4105c7b"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -51958,7 +52430,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "da5d58f7-d310-47aa-aac7-0f1c4aebe785"
+              "3028e375-623e-42ef-b3e2-74c02ac27bc7"
             ],
             "format": "uuid",
             "type": "string"
@@ -52211,7 +52683,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "da5d58f7-d310-47aa-aac7-0f1c4aebe785"
+                  "3028e375-623e-42ef-b3e2-74c02ac27bc7"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -52267,7 +52739,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "15389674-afb1-4b3b-be01-8b11256946bf"
+              "420e1df4-e24f-456f-92f8-6be82d2c1b49"
             ],
             "format": "uuid",
             "type": "string"
@@ -52329,7 +52801,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "15389674-afb1-4b3b-be01-8b11256946bf"
+                  "420e1df4-e24f-456f-92f8-6be82d2c1b49"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -52382,7 +52854,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "4be3c9c7-1b97-406d-80be-b92015d27657"
+              "8c138bbd-baa1-4db6-a63a-7db3716e3c82"
             ],
             "format": "uuid",
             "type": "string"
@@ -52815,7 +53287,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "4be3c9c7-1b97-406d-80be-b92015d27657"
+                  "8c138bbd-baa1-4db6-a63a-7db3716e3c82"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -52895,7 +53367,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "a7aa1e4d-17d2-4047-9271-403d6e35725c"
+              "0f3555df-7dcc-4c75-b0f4-8ddf9a428a2a"
             ],
             "format": "uuid",
             "type": "string"
@@ -53302,7 +53774,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "a7aa1e4d-17d2-4047-9271-403d6e35725c"
+                  "0f3555df-7dcc-4c75-b0f4-8ddf9a428a2a"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -53474,7 +53946,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "8c9e2a90-f1d8-484b-ac8a-86c8d773eb60"
+              "47e36a00-0a22-48e6-ad8c-38c097d78c66"
             ],
             "format": "uuid",
             "type": "string"
@@ -53881,7 +54353,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "8c9e2a90-f1d8-484b-ac8a-86c8d773eb60"
+                  "47e36a00-0a22-48e6-ad8c-38c097d78c66"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -54053,7 +54525,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "f5905a3d-b0e1-4e1a-a207-4c390d64f44b"
+              "0a388c7f-b782-4e31-82b7-7137a56e0b94"
             ],
             "format": "uuid",
             "type": "string"
@@ -54172,7 +54644,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "f5905a3d-b0e1-4e1a-a207-4c390d64f44b"
+                  "0a388c7f-b782-4e31-82b7-7137a56e0b94"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -54314,7 +54786,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "c22e013a-8528-40e6-b0e7-515688e28e81"
+              "08a3bdfb-4d16-4f3d-b6a2-09e9ec71cc4d"
             ],
             "format": "uuid",
             "type": "string"
@@ -54783,7 +55255,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "c22e013a-8528-40e6-b0e7-515688e28e81"
+                  "08a3bdfb-4d16-4f3d-b6a2-09e9ec71cc4d"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -54870,7 +55342,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "39189897-00af-4ccb-9cdf-f6ac1774a5f2"
+              "a8e7e619-3535-422f-9e3a-d86cd43664c4"
             ],
             "format": "uuid",
             "type": "string"
@@ -55337,7 +55809,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "39189897-00af-4ccb-9cdf-f6ac1774a5f2"
+                  "a8e7e619-3535-422f-9e3a-d86cd43664c4"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -55399,7 +55871,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "d4401eaf-ba85-41b9-bdcb-18dfdc69f0fd"
+              "582571ce-3320-496a-9e62-65653da5f39b"
             ],
             "format": "uuid",
             "type": "string"
@@ -55506,7 +55978,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "d4401eaf-ba85-41b9-bdcb-18dfdc69f0fd"
+                  "582571ce-3320-496a-9e62-65653da5f39b"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -55688,7 +56160,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "780b13c3-1fdd-42c9-8c9d-d376b043ab3c"
+              "d9f28f0f-c8ec-4310-a9bb-3f5389e176d4"
             ],
             "format": "uuid",
             "type": "string"
@@ -56082,7 +56554,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "780b13c3-1fdd-42c9-8c9d-d376b043ab3c"
+                  "d9f28f0f-c8ec-4310-a9bb-3f5389e176d4"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -56263,7 +56735,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "39215400-67d8-41ae-ba9b-c164a9fd9bd2"
+              "e6d97eb0-79b3-484e-95a2-2b5c9f6ac6c1"
             ],
             "format": "uuid",
             "type": "string"
@@ -56718,7 +57190,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "39215400-67d8-41ae-ba9b-c164a9fd9bd2"
+                  "e6d97eb0-79b3-484e-95a2-2b5c9f6ac6c1"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -56780,7 +57252,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "8a4b4f67-2e10-41fa-8a6f-1f8b2ef3fc63"
+              "efb0a766-0c54-40f7-ba06-5e5633499929"
             ],
             "format": "uuid",
             "type": "string"
@@ -56904,7 +57376,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "8a4b4f67-2e10-41fa-8a6f-1f8b2ef3fc63"
+                  "efb0a766-0c54-40f7-ba06-5e5633499929"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -56967,7 +57439,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "5e99d0d2-78c8-4b7d-b422-990d2322653c"
+              "e0f250ed-d5e9-4d6f-9669-a56bc7760532"
             ],
             "format": "uuid",
             "type": "string"
@@ -57074,7 +57546,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "5e99d0d2-78c8-4b7d-b422-990d2322653c"
+                  "e0f250ed-d5e9-4d6f-9669-a56bc7760532"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -57256,7 +57728,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "ddb3990c-55ed-4b0b-918a-b791ce8e3175"
+              "4977f7c7-49ce-4ca6-bb65-fd67bc3ea43c"
             ],
             "format": "uuid",
             "type": "string"
@@ -57386,7 +57858,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "ddb3990c-55ed-4b0b-918a-b791ce8e3175"
+                  "4977f7c7-49ce-4ca6-bb65-fd67bc3ea43c"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -57449,7 +57921,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "394946fc-9e7d-4c79-952f-4e90d1b1a8c2"
+              "f5c4d762-c68f-4fe9-9b49-52bd2f0b0342"
             ],
             "format": "uuid",
             "type": "string"
@@ -57545,7 +58017,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "394946fc-9e7d-4c79-952f-4e90d1b1a8c2"
+                  "f5c4d762-c68f-4fe9-9b49-52bd2f0b0342"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -57607,7 +58079,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "fe53526d-8063-4de4-a38e-658a42e7236a"
+              "3c560db6-1811-4654-8d5d-9ac2cdf10124"
             ],
             "format": "uuid",
             "type": "string"
@@ -57835,7 +58307,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "fe53526d-8063-4de4-a38e-658a42e7236a"
+                  "3c560db6-1811-4654-8d5d-9ac2cdf10124"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -57942,7 +58414,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "537ad8f5-d1d0-48a4-a56b-16ca0670293d"
+              "88077648-acf9-4889-aac8-f88cc23f5faa"
             ],
             "format": "uuid",
             "type": "string"
@@ -58170,7 +58642,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "537ad8f5-d1d0-48a4-a56b-16ca0670293d"
+                  "88077648-acf9-4889-aac8-f88cc23f5faa"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -58277,7 +58749,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "8e1a0c4c-aa65-4015-9048-ddbdc3bd87fc"
+              "88f54207-8a04-41fc-b322-b297ebcb0e48"
             ],
             "format": "uuid",
             "type": "string"
@@ -58415,7 +58887,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "8e1a0c4c-aa65-4015-9048-ddbdc3bd87fc"
+                  "88f54207-8a04-41fc-b322-b297ebcb0e48"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -58471,7 +58943,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "0409e1d4-687c-4a2b-8c08-54e0083cca3a"
+              "89645abf-97e1-47b2-ac3d-2bff5fac8072"
             ],
             "format": "uuid",
             "type": "string"
@@ -58792,7 +59264,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "0409e1d4-687c-4a2b-8c08-54e0083cca3a"
+                  "89645abf-97e1-47b2-ac3d-2bff5fac8072"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -58846,7 +59318,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "0f6b7978-1764-4816-9ab6-2d378047d8db"
+              "792da2e4-89f2-4c5a-9014-663f8f4a669d"
             ],
             "format": "uuid",
             "type": "string"
@@ -59056,7 +59528,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "0f6b7978-1764-4816-9ab6-2d378047d8db"
+                  "792da2e4-89f2-4c5a-9014-663f8f4a669d"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -59173,7 +59645,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "930c602c-6868-432a-9284-875734fa6008"
+              "5f34f5a4-bd8c-4503-832a-fa5ab634dfa0"
             ],
             "format": "uuid",
             "type": "string"
@@ -59399,7 +59871,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "930c602c-6868-432a-9284-875734fa6008"
+                  "5f34f5a4-bd8c-4503-832a-fa5ab634dfa0"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -59499,7 +59971,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "05204d1d-4ebe-4f29-8f48-38cd5b61c18d"
+              "31677b20-e28b-4d66-a3c0-f00b833a9b66"
             ],
             "format": "uuid",
             "type": "string"
@@ -59763,7 +60235,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "05204d1d-4ebe-4f29-8f48-38cd5b61c18d"
+                  "31677b20-e28b-4d66-a3c0-f00b833a9b66"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -59886,7 +60358,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "d3343dd2-df14-492a-9ae8-9c3c65b9c29c"
+              "c7a18f88-23ef-4af9-b5f2-aa58391dc54f"
             ],
             "format": "uuid",
             "type": "string"
@@ -60201,7 +60673,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "d3343dd2-df14-492a-9ae8-9c3c65b9c29c"
+                  "c7a18f88-23ef-4af9-b5f2-aa58391dc54f"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -60315,7 +60787,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "b6432e5a-4b97-4547-98b3-f1cc29011417"
+              "bfae4892-c59c-4338-a029-8e3b99d896a8"
             ],
             "format": "uuid",
             "type": "string"
@@ -60630,7 +61102,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "b6432e5a-4b97-4547-98b3-f1cc29011417"
+                  "bfae4892-c59c-4338-a029-8e3b99d896a8"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -60744,7 +61216,7 @@ const catalog = {
           "allowEmptyValue": false,
           "schema": {
             "examples": [
-              "921a677e-4f3b-4d31-a02c-af4e9ab92d9e"
+              "f89df559-5c98-4a45-a633-0b692b924e8c"
             ],
             "format": "uuid",
             "type": "string"
@@ -60964,7 +61436,7 @@ const catalog = {
             "properties": {
               "x-request-id": {
                 "examples": [
-                  "921a677e-4f3b-4d31-a02c-af4e9ab92d9e"
+                  "f89df559-5c98-4a45-a633-0b692b924e8c"
                 ],
                 "format": "uuid",
                 "type": "string"
@@ -61046,7 +61518,9 @@ const catalog = {
       }
     }
   ],
-  "warnings": []
+  "warnings": [
+    "Swagger UI operations absent from both portal documents: getBetaExampleBar, getBetaExampleFoo"
+  ]
 } as unknown as ToolCatalog;
 
 export default catalog;

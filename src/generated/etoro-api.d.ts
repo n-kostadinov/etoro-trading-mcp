@@ -269,6 +269,54 @@ export interface paths {
         patch?: never;
         trace?: never;
     };
+    "/api/v1/beta-example/bar": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        /**
+         * Beta example route (end-to-end run)
+         * @description **Rate limit:** 60 requests per 60 seconds. This is the **default shared quota** — it is shared with every other endpoint that has no dedicated limit, so requests across those endpoints all draw from the same budget.
+         *
+         *     ---
+         *
+         *     Dummy beta example route for the end-to-end beta flow run: added as beta, approved in the docs, then promoted to official and deprecated. Returns the same authenticated user profile as GET /api/v1/me.
+         */
+        get: operations["getBetaExampleBar"];
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/api/v1/beta-example/foo": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        /**
+         * Beta example route (public docs)
+         * @description **Rate limit:** 60 requests per 60 seconds. This is the **default shared quota** — it is shared with every other endpoint that has no dedicated limit, so requests across those endpoints all draw from the same budget.
+         *
+         *     ---
+         *
+         *     Dummy beta example route on the beta docs site: it is excluded from the default public document and appears only when the document is requested with `?isBeta=true`. Returns the same authenticated user profile as GET /api/v1/me.
+         */
+        get: operations["getBetaExampleFoo"];
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
     "/api/v1/clubs": {
         parameters: {
             query?: never;
@@ -4364,6 +4412,35 @@ export interface components {
             description?: string;
             paymentReference?: string;
         };
+        /** @description Profile of the authenticated user across eToro account types, including granted OAuth scopes. */
+        BetaExampleResponse: {
+            /** @description Absolute URL of the user's profile avatar image. */
+            avatarUrl?: string | null;
+            /** @description Date of birth (yyyy-MM-dd). Omitted when the user has no date of birth on record. */
+            dateOfBirth?: string;
+            /** @description Demo account Customer ID - the identifier for the user's virtual/demo trading account. */
+            demoCid: number;
+            /** @description The user's first name. */
+            firstName?: string | null;
+            /** @description Global Customer ID - the unique identifier for the user across all eToro systems. */
+            gcid: number;
+            /** @description Gender. Possible values: 0 (Unknown), 1 (Male), 2 (Female). Omitted when the user has no gender on record. */
+            gender?: number;
+            /** @description Language ID (e.g. 1 = English, 2 = German). */
+            language: number;
+            /** @description The user's last name. */
+            lastName?: string | null;
+            /** @description The user's middle name. */
+            middleName?: string | null;
+            /** @description Player level. Possible values: 1 (Bronze), 2 (Platinum), 3 (Gold), 4 (Internal), 5 (Silver), 6 (PlatinumPlus), 7 (Diamond). */
+            playerLevel: number;
+            /** @description Real account Customer ID - the identifier for the user's real trading account. */
+            realCid: number;
+            /** @description OAuth scopes granted to the authenticated token. */
+            scopes: string[];
+            /** @description The user's unique username. */
+            username: string;
+        };
         /** @description BFF facade request selecting one or more components to resolve */
         BffFacadeRequest: {
             /** @description Components to resolve; must include a userWatchlists entry */
@@ -8400,7 +8477,7 @@ export interface components {
                     /** @description Indication if the mirror is in closure process */
                     pendingForClosure?: boolean;
                     /** @description Positions within this copy trading mirror */
-                    positions?: components["schemas"]["TradingDemoApi_Position"][];
+                    positions?: components["schemas"]["TradingRealApi_Position"][];
                     /**
                      * Format: date-time
                      * @description Date and time when the mirror trading was initiated
@@ -8481,7 +8558,7 @@ export interface components {
                 /** @description Active orders to open positions */
                 ordersForOpen?: Record<string, never>[];
                 /** @description List of currently open trading positions */
-                positions?: components["schemas"]["TradingDemoApi_Position"][];
+                positions?: components["schemas"]["TradingRealApi_Position"][];
                 /** @description Obsolete */
                 stockOrders?: Record<string, never>[];
             };
@@ -13849,6 +13926,160 @@ export interface operations {
                 content: {
                     "application/json": components["schemas"]["BalancesErrorResponse"];
                 };
+            };
+        };
+    };
+    getBetaExampleBar: {
+        parameters: {
+            query?: never;
+            header: {
+                /** @description A unique request identifier. */
+                "x-request-id": string;
+            };
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description OK */
+            200: {
+                headers: {
+                    /**
+                     * @description Maximum number of requests allowed per window. This is the default shared pool used by every endpoint without a dedicated limit, so it is NOT per-endpoint — requests across those endpoints all draw from this one budget.
+                     * @example 60
+                     */
+                    "RateLimit-Limit"?: number;
+                    /**
+                     * @description Quota policy in the form `<limit>;w=<window-seconds>`.
+                     * @example 60;w=60
+                     */
+                    "RateLimit-Policy"?: string;
+                    /** @description Requests remaining in the current window for this quota. */
+                    "RateLimit-Remaining"?: number;
+                    /** @description Seconds until the current window resets. */
+                    "RateLimit-Reset"?: number;
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["BetaExampleResponse"];
+                };
+            };
+            /** @description Unauthorized - Missing or invalid authentication credentials */
+            401: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+            /** @description Forbidden - Insufficient permissions */
+            403: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+            /** @description Too Many Requests — the shared rate limit (60 requests / 60s) was exceeded. */
+            429: {
+                headers: {
+                    /**
+                     * @description Maximum number of requests allowed per window. This is the default shared pool used by every endpoint without a dedicated limit, so it is NOT per-endpoint — requests across those endpoints all draw from this one budget.
+                     * @example 60
+                     */
+                    "RateLimit-Limit"?: number;
+                    /**
+                     * @description Quota policy in the form `<limit>;w=<window-seconds>`.
+                     * @example 60;w=60
+                     */
+                    "RateLimit-Policy"?: string;
+                    /** @description Requests remaining in the current window for this quota. */
+                    "RateLimit-Remaining"?: number;
+                    /** @description Seconds until the current window resets. */
+                    "RateLimit-Reset"?: number;
+                    /**
+                     * @description Seconds to wait before retrying.
+                     * @example 60
+                     */
+                    "Retry-After"?: number;
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+        };
+    };
+    getBetaExampleFoo: {
+        parameters: {
+            query?: never;
+            header: {
+                /** @description A unique request identifier. */
+                "x-request-id": string;
+            };
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description OK */
+            200: {
+                headers: {
+                    /**
+                     * @description Maximum number of requests allowed per window. This is the default shared pool used by every endpoint without a dedicated limit, so it is NOT per-endpoint — requests across those endpoints all draw from this one budget.
+                     * @example 60
+                     */
+                    "RateLimit-Limit"?: number;
+                    /**
+                     * @description Quota policy in the form `<limit>;w=<window-seconds>`.
+                     * @example 60;w=60
+                     */
+                    "RateLimit-Policy"?: string;
+                    /** @description Requests remaining in the current window for this quota. */
+                    "RateLimit-Remaining"?: number;
+                    /** @description Seconds until the current window resets. */
+                    "RateLimit-Reset"?: number;
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["BetaExampleResponse"];
+                };
+            };
+            /** @description Unauthorized - Missing or invalid authentication credentials */
+            401: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+            /** @description Forbidden - Insufficient permissions */
+            403: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+            /** @description Too Many Requests — the shared rate limit (60 requests / 60s) was exceeded. */
+            429: {
+                headers: {
+                    /**
+                     * @description Maximum number of requests allowed per window. This is the default shared pool used by every endpoint without a dedicated limit, so it is NOT per-endpoint — requests across those endpoints all draw from this one budget.
+                     * @example 60
+                     */
+                    "RateLimit-Limit"?: number;
+                    /**
+                     * @description Quota policy in the form `<limit>;w=<window-seconds>`.
+                     * @example 60;w=60
+                     */
+                    "RateLimit-Policy"?: string;
+                    /** @description Requests remaining in the current window for this quota. */
+                    "RateLimit-Remaining"?: number;
+                    /** @description Seconds until the current window resets. */
+                    "RateLimit-Reset"?: number;
+                    /**
+                     * @description Seconds to wait before retrying.
+                     * @example 60
+                     */
+                    "Retry-After"?: number;
+                    [name: string]: unknown;
+                };
+                content?: never;
             };
         };
     };
