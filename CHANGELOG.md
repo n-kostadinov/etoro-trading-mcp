@@ -4,6 +4,16 @@ All notable changes to this project are documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.8.0] - 2026-12-17
+
+### Added
+
+- `beta-examples` toolset with two read-only tools, `getBetaExampleBar` (`GET /api/v1/beta-example/bar`) and `getBetaExampleFoo` (`GET /api/v1/beta-example/foo`). eToro describes both as dummy beta example routes returning the same authenticated user profile as `GET /api/v1/me`. They appear in Swagger UI but not in the core or deprecated portal documents, so the catalog reports them in its publication-consistency warning. Like every toolset, `beta-examples` stays disabled until listed explicitly.
+
+### Changed
+
+- Catalog refreshed from eToro Swagger UI v1.465.1 to v1.471.0: 153 tools across 25 toolsets (was 151 across 24). No operations were removed and no read-only or real-money classification changed. Other upstream differences are regenerated `x-request-id` example values.
+
 ## [1.7.6] - 2026-12-15
 
 ### Changed
