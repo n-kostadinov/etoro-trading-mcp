@@ -1,6 +1,6 @@
 # Tool reference
 
-This file is generated from eToro Swagger UI **v1.475.0** (canonical SHA-256 `13730af9c189ea6b5e87315a898a47746e0793de5236e32e01282248cf1fb675`). Do not edit it directly; run `npm run generate`.
+This file is generated from eToro Swagger UI **v1.479.0** (canonical SHA-256 `1bf06a4ae4140056812e10c0dac99ded0e622a9927778de0fbb9567fe4d48abc`). Do not edit it directly; run `npm run generate`.
 
 The catalog contains **153 tools** in **25 toolsets**. All toolsets are disabled by default; enable toolsets or individual tools through configuration. See the README quick look for a sample configuration.
 
