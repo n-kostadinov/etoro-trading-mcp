@@ -4,6 +4,26 @@ All notable changes to this project are documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.9.0] - 2027-01-01
+
+### Added
+
+- `social-feeds` toolset (37 current and 4 legacy tools): eToro reinstated the feeds, posts, comments, reactions, polls and attachments endpoints withdrawn in Swagger v1.402.0. All 41 operations match the v1.400.0 definitions shipped in 1.0.x. Many of these tools publish, edit or delete content on the authenticated user's eToro account; none is a real-money mutation. Like every toolset, `social-feeds` stays disabled until listed explicitly, and its legacy tools (`getFeedsInstrumentByMarketId`, `getFeedsUserByUserId`, `postFeedsPost`, `postReactionsByPostIdComment`) also need `includeDeprecated`.
+
+### Removed
+
+- `sso-applications` toolset (5 tools: `getApplications`, `createApplications`, `updateApplicationsByClientId`, `deleteApplicationsByClientId`, `rotateApplicationsClientSecretByClientId`) and `sso-scopes` toolset (1 tool: `getScopes`): eToro dropped every `/api/v1/sso/...` endpoint from the Swagger UI document in 1.484.1-44aa365.
+- eToro has not published a notice for the SSO removal or for the social feeds reinstatement (the newest Core API changelog entry is v1.393.0), and the core portal document still lists the SSO endpoints. Both changes were present upstream from 2026-12-30 until this release. Configurations that reference `sso-applications`, `sso-scopes` or any of the six operation IDs now fail validation with the offending name.
+
+### Changed
+
+- Catalog refreshed from eToro Swagger UI v1.484.0 to 1.484.1-44aa365: 188 tools across 24 toolsets (was 153 across 25). No read-only or real-money classification changed. The 147 remaining operations differ only in regenerated `x-request-id` example values and renamed component schemas with identical content.
+- The catalog's publication-consistency warnings now list the six SSO operations as present only in the core portal document, and the social feeds operations as absent from both portal documents.
+
+### Fixed
+
+- The README toolset table lists `beta-examples`, which was missing since 1.8.0.
+
 ## [1.8.5] - 2026-12-25
 
 ### Changed
