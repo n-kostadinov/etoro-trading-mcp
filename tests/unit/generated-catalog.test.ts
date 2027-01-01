@@ -27,19 +27,20 @@ describe("generated OpenAPI and tool catalogs", () => {
       .sort();
     const source = sourceIdentities();
     expect(generated).toEqual(source);
-    expect(new Set(manifest.operations.map((operation) => operation.operationId)).size).toBe(153);
+    expect(new Set(manifest.operations.map((operation) => operation.operationId)).size).toBe(188);
     expect(Math.max(...manifest.operations.map((operation) => operation.operationId.length))).toBe(
       87,
     );
   });
 
   it("preserves the complete toolset and safety baseline", () => {
-    expect(catalog.toolsets).toHaveLength(25);
-    expect(catalog.operations).toHaveLength(153);
-    expect(catalog.operations.filter((operation) => operation.deprecated)).toHaveLength(15);
-    expect(catalog.operations.filter((operation) => operation.sourceDeprecated)).toHaveLength(3);
+    expect(catalog.toolsets).toHaveLength(24);
+    expect(catalog.operations).toHaveLength(188);
+    expect(catalog.operations.filter((operation) => operation.deprecated)).toHaveLength(19);
+    expect(catalog.operations.filter((operation) => operation.sourceDeprecated)).toHaveLength(7);
     expect(catalog.warnings).toEqual([
-      "Swagger UI operations absent from both portal documents: getBetaExampleBar, getBetaExampleFoo",
+      "Core-only operations absent from Swagger UI: createApplications, deleteApplicationsByClientId, getApplications, getScopes, rotateApplicationsClientSecretByClientId, updateApplicationsByClientId",
+      "Swagger UI operations absent from both portal documents: deletePostsByPostId, deletePostsByPostIdCommentsByCommentId, deletePostsByPostIdCommentsByCommentIdLikes, deletePostsByPostIdCommentsByCommentIdRepliesByReplyId, deletePostsByPostIdCommentsByCommentIdRepliesByReplyIdLikes, deletePostsByPostIdFollows, deletePostsByPostIdLikes, deletePostsByPostIdPins, deletePostsByPostIdPollsByPollIdOptionsByOptionIdVotes, deletePostsByPostIdSaves, getBetaExampleBar, getBetaExampleFoo, getFeedsFollowing, getFeedsForYou, getFeedsInstrumentByMarketId, getFeedsMarketsByMarketId, getFeedsNews, getFeedsSaved, getFeedsUserByUserId, getFeedsUsersByUserId, getFeedsUsersByUserIdPinned, getPostsByPostId, getPostsByPostIdComments, getPostsByPostIdCommentsByCommentIdReplies, getPostsByPostIdShares, postAttachments, postFeedsPost, postPosts, postPostsByPostIdComments, postPostsByPostIdCommentsByCommentIdLikes, postPostsByPostIdCommentsByCommentIdReplies, postPostsByPostIdCommentsByCommentIdRepliesByReplyIdLikes, postPostsByPostIdFollows, postPostsByPostIdLikes, postPostsByPostIdPins, postPostsByPostIdPollsByPollIdOptionsByOptionIdVotes, postPostsByPostIdSaves, postPostsPolls, postPostsShares, postReactionsByPostIdComment, putPostsByPostId, putPostsByPostIdCommentsByCommentId, putPostsByPostIdCommentsByCommentIdRepliesByReplyId",
     ]);
     const count = (toolset: string) =>
       catalog.operations.filter((operation) => operation.toolsetId === toolset).length;
@@ -73,7 +74,7 @@ describe("generated OpenAPI and tool catalogs", () => {
     const withReplacements = catalog.operations.filter(
       (operation) => operation.replacementOperationId !== null,
     );
-    expect(withReplacements).toHaveLength(3);
+    expect(withReplacements).toHaveLength(7);
     expect(withReplacements.every((operation) => operation.deprecated)).toBe(true);
     expect(
       withReplacements.every(
@@ -103,16 +104,20 @@ describe("generated OpenAPI and tool catalogs", () => {
     }
   });
 
-  it("preserves request media types", () => {
+  it("preserves request media types and the single binary upload", () => {
     expect(
       manifest.operations.filter(
         (operation) => operation.requestBody?.mediaType === "application/json",
       ),
-    ).toHaveLength(47);
+    ).toHaveLength(58);
     expect(
       manifest.operations.filter(
         (operation) => operation.requestBody?.mediaType === "multipart/form-data",
       ),
-    ).toHaveLength(0);
+    ).toHaveLength(1);
+    const attachment = catalog.operations.find(
+      (operation) => operation.operationId === "postAttachments",
+    );
+    expect(attachment?.requestBody?.hasBinary).toBe(true);
   });
 });

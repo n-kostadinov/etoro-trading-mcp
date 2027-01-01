@@ -15,8 +15,7 @@
     "PortfolioSearch": "portfolio-search",
     "Price Alerts": "price-alerts",
     "Rankings": "rankings",
-    "SSO - Applications": "sso-applications",
-    "SSO - Scopes": "sso-scopes",
+    "Social Feeds": "social-feeds",
     "Sub-Accounts": "sub-accounts",
     "Sub-Accounts - eToro Trading": "sub-accounts-etoro-trading",
     "Top Assets": "top-assets",
@@ -40,6 +39,10 @@
   "replacements": {
     "createAgentPortfolios": "createAgentPortfoliosV2",
     "createAgentPortfoliosByAgentPortfolioIdUserTokens": "createAgentPortfoliosByAgentPortfolioIdUserTokensV2",
-    "updateAgentPortfoliosByAgentPortfolioIdUserTokensByUserTokenId": "updateAgentPortfoliosByAgentPortfolioIdUserTokensByUserTokenIdV2"
+    "updateAgentPortfoliosByAgentPortfolioIdUserTokensByUserTokenId": "updateAgentPortfoliosByAgentPortfolioIdUserTokensByUserTokenIdV2",
+    "getFeedsInstrumentByMarketId": "getFeedsMarketsByMarketId",
+    "getFeedsUserByUserId": "getFeedsUsersByUserId",
+    "postFeedsPost": "postPosts",
+    "postReactionsByPostIdComment": "postPostsByPostIdComments"
   }
 }

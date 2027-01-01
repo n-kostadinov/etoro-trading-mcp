@@ -119,6 +119,30 @@ export interface paths {
         patch: operations["updateAgentPortfoliosByAgentPortfolioIdUserTokensByUserTokenId"];
         trace?: never;
     };
+    "/api/v1/attachments": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        /**
+         * Upload a media attachment
+         * @description **Rate limit:** 60 requests per 60 seconds. This is the **default shared quota** — it is shared with every other endpoint that has no dedicated limit, so requests across those endpoints all draw from the same budget.
+         *
+         *     ---
+         *
+         *     Two-step media upload: clients first upload a file here to receive an Attachment object, then pass its url in a POST /feeds/post or POST /reactions/.../comment payload. Accepts multipart/form-data with a binary file field. Supported formats: JPEG and PNG. Maximum file size: 8 MB (8,388,608 bytes). The returned url is a plain CDN URL scoped to the uploading user.
+         */
+        post: operations["postAttachments"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
     "/api/v1/balances": {
         parameters: {
             query?: never;
@@ -357,6 +381,321 @@ export interface paths {
          *     Retrieves curated investment lists available to the authenticated user.
          */
         get: operations["getCuratedLists"];
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/api/v1/feeds/following": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        /**
+         * Get following feed
+         * @description **Rate limit:** 60 requests per 60 seconds. This is a **shared quota** — the same budget is consumed by a group of related endpoints, so calling any of them reduces what is left for the others (you cannot call each at the full rate independently). Endpoints sharing this quota:
+         *     - `GET /api/v1/feeds/for-you`
+         *     - `GET /api/v1/feeds/instrument/{marketId}`
+         *     - `GET /api/v1/feeds/markets/{marketId}`
+         *     - `GET /api/v1/feeds/news`
+         *     - `GET /api/v1/feeds/saved`
+         *     - `GET /api/v1/feeds/user/{userId}`
+         *     - `GET /api/v1/feeds/users/{userId}`
+         *     - `GET /api/v1/feeds/users/{userId}/pinned`
+         *
+         *     ---
+         *
+         *     Returns a chronological feed of posts from users the authenticated user follows. Requires authentication.
+         */
+        get: operations["getFeedsFollowing"];
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/api/v1/feeds/for-you": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        /**
+         * Get personalised For You feed
+         * @description **Rate limit:** 60 requests per 60 seconds. This is a **shared quota** — the same budget is consumed by a group of related endpoints, so calling any of them reduces what is left for the others (you cannot call each at the full rate independently). Endpoints sharing this quota:
+         *     - `GET /api/v1/feeds/following`
+         *     - `GET /api/v1/feeds/instrument/{marketId}`
+         *     - `GET /api/v1/feeds/markets/{marketId}`
+         *     - `GET /api/v1/feeds/news`
+         *     - `GET /api/v1/feeds/saved`
+         *     - `GET /api/v1/feeds/user/{userId}`
+         *     - `GET /api/v1/feeds/users/{userId}`
+         *     - `GET /api/v1/feeds/users/{userId}/pinned`
+         *
+         *     ---
+         *
+         *     Returns a personalised feed for the authenticated user ranked by followed users, followed instruments, prior engagement, and freshness. Ranking method is resolved via A/B experiment (Optimizely) and per-user overrides. Requires authentication — this feed is intrinsically personal.
+         */
+        get: operations["getFeedsForYou"];
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/api/v1/feeds/instrument/{marketId}": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        /**
+         * Get instrument feed posts
+         * @deprecated
+         * @description **Rate limit:** 60 requests per 60 seconds. This is a **shared quota** — the same budget is consumed by a group of related endpoints, so calling any of them reduces what is left for the others (you cannot call each at the full rate independently). Endpoints sharing this quota:
+         *     - `GET /api/v1/feeds/following`
+         *     - `GET /api/v1/feeds/for-you`
+         *     - `GET /api/v1/feeds/markets/{marketId}`
+         *     - `GET /api/v1/feeds/news`
+         *     - `GET /api/v1/feeds/saved`
+         *     - `GET /api/v1/feeds/user/{userId}`
+         *     - `GET /api/v1/feeds/users/{userId}`
+         *     - `GET /api/v1/feeds/users/{userId}/pinned`
+         *
+         *     ---
+         *
+         *     [DEPRECATED — use GET /api/v1/feeds/markets/{marketId} instead] Retrieves feed posts associated with a specific financial instrument. The feed includes discussions, analyses, and other content related to the instrument.
+         */
+        get: operations["getFeedsInstrumentByMarketId"];
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/api/v1/feeds/markets/{marketId}": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        /**
+         * Get instrument feed posts
+         * @description **Rate limit:** 60 requests per 60 seconds. This is a **shared quota** — the same budget is consumed by a group of related endpoints, so calling any of them reduces what is left for the others (you cannot call each at the full rate independently). Endpoints sharing this quota:
+         *     - `GET /api/v1/feeds/following`
+         *     - `GET /api/v1/feeds/for-you`
+         *     - `GET /api/v1/feeds/instrument/{marketId}`
+         *     - `GET /api/v1/feeds/news`
+         *     - `GET /api/v1/feeds/saved`
+         *     - `GET /api/v1/feeds/user/{userId}`
+         *     - `GET /api/v1/feeds/users/{userId}`
+         *     - `GET /api/v1/feeds/users/{userId}/pinned`
+         *
+         *     ---
+         *
+         *     Retrieves feed posts associated with a specific financial instrument. The feed includes discussions, analyses, and other content related to the instrument.
+         */
+        get: operations["getFeedsMarketsByMarketId"];
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/api/v1/feeds/news": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        /**
+         * Get news feed
+         * @description **Rate limit:** 60 requests per 60 seconds. This is a **shared quota** — the same budget is consumed by a group of related endpoints, so calling any of them reduces what is left for the others (you cannot call each at the full rate independently). Endpoints sharing this quota:
+         *     - `GET /api/v1/feeds/following`
+         *     - `GET /api/v1/feeds/for-you`
+         *     - `GET /api/v1/feeds/instrument/{marketId}`
+         *     - `GET /api/v1/feeds/markets/{marketId}`
+         *     - `GET /api/v1/feeds/saved`
+         *     - `GET /api/v1/feeds/user/{userId}`
+         *     - `GET /api/v1/feeds/users/{userId}`
+         *     - `GET /api/v1/feeds/users/{userId}/pinned`
+         *
+         *     ---
+         *
+         *     Returns a ranked news feed for the authenticated user. Ranking method is resolved via A/B experiment and a configurable default.
+         */
+        get: operations["getFeedsNews"];
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/api/v1/feeds/post": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        /**
+         * Create a new discussion post
+         * @deprecated
+         * @description **Rate limit:** 20 requests per 60 seconds. This is a **dedicated** limit for this endpoint — it is **not shared** with (pooled across) any other endpoint, so the full rate is available to this endpoint alone.
+         *
+         *     ---
+         *
+         *     [DEPRECATED — use POST /api/v1/posts instead] Creates a new discussion post in the feed system. This endpoint allows users to create posts that can be associated with instruments, users, or general discussions.
+         */
+        post: operations["postFeedsPost"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/api/v1/feeds/saved": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        /**
+         * Get saved feed
+         * @description **Rate limit:** 60 requests per 60 seconds. This is a **shared quota** — the same budget is consumed by a group of related endpoints, so calling any of them reduces what is left for the others (you cannot call each at the full rate independently). Endpoints sharing this quota:
+         *     - `GET /api/v1/feeds/following`
+         *     - `GET /api/v1/feeds/for-you`
+         *     - `GET /api/v1/feeds/instrument/{marketId}`
+         *     - `GET /api/v1/feeds/markets/{marketId}`
+         *     - `GET /api/v1/feeds/news`
+         *     - `GET /api/v1/feeds/user/{userId}`
+         *     - `GET /api/v1/feeds/users/{userId}`
+         *     - `GET /api/v1/feeds/users/{userId}/pinned`
+         *
+         *     ---
+         *
+         *     Returns a list of posts the authenticated user has bookmarked. Only the requesting user can see their own saved feed. Requires authentication.
+         */
+        get: operations["getFeedsSaved"];
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/api/v1/feeds/user/{userId}": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        /**
+         * Get user feed posts
+         * @deprecated
+         * @description **Rate limit:** 60 requests per 60 seconds. This is a **shared quota** — the same budget is consumed by a group of related endpoints, so calling any of them reduces what is left for the others (you cannot call each at the full rate independently). Endpoints sharing this quota:
+         *     - `GET /api/v1/feeds/following`
+         *     - `GET /api/v1/feeds/for-you`
+         *     - `GET /api/v1/feeds/instrument/{marketId}`
+         *     - `GET /api/v1/feeds/markets/{marketId}`
+         *     - `GET /api/v1/feeds/news`
+         *     - `GET /api/v1/feeds/saved`
+         *     - `GET /api/v1/feeds/users/{userId}`
+         *     - `GET /api/v1/feeds/users/{userId}/pinned`
+         *
+         *     ---
+         *
+         *     [DEPRECATED — use GET /api/v1/feeds/users/{userId} instead] Retrieves feed posts associated with a specific user. The feed includes the user's discussions, analyses, and other content they have posted.
+         */
+        get: operations["getFeedsUserByUserId"];
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/api/v1/feeds/users/{userId}": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        /**
+         * Get user feed posts
+         * @description **Rate limit:** 60 requests per 60 seconds. This is a **shared quota** — the same budget is consumed by a group of related endpoints, so calling any of them reduces what is left for the others (you cannot call each at the full rate independently). Endpoints sharing this quota:
+         *     - `GET /api/v1/feeds/following`
+         *     - `GET /api/v1/feeds/for-you`
+         *     - `GET /api/v1/feeds/instrument/{marketId}`
+         *     - `GET /api/v1/feeds/markets/{marketId}`
+         *     - `GET /api/v1/feeds/news`
+         *     - `GET /api/v1/feeds/saved`
+         *     - `GET /api/v1/feeds/user/{userId}`
+         *     - `GET /api/v1/feeds/users/{userId}/pinned`
+         *
+         *     ---
+         *
+         *     Retrieves feed posts associated with a specific user. The feed includes the user's discussions, analyses, and other content they have posted.
+         */
+        get: operations["getFeedsUsersByUserId"];
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/api/v1/feeds/users/{userId}/pinned": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        /**
+         * Get user pinned feed posts
+         * @description **Rate limit:** 60 requests per 60 seconds. This is a **shared quota** — the same budget is consumed by a group of related endpoints, so calling any of them reduces what is left for the others (you cannot call each at the full rate independently). Endpoints sharing this quota:
+         *     - `GET /api/v1/feeds/following`
+         *     - `GET /api/v1/feeds/for-you`
+         *     - `GET /api/v1/feeds/instrument/{marketId}`
+         *     - `GET /api/v1/feeds/markets/{marketId}`
+         *     - `GET /api/v1/feeds/news`
+         *     - `GET /api/v1/feeds/saved`
+         *     - `GET /api/v1/feeds/user/{userId}`
+         *     - `GET /api/v1/feeds/users/{userId}`
+         *
+         *     ---
+         *
+         *     Retrieves the posts that the specified user has pinned to the top of their profile feed. The pinned feed surfaces highlighted content the user has explicitly chosen to feature, ordered by pin time.
+         */
+        get: operations["getFeedsUsersByUserIdPinned"];
         put?: never;
         post?: never;
         delete?: never;
@@ -962,6 +1301,499 @@ export interface paths {
         patch?: never;
         trace?: never;
     };
+    "/api/v1/posts": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        /**
+         * Create a new discussion post
+         * @description **Rate limit:** 60 requests per 60 seconds. This is the **default shared quota** — it is shared with every other endpoint that has no dedicated limit, so requests across those endpoints all draw from the same budget.
+         *
+         *     ---
+         *
+         *     Creates a new discussion post in the feed system. This endpoint allows users to create posts that can be associated with instruments, users, or general discussions.
+         */
+        post: operations["postPosts"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/api/v1/posts/polls": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        /**
+         * Create a poll post
+         * @description **Rate limit:** 60 requests per 60 seconds. This is the **default shared quota** — it is shared with every other endpoint that has no dedicated limit, so requests across those endpoints all draw from the same budget.
+         *
+         *     ---
+         *
+         *     Creates a new poll post. The poll must include a title and at least 2 options. Once created the poll is immutable — options and title cannot be changed. The post itself can still be deleted.
+         */
+        post: operations["postPostsPolls"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/api/v1/posts/shares": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        /**
+         * Share a post
+         * @description **Rate limit:** 60 requests per 60 seconds. This is the **default shared quota** — it is shared with every other endpoint that has no dedicated limit, so requests across those endpoints all draw from the same budget.
+         *
+         *     ---
+         *
+         *     Creates a share post that references an existing post. Two variants are supported:
+         *
+         *     - **Reshare** — send `message` as an empty string (`""`).
+         *     - **Quote share** — send `message` with your commentary text.
+         *
+         *     Returns 201 on success. See the request body for field-level semantics, including how to collapse share chains.
+         */
+        post: operations["postPostsShares"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/api/v1/posts/{postId}": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        /**
+         * Get a single post by ID
+         * @description **Rate limit:** 60 requests per 60 seconds. This is the **default shared quota** — it is shared with every other endpoint that has no dedicated limit, so requests across those endpoints all draw from the same budget.
+         *
+         *     ---
+         *
+         *     Retrieves a single discussion post by its ID, including comments preview, emotions data, and requester context. Authentication is optional — unauthenticated requests receive the post without personalised requester context.
+         */
+        get: operations["getPostsByPostId"];
+        /**
+         * Update an existing post
+         * @description **Rate limit:** 60 requests per 60 seconds. This is the **default shared quota** — it is shared with every other endpoint that has no dedicated limit, so requests across those endpoints all draw from the same budget.
+         *
+         *     ---
+         *
+         *     Updates the authenticated user's own post in-place. The owner field is derived from the authentication token and must not be supplied in the request body. Editable fields: message, tags, mentions, attachments.
+         */
+        put: operations["putPostsByPostId"];
+        post?: never;
+        /**
+         * Soft-delete a post
+         * @description **Rate limit:** 60 requests per 60 seconds. This is the **default shared quota** — it is shared with every other endpoint that has no dedicated limit, so requests across those endpoints all draw from the same budget.
+         *
+         *     ---
+         *
+         *     Soft-deletes the authenticated user's own post. Sets isDeleted=true and blanks message text and attachments. Child comments and like/comment counters are preserved. The post is removed from all feed listings.
+         */
+        delete: operations["deletePostsByPostId"];
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/api/v1/posts/{postId}/comments": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        /**
+         * List comments on a post
+         * @description **Rate limit:** 60 requests per 60 seconds. This is the **default shared quota** — it is shared with every other endpoint that has no dedicated limit, so requests across those endpoints all draw from the same budget.
+         *
+         *     ---
+         *
+         *     Returns a paginated list of top-level comments on a post. Soft-deleted comments are included with isDeleted=true and blanked content so reply trees remain navigable. Authentication is optional — unauthenticated requests omit requesterContext.
+         */
+        get: operations["getPostsByPostIdComments"];
+        put?: never;
+        /**
+         * Create a comment on a post
+         * @description **Rate limit:** 60 requests per 60 seconds. This is the **default shared quota** — it is shared with every other endpoint that has no dedicated limit, so requests across those endpoints all draw from the same budget.
+         *
+         *     ---
+         *
+         *     Creates a new comment on a specific discussion post. Comments can include text, mentions, tags, and attachments.
+         */
+        post: operations["postPostsByPostIdComments"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/api/v1/posts/{postId}/comments/{commentId}": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        /**
+         * Update a comment
+         * @description **Rate limit:** 60 requests per 60 seconds. This is the **default shared quota** — it is shared with every other endpoint that has no dedicated limit, so requests across those endpoints all draw from the same budget.
+         *
+         *     ---
+         *
+         *     Edits the authenticated user's own comment in-place. Sets editStatus to Edited. Emotion counts, repliesCount, and created are preserved. Owner is derived from the auth token.
+         */
+        put: operations["putPostsByPostIdCommentsByCommentId"];
+        post?: never;
+        /**
+         * Soft-delete a comment
+         * @description **Rate limit:** 60 requests per 60 seconds. This is the **default shared quota** — it is shared with every other endpoint that has no dedicated limit, so requests across those endpoints all draw from the same budget.
+         *
+         *     ---
+         *
+         *     Soft-deletes the authenticated user's own comment. Sets isDeleted=true and blanks message text and attachments. Replies are preserved and the parent post's totalCommentsAndReplies is decremented only by the deleted node.
+         */
+        delete: operations["deletePostsByPostIdCommentsByCommentId"];
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/api/v1/posts/{postId}/comments/{commentId}/likes": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        /**
+         * Like a comment
+         * @description **Rate limit:** 60 requests per 60 seconds. This is the **default shared quota** — it is shared with every other endpoint that has no dedicated limit, so requests across those endpoints all draw from the same budget.
+         *
+         *     ---
+         *
+         *     Toggles a Like emotion on the specified comment for the authenticated user. emotionType defaults to Like (the only supported emotion type). The call is idempotent — liking an already-liked entity succeeds silently.
+         */
+        post: operations["postPostsByPostIdCommentsByCommentIdLikes"];
+        /**
+         * Unlike a comment
+         * @description **Rate limit:** 60 requests per 60 seconds. This is the **default shared quota** — it is shared with every other endpoint that has no dedicated limit, so requests across those endpoints all draw from the same budget.
+         *
+         *     ---
+         *
+         *     Removes the authenticated user's Like from the specified comment. emotionType defaults to Like (the only supported emotion type). The call is idempotent — unliking an entity with no active like succeeds silently.
+         */
+        delete: operations["deletePostsByPostIdCommentsByCommentIdLikes"];
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/api/v1/posts/{postId}/comments/{commentId}/replies": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        /**
+         * List replies on a comment
+         * @description **Rate limit:** 60 requests per 60 seconds. This is the **default shared quota** — it is shared with every other endpoint that has no dedicated limit, so requests across those endpoints all draw from the same budget.
+         *
+         *     ---
+         *
+         *     Returns a paginated list of replies nested under a specific comment. Authentication is optional.
+         */
+        get: operations["getPostsByPostIdCommentsByCommentIdReplies"];
+        put?: never;
+        /**
+         * Create a reply
+         * @description **Rate limit:** 60 requests per 60 seconds. This is the **default shared quota** — it is shared with every other endpoint that has no dedicated limit, so requests across those endpoints all draw from the same budget.
+         *
+         *     ---
+         *
+         *     Creates a reply nested under an existing comment. Replies are 1-level deep — replying to a reply attaches to the same parent comment with an inline @mention to the reply author. Increments parent comment's repliesCount and the post's totalCommentsAndReplies.
+         */
+        post: operations["postPostsByPostIdCommentsByCommentIdReplies"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/api/v1/posts/{postId}/comments/{commentId}/replies/{replyId}": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        /**
+         * Update a reply
+         * @description **Rate limit:** 60 requests per 60 seconds. This is the **default shared quota** — it is shared with every other endpoint that has no dedicated limit, so requests across those endpoints all draw from the same budget.
+         *
+         *     ---
+         *
+         *     Edits the authenticated user's own reply in-place. Same semantics as updating a comment.
+         */
+        put: operations["putPostsByPostIdCommentsByCommentIdRepliesByReplyId"];
+        post?: never;
+        /**
+         * Soft-delete a reply
+         * @description **Rate limit:** 60 requests per 60 seconds. This is the **default shared quota** — it is shared with every other endpoint that has no dedicated limit, so requests across those endpoints all draw from the same budget.
+         *
+         *     ---
+         *
+         *     Soft-deletes the authenticated user's own reply.
+         */
+        delete: operations["deletePostsByPostIdCommentsByCommentIdRepliesByReplyId"];
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/api/v1/posts/{postId}/comments/{commentId}/replies/{replyId}/likes": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        /**
+         * Like a reply
+         * @description **Rate limit:** 60 requests per 60 seconds. This is the **default shared quota** — it is shared with every other endpoint that has no dedicated limit, so requests across those endpoints all draw from the same budget.
+         *
+         *     ---
+         *
+         *     Toggles a Like emotion on the specified reply for the authenticated user. emotionType defaults to Like (the only supported emotion type). The call is idempotent — liking an already-liked entity succeeds silently.
+         */
+        post: operations["postPostsByPostIdCommentsByCommentIdRepliesByReplyIdLikes"];
+        /**
+         * Unlike a reply
+         * @description **Rate limit:** 60 requests per 60 seconds. This is the **default shared quota** — it is shared with every other endpoint that has no dedicated limit, so requests across those endpoints all draw from the same budget.
+         *
+         *     ---
+         *
+         *     Removes the authenticated user's Like from the specified reply. emotionType defaults to Like (the only supported emotion type). The call is idempotent — unliking an entity with no active like succeeds silently.
+         */
+        delete: operations["deletePostsByPostIdCommentsByCommentIdRepliesByReplyIdLikes"];
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/api/v1/posts/{postId}/follows": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        /**
+         * Follow a post
+         * @description **Rate limit:** 60 requests per 60 seconds. This is the **default shared quota** — it is shared with every other endpoint that has no dedicated limit, so requests across those endpoints all draw from the same budget.
+         *
+         *     ---
+         *
+         *     Subscribes the authenticated user to push notifications when the post receives new comments or replies. Drives requesterContext.isFollowing on subsequent reads. Idempotent — following an already-followed post succeeds silently. This endpoint takes no request body.
+         */
+        post: operations["postPostsByPostIdFollows"];
+        /**
+         * Unfollow a post
+         * @description **Rate limit:** 60 requests per 60 seconds. This is the **default shared quota** — it is shared with every other endpoint that has no dedicated limit, so requests across those endpoints all draw from the same budget.
+         *
+         *     ---
+         *
+         *     Unsubscribes the authenticated user from notifications on this post. Idempotent — unfollowing a post that was never followed succeeds silently.
+         */
+        delete: operations["deletePostsByPostIdFollows"];
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/api/v1/posts/{postId}/likes": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        /**
+         * Like a post
+         * @description **Rate limit:** 60 requests per 60 seconds. This is the **default shared quota** — it is shared with every other endpoint that has no dedicated limit, so requests across those endpoints all draw from the same budget.
+         *
+         *     ---
+         *
+         *     Toggles a Like emotion on the specified post for the authenticated user. emotionType defaults to Like (the only supported emotion type). The call is idempotent — liking an already-liked entity succeeds silently.
+         */
+        post: operations["postPostsByPostIdLikes"];
+        /**
+         * Unlike a post
+         * @description **Rate limit:** 60 requests per 60 seconds. This is the **default shared quota** — it is shared with every other endpoint that has no dedicated limit, so requests across those endpoints all draw from the same budget.
+         *
+         *     ---
+         *
+         *     Removes the authenticated user's Like from the specified post. emotionType defaults to Like (the only supported emotion type). The call is idempotent — unliking an entity with no active like succeeds silently.
+         */
+        delete: operations["deletePostsByPostIdLikes"];
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/api/v1/posts/{postId}/pins": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        /**
+         * Pin post to profile
+         * @description **Rate limit:** 60 requests per 60 seconds. This is the **default shared quota** — it is shared with every other endpoint that has no dedicated limit, so requests across those endpoints all draw from the same budget.
+         *
+         *     ---
+         *
+         *     Pins the specified post to the authenticated user's profile so it appears at the top of their feed. Users can pin only their own posts. The call is idempotent — pinning an already-pinned post succeeds silently.
+         */
+        post: operations["postPostsByPostIdPins"];
+        /**
+         * Unpin post from profile
+         * @description **Rate limit:** 60 requests per 60 seconds. This is the **default shared quota** — it is shared with every other endpoint that has no dedicated limit, so requests across those endpoints all draw from the same budget.
+         *
+         *     ---
+         *
+         *     Removes the authenticated user's pin from the specified post. The call is idempotent — unpinning a post that is not currently pinned succeeds silently.
+         */
+        delete: operations["deletePostsByPostIdPins"];
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/api/v1/posts/{postId}/polls/{pollId}/options/{optionId}/votes": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        /**
+         * Vote on a poll option
+         * @description **Rate limit:** 60 requests per 60 seconds. This is the **default shared quota** — it is shared with every other endpoint that has no dedicated limit, so requests across those endpoints all draw from the same budget.
+         *
+         *     ---
+         *
+         *     Casts the authenticated user's vote on a specific poll option. Each user can vote only once per poll. Poll owners cannot vote on their own poll.
+         */
+        post: operations["postPostsByPostIdPollsByPollIdOptionsByOptionIdVotes"];
+        /**
+         * Remove poll vote
+         * @description **Rate limit:** 60 requests per 60 seconds. This is the **default shared quota** — it is shared with every other endpoint that has no dedicated limit, so requests across those endpoints all draw from the same budget.
+         *
+         *     ---
+         *
+         *     Removes the authenticated user's vote from a specific poll option.
+         */
+        delete: operations["deletePostsByPostIdPollsByPollIdOptionsByOptionIdVotes"];
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/api/v1/posts/{postId}/saves": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        /**
+         * Save a post
+         * @description **Rate limit:** 60 requests per 60 seconds. This is the **default shared quota** — it is shared with every other endpoint that has no dedicated limit, so requests across those endpoints all draw from the same budget.
+         *
+         *     ---
+         *
+         *     Bookmarks a post for the authenticated user. Idempotent — saving an already-saved post succeeds silently. The save is private and visible only to the saving user. This endpoint takes no request body.
+         */
+        post: operations["postPostsByPostIdSaves"];
+        /**
+         * Unsave a post
+         * @description **Rate limit:** 60 requests per 60 seconds. This is the **default shared quota** — it is shared with every other endpoint that has no dedicated limit, so requests across those endpoints all draw from the same budget.
+         *
+         *     ---
+         *
+         *     Removes a post from the authenticated user's saved bookmarks. Idempotent — unsaving a post that was never saved succeeds silently.
+         */
+        delete: operations["deletePostsByPostIdSaves"];
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/api/v1/posts/{postId}/shares": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        /**
+         * List shares of a post
+         * @description **Rate limit:** 60 requests per 60 seconds. This is the **default shared quota** — it is shared with every other endpoint that has no dedicated limit, so requests across those endpoints all draw from the same budget.
+         *
+         *     ---
+         *
+         *     Returns a paginated list of shares of the specified post, including both plain reshares and quote shares. Authentication is optional.
+         */
+        get: operations["getPostsByPostIdShares"];
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
     "/api/v1/price-alerts": {
         parameters: {
             query?: never;
@@ -1026,75 +1858,7 @@ export interface paths {
         patch: operations["patchPriceAlertsByAlertId"];
         trace?: never;
     };
-    "/api/v1/sso/applications": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        /**
-         * List my OAuth applications
-         * List my OAuth applications
-         * @description **Rate limit:** 60 requests per 60 seconds. This is the **default shared quota** — it is shared with every other endpoint that has no dedicated limit, so requests across those endpoints all draw from the same budget.
-         *
-         *     ---
-         *
-         *     Returns every OAuth application where the authenticated user (matched by GCID) is listed as an administrator. The `clientSecret` is never included in this response - it is revealed only when the application is created, or when it is replaced via `POST /api/v1/sso/applications/{clientId}/client-secret`.
-         */
-        get: operations["getApplications"];
-        put?: never;
-        /**
-         * Create a new OAuth application
-         * Register OAuth application
-         * @description **Rate limit:** 60 requests per 60 seconds. This is the **default shared quota** — it is shared with every other endpoint that has no dedicated limit, so requests across those endpoints all draw from the same budget.
-         *
-         *     ---
-         *
-         *     Creates a new OAuth application. The authenticated user automatically becomes the application admin. Both `clientId` and `clientSecret` are auto-generated server-side. The `clientSecret` is returned **only in this response** (one-time reveal) - subsequent reads will never expose it again, so callers must store it securely. Auto-populated defaults (audience, applicationType, supported flows, token expirations) come from service configuration. Validation: `applicationName` max 100 chars, `applicationIconUrl` max 500 chars, each `redirectUri` max 500 chars and unique, each `scopeId` positive and recognized in the scope catalog.
-         */
-        post: operations["createApplications"];
-        delete?: never;
-        options?: never;
-        head?: never;
-        patch?: never;
-        trace?: never;
-    };
-    "/api/v1/sso/applications/{clientId}": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        get?: never;
-        /**
-         * Update an OAuth application
-         * Update OAuth application
-         * @description **Rate limit:** 60 requests per 60 seconds. This is the **default shared quota** — it is shared with every other endpoint that has no dedicated limit, so requests across those endpoints all draw from the same budget.
-         *
-         *     ---
-         *
-         *     Updates one or more modifiable fields of an existing OAuth application. Only the application's admin (the caller's GCID must be in `adminGcids`) can perform updates. Non-admins receive `404 Not Found` (opaque authorization - the gateway does not disclose whether the application exists). At least one field must be provided in the body; omitted fields are left unchanged. Uniqueness and length constraints match the create endpoint.
-         */
-        put: operations["updateApplicationsByClientId"];
-        post?: never;
-        /**
-         * Delete an OAuth application
-         * Delete OAuth application
-         * @description **Rate limit:** 60 requests per 60 seconds. This is the **default shared quota** — it is shared with every other endpoint that has no dedicated limit, so requests across those endpoints all draw from the same budget.
-         *
-         *     ---
-         *
-         *     Permanently deletes an OAuth application. Only the application's admin can delete it. Non-admins receive `404 Not Found` (opaque authorization). The application stops appearing in `GET /api/v1/sso/applications` within a few seconds.
-         */
-        delete: operations["deleteApplicationsByClientId"];
-        options?: never;
-        head?: never;
-        patch?: never;
-        trace?: never;
-    };
-    "/api/v1/sso/applications/{clientId}/client-secret": {
+    "/api/v1/reactions/{postId}/comment": {
         parameters: {
             query?: never;
             header?: never;
@@ -1104,40 +1868,15 @@ export interface paths {
         get?: never;
         put?: never;
         /**
-         * Replace an application's client secret
-         * Replace OAuth client secret
-         * @description **Rate limit:** 60 requests per 60 seconds. This is the **default shared quota** — it is shared with every other endpoint that has no dedicated limit, so requests across those endpoints all draw from the same budget.
+         * Create a comment on a post
+         * @deprecated
+         * @description **Rate limit:** 20 requests per 60 seconds. This is a **dedicated** limit for this endpoint — it is **not shared** with (pooled across) any other endpoint, so the full rate is available to this endpoint alone.
          *
          *     ---
          *
-         *     Replaces the application's `clientSecret` and returns the new one. Only the application's admin (the caller's GCID must be in `adminGcids`) can rotate. Non-admins receive `404 Not Found` (opaque authorization). **The current secret is not required** - ownership is proven by the access token and the application's `adminGcids`, not by presenting the old secret, which may have been leaked; a leaked secret is the usual reason to rotate. **The previous secret stops working immediately** - there is no overlap window, so anything still using it fails as soon as this call returns. The new secret is returned **only in this response** (one-time reveal) and can never be read again, only replaced. Nothing else about the application changes. An application created moments earlier may briefly answer `404` while it propagates; retry.
+         *     [DEPRECATED — use POST /api/v1/posts/{postId}/comments instead] Creates a new comment on a specific discussion post. Comments can include text, mentions, tags, and attachments.
          */
-        post: operations["rotateApplicationsClientSecretByClientId"];
-        delete?: never;
-        options?: never;
-        head?: never;
-        patch?: never;
-        trace?: never;
-    };
-    "/api/v1/sso/scopes": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        /**
-         * List supported OAuth scopes
-         * List available OAuth scopes
-         * @description **Rate limit:** 60 requests per 60 seconds. This is the **default shared quota** — it is shared with every other endpoint that has no dedicated limit, so requests across those endpoints all draw from the same budget.
-         *
-         *     ---
-         *
-         *     Returns the public catalog of OAuth scopes that can be requested when creating or updating an application. Use this endpoint to render scope pickers and to validate scope ids client-side before calling create/update. Scopes reserved for partner applications are not listed, and create/update reject them with `400`.
-         */
-        get: operations["getScopes"];
-        put?: never;
-        post?: never;
+        post: operations["postReactionsByPostIdComment"];
         delete?: never;
         options?: never;
         head?: never;
@@ -4022,10 +4761,6 @@ export interface components {
              */
             userTokenName?: string;
         };
-        AgentPortfolioApi_ErrorResponse: {
-            errorCode?: string;
-            errorMessage?: string;
-        };
         AgentPortfolioApi_GetAllowedScopesResponse: {
             /**
              * @description The permission scope names that may be assigned to agent-portfolio user tokens.
@@ -4136,6 +4871,57 @@ export interface components {
              */
             userTokenName?: string;
         };
+        /** @description Account-level balance and equity totals. */
+        AggregatedPortfolioAccountTotals: {
+            /**
+             * Format: double
+             * @description Cash available for new trades: accountBalance minus accountFrozenCash.
+             */
+            accountAvailableCash?: number;
+            /**
+             * Format: double
+             * @description Total cash balance (available + frozen), excluding invested amounts.
+             */
+            accountBalance?: number;
+            /**
+             * Format: double
+             * @description Unrealized P&L across all manual positions and copy-trading mirrors in account currency.
+             */
+            accountCurrentPnl?: number;
+            /**
+             * Format: double
+             * @description Cash reserved for pending open orders.
+             */
+            accountFrozenCash?: number;
+            /**
+             * Format: double
+             * @description Total margin in use: manual position margins + frozen order amounts + mirror active margins.
+             */
+            accountTotalUsedMargin?: number;
+            /**
+             * Format: double
+             * @description Total portfolio value: accountAvailableCash + accountTotalUsedMargin + accountCurrentPnl.
+             */
+            accountTotalValue?: number;
+            /**
+             * Format: double
+             * @description Today's unrealized gain in account currency. Present when pnlLevel=DailyPnl.
+             * @example -24.57
+             */
+            dailyGainAccountCurrency?: number;
+            /**
+             * Format: double
+             * @description Today's gain as a percentage of yesterday's total value. Present when pnlLevel=DailyPnl.
+             * @example -0.47
+             */
+            dailyGainAccountCurrencyPercent?: number;
+            /**
+             * Format: double
+             * @description Total portfolio value as of yesterday's close. Present when pnlLevel=DailyPnl.
+             * @example 5179.05
+             */
+            yesterdayTotalValue?: number;
+        };
         AggregatedPortfolioDemoMirrorFilter: {
             instrumentIds?: number[] | null;
             /**
@@ -4184,6 +4970,213 @@ export interface components {
              * @enum {string}
              */
             pnlLevel: "none" | "pnl" | "dailyPnl";
+        };
+        /** @description Aggregated data across all positions for a single instrument. */
+        AggregatedPortfolioInstrumentAggregate: {
+            /**
+             * Format: double
+             * @description Unrealized P&L for this instrument in account currency.
+             */
+            accountCurrencyReturn?: number;
+            /**
+             * Format: double
+             * @description Return on equity in account currency: accountCurrencyReturn / totalMarginAccountCurrency.
+             */
+            accountCurrencyRoePercent?: number;
+            /** @description ISO 4217 code of the instrument's base currency (e.g. 'USD', 'EUR'). */
+            assetCurrency?: string;
+            /**
+             * Format: double
+             * @description Weighted average asset-to-account-currency conversion rate at position open.
+             */
+            avgConversionRate?: number;
+            /**
+             * Format: double
+             * @description Average leverage across all positions for this instrument.
+             */
+            avgLeverage?: number;
+            /**
+             * Format: double
+             * @description Weighted average open rate across all positions for this instrument.
+             */
+            avgOpenRate?: number;
+            /**
+             * Format: double
+             * @description Today's unrealized gain for this instrument in the portfolio, in account currency. Present when pnlLevel=DailyPnl.
+             * @example -18.42
+             */
+            dailyGainAccountCurrency?: number;
+            /**
+             * Format: double
+             * @description Today's unrealized gain for this instrument in the portfolio, in asset currency. Present when pnlLevel=DailyPnl.
+             * @example -18.42
+             */
+            dailyGainAssetCurrency?: number;
+            /**
+             * Format: int32
+             * @description eToro instrument identifier.
+             */
+            instrumentId?: number;
+            /**
+             * Format: double
+             * @description Current liquidation value in account currency: totalMarginAccountCurrency + accountCurrencyReturn.
+             */
+            liquidationValueAccountCurrency?: number;
+            /**
+             * Format: double
+             * @description Current liquidation value in asset currency.
+             */
+            liquidationValueAssetCurrency?: number;
+            /**
+             * Format: double
+             * @description Direction-aware weighted average open rate (long contributions minus short).
+             */
+            netAvgOpenRate?: number;
+            /**
+             * Format: double
+             * @description Net contracts across all positions (positive = net long, negative = net short).
+             */
+            netContracts?: number;
+            /**
+             * Format: double
+             * @description Net current market exposure in account currency.
+             */
+            netCurrentExposureAccountCurrency?: number;
+            /**
+             * Format: double
+             * @description Net current market exposure in asset currency.
+             */
+            netCurrentExposureAssetCurrency?: number;
+            /**
+             * Format: double
+             * @description Net initial exposure at open in account currency.
+             */
+            netInitialExposureAccountCurrency?: number;
+            /**
+             * Format: double
+             * @description Net units across all positions (positive = net long, negative = net short).
+             */
+            netUnits?: number;
+            /**
+             * Format: double
+             * @description Unrealized P&L for this instrument in asset currency. Null when P&L calculation is not requested.
+             */
+            pnlAssetCurrency?: number | null;
+            /**
+             * Format: double
+             * @description Sum of transaction fees taken on positions of this instrument, in asset currency.
+             */
+            totalFees?: number;
+            /**
+             * Format: double
+             * @description Sum of transaction fees taken on positions of this instrument, in account currency.
+             */
+            totalFeesAcctCcy?: number;
+            /**
+             * Format: double
+             * @description Sum of margins across all positions for this instrument, in account currency.
+             */
+            totalMarginAccountCurrency?: number;
+            /**
+             * Format: double
+             * @description Sum of margins across all positions for this instrument, in asset currency.
+             */
+            totalMarginAssetCurrency?: number;
+            /**
+             * Format: double
+             * @description Sum of taxes for this instrument, in asset currency.
+             */
+            totalTaxes?: number;
+            /**
+             * Format: double
+             * @description Sum of taxes for this instrument, in account currency.
+             */
+            totalTaxesAcctCcy?: number;
+        };
+        /** @description Aggregated data for a single copy-trading relationship. */
+        AggregatedPortfolioMirrorAggregate: {
+            /** @description Positions held within this copy-trading mirror, grouped by instrument. */
+            instrumentAggregates?: components["schemas"]["AggregatedPortfolioInstrumentAggregate"][];
+            /**
+             * Format: double
+             * @description Cash available within this mirror for new copy positions.
+             */
+            mirrorAvailableCash?: number;
+            /**
+             * Format: double
+             * @description Accumulated net profit from all closed positions within this mirror.
+             */
+            mirrorClosedPositionsPnl?: number;
+            /**
+             * Format: double
+             * @description Total amount ever deposited into this mirror: initialInvestment + depositSummary.
+             */
+            mirrorDepositTotal?: number;
+            /**
+             * Format: int32
+             * @description Mirror identifier. A value of 0 represents manually held positions.
+             */
+            mirrorId?: number;
+            /**
+             * Format: double
+             * @description Stop-loss threshold in account currency. The mirror liquidates when its value falls to this level.
+             */
+            mirrorStopLoss?: number;
+            /**
+             * Format: double
+             * @description Stop-loss threshold as a percentage of the mirror's current value.
+             */
+            mirrorStopLossPercentage?: number;
+            mirrorTotals?: components["schemas"]["AggregatedPortfolioMirrorTotals"];
+            /**
+             * Format: double
+             * @description Total amount ever withdrawn from this mirror.
+             */
+            mirrorWithdrawalTotal?: number;
+        };
+        /** @description Aggregated totals for a copy-trading mirror. */
+        AggregatedPortfolioMirrorTotals: {
+            /**
+             * Format: double
+             * @description Total margin in active use within this mirror: mirrorAvailableCash + sum of position margins minus closed positions P&L.
+             */
+            mirrorActiveMargin?: number;
+            /**
+             * Format: double
+             * @description Today's unrealized gain for this mirror in account currency. Present when pnlLevel=DailyPnl.
+             * @example -6.15
+             */
+            mirrorDailyGainAccountCurrency?: number;
+            /**
+             * Format: double
+             * @description Current mirror value: mirrorActiveMargin + mirrorPositionsPnl.
+             */
+            mirrorLiquidationValue?: number;
+            /**
+             * Format: double
+             * @description This mirror's active margin as a percentage of the account's total used margin.
+             */
+            mirrorMarginPercent?: number;
+            /**
+             * Format: double
+             * @description Net amount funded into the mirror: mirrorDepositTotal minus mirrorWithdrawalTotal.
+             */
+            mirrorNetFunding?: number;
+            /**
+             * Format: double
+             * @description Total P&L from open and closed positions within the mirror, in account currency.
+             */
+            mirrorPositionsPnl?: number;
+            /**
+             * Format: double
+             * @description mirrorPositionsPnl as a percentage of mirrorLiquidationValue.
+             */
+            mirrorPositionsPnlPercent?: number;
+            /**
+             * Format: double
+             * @description This mirror's liquidation value as a percentage of the account's total value.
+             */
+            mirrorValuePercent?: number;
         };
         AggregatedPortfolioRealMirrorFilter: {
             instrumentIds?: number[] | null;
@@ -4234,57 +5227,6 @@ export interface components {
              */
             pnlLevel: "none" | "pnl" | "dailyPnl";
         };
-        /** @description Full application record. The `clientSecret` is intentionally excluded. */
-        ApplicationItem: {
-            /** @description GCIDs of users who can administer this application. */
-            adminGcids?: number[];
-            /** @description GCIDs permitted to use this application. */
-            allowedGcids?: number[];
-            /**
-             * Format: uri
-             * @description URL of the application icon.
-             */
-            applicationIconUrl?: string;
-            /**
-             * Format: int64
-             * @description Internal numeric identifier of the application.
-             */
-            applicationId?: number;
-            /** @description Display name of the application. */
-            applicationName?: string;
-            /** @description Lifecycle state of the application (e.g. `InDev`, `Approved`). */
-            applicationState?: string;
-            /** @description OAuth application type (e.g. `public`, `confidential`). */
-            applicationType?: string;
-            /** @description OAuth audience claim issued for tokens minted for this application. */
-            audience?: string;
-            /**
-             * Format: uuid
-             * @description OAuth client identifier. Stable across the lifetime of the application.
-             */
-            clientId?: string;
-            /** @description Registered OAuth redirect URIs. */
-            redirectUris?: string[];
-            /** @description Scopes assigned to the application, including which are mandatory at consent time. */
-            scopes?: components["schemas"]["ApplicationScopeItem"][];
-            /** @description Lifetime of issued SSO access tokens, in minutes. */
-            ssoAccessTokenExpirationInMinutes?: number;
-            /** @description Lifetime of issued SSO id tokens, in minutes. */
-            ssoIdTokenExpirationInMinutes?: number;
-            /** @description Lifetime of issued SSO refresh tokens, in minutes. */
-            ssoRefreshTokenExpirationInMinutes?: number;
-            /** @description PKCE code-challenge methods supported by the application (e.g. `S256`). */
-            supportedCodeChallengeMethods?: string[];
-            /** @description OAuth flows supported by the application (e.g. `authorization_code`, `refresh_token`). */
-            supportedFlows?: string[];
-        };
-        /** @description Scope entry as returned in application reads. */
-        ApplicationScopeItem: {
-            /** @description When true, the user cannot deselect this scope on the consent screen. */
-            isMandatory?: boolean;
-            /** @description Scope identifier. */
-            scopeId?: number;
-        };
         /** @description Represents a scored asset entry from the impressions cache */
         AssetScore: {
             /**
@@ -4333,6 +5275,138 @@ export interface components {
             /** @description Echoes the requested username. */
             userName: string;
         };
+        /** @description Media or link attachment */
+        Attachment: {
+            /**
+             * @description Short description of the attachment
+             * @example Tesla quarterly earnings breakdown
+             */
+            description?: string;
+            /**
+             * @description Host domain of the attachment
+             * @example cdn.etoro.com
+             */
+            host?: string;
+            /** @description Media content details */
+            media?: {
+                /** @description Image dimensions and URL */
+                image?: {
+                    /**
+                     * @description Height in pixels
+                     * @example 630
+                     */
+                    height?: number;
+                    /**
+                     * @description Image URL
+                     * @example https://cdn.etoro.com/rich-media/images/johndoe/abc-2025-01-15.jpg
+                     */
+                    url?: string;
+                    /**
+                     * @description Width in pixels
+                     * @example 1200
+                     */
+                    width?: number;
+                };
+                /** @description Video source details */
+                video?: {
+                    /** @description Video thumbnail */
+                    image?: {
+                        /**
+                         * @description Thumbnail height in pixels
+                         * @example 720
+                         */
+                        height?: number;
+                        /**
+                         * @description Thumbnail URL
+                         * @example https://img.youtube.com/vi/dQw4w9WgXcQ/hqdefault.jpg
+                         */
+                        url?: string;
+                        /**
+                         * @description Thumbnail width in pixels
+                         * @example 1280
+                         */
+                        width?: number;
+                    };
+                    /**
+                     * @description Video provider
+                     * @example YouTube
+                     * @enum {string}
+                     */
+                    videoSource?: "None" | "YouTube" | "Vimeo";
+                    /**
+                     * @description External video ID
+                     * @example dQw4w9WgXcQ
+                     */
+                    videoSourceId?: string;
+                };
+            };
+            /**
+             * @description Type of media
+             * @example Image
+             * @enum {string}
+             */
+            mediaType?: "None" | "Link" | "Image" | "Video";
+            /**
+             * @description Title of the attachment
+             * @example Tesla Q4 Earnings Chart
+             */
+            title?: string;
+            /**
+             * @description Full URL of the attachment
+             * @example https://cdn.etoro.com/rich-media/images/johndoe/abc-2025-01-15.jpg
+             */
+            url?: string;
+        };
+        /** @description List of attachments for a post or comment (request body format) */
+        Attachments: {
+            /**
+             * @description Short description of the attachment
+             * @example Tesla quarterly earnings breakdown
+             */
+            description?: string;
+            /**
+             * @description Host domain of the attachment
+             * @example cdn.etoro.com
+             */
+            host?: string;
+            /** @description Media content details (images only) */
+            media?: {
+                /** @description Image dimensions and URL */
+                image?: {
+                    /**
+                     * @description Height in pixels
+                     * @example 630
+                     */
+                    height?: number;
+                    /**
+                     * @description Image URL
+                     * @example https://cdn.etoro.com/rich-media/images/johndoe/abc-2025-01-15.jpg
+                     */
+                    url?: string;
+                    /**
+                     * @description Width in pixels
+                     * @example 1200
+                     */
+                    width?: number;
+                };
+            };
+            /**
+             * @description Type of media (video not supported for upload)
+             * @example Image
+             * @enum {string}
+             */
+            mediaType?: "None" | "Link" | "Image";
+            /**
+             * @description Title of the attachment
+             * @example Tesla Q4 Earnings Chart
+             */
+            title?: string;
+            /**
+             * @description Full URL of the attachment
+             * @example https://cdn.etoro.com/rich-media/images/johndoe/abc-2025-01-15.jpg
+             */
+            url?: string;
+        }[];
         /**
          * @description The type of eToro account, as returned in response bodies.
          * @enum {string}
@@ -4887,6 +5961,205 @@ export interface components {
              */
             errorMessage: string;
         };
+        /** @description A comment (or reply) on a post, wrapped with interaction data */
+        Comment: {
+            /** @description Aggregated emotions (likes) on an entity */
+            emotionsData?: {
+                like?: {
+                    emotions?: components["schemas"]["Emotion"][];
+                    /** @description Pagination cursor info */
+                    paging?: {
+                        /**
+                         * @description URL to next page
+                         * @example /api/v1/reactions/3fa85f64-5717-4562-b3fc-2c963f66afa6/emotions?offset=10&take=10
+                         */
+                        next?: string;
+                        /**
+                         * @description Opaque cursor for next page
+                         * @example b2c3d4e5-f6a7-4890-bcde-f23456789012
+                         */
+                        offsetEntityId?: string;
+                        /**
+                         * @description Total number of items
+                         * @example 42
+                         */
+                        totalCount?: number;
+                    };
+                };
+            };
+            /** @description Core comment data */
+            entity?: {
+                attachments?: components["schemas"]["Attachment"][];
+                /**
+                 * Format: date-time
+                 * @description Creation timestamp
+                 * @example 2025-01-15T10:30:00Z
+                 */
+                created?: string;
+                /**
+                 * @description Edit lifecycle status
+                 * @example None
+                 * @enum {string}
+                 */
+                editStatus?: "None" | "Edited" | "Moderated";
+                /**
+                 * @description Comment ID
+                 * @example 7c9e6679-7425-40de-944b-e07fc1f90ae7
+                 */
+                id?: string;
+                /**
+                 * @description True when classified as spam
+                 * @example false
+                 */
+                isSpam?: boolean;
+                mentions?: {
+                    /**
+                     * @description Direct @-mention
+                     * @example true
+                     */
+                    isDirect?: boolean;
+                    user?: components["schemas"]["User"];
+                }[];
+                /** @description Post/comment text content */
+                message?: {
+                    /**
+                     * @description BCP-47 language code
+                     * @example en
+                     */
+                    languageCode?: string;
+                    /**
+                     * @description Text content
+                     * @example Excited about $TSLA earnings next week!
+                     */
+                    text?: string;
+                };
+                /**
+                 * @description Legacy numeric comment ID
+                 * @example 98765
+                 */
+                obsoleteId?: string;
+                owner?: components["schemas"]["User"];
+                /** @description Parent entity reference */
+                parent?: {
+                    /**
+                     * @description Parent entity ID
+                     * @example 3fa85f64-5717-4562-b3fc-2c963f66afa6
+                     */
+                    id?: string;
+                    /**
+                     * @description Legacy parent ID
+                     * @example 12345
+                     */
+                    obsoleteId?: string;
+                    /**
+                     * @description Parent entity type
+                     * @example Post
+                     * @enum {string}
+                     */
+                    type?: "Unknown" | "Post" | "Comment" | "Reply";
+                };
+                tags?: {
+                    market?: components["schemas"]["Market"];
+                }[];
+                /**
+                 * Format: date-time
+                 * @description Last-edited timestamp
+                 * @example 2025-01-15T11:00:00Z
+                 */
+                updated?: string | null;
+            };
+            /** @description Inline reply preview. Each entry has the same shape as Comment; nested `replies` arrays are not populated at this level. */
+            replies?: components["schemas"]["Comment"][];
+            /**
+             * @description Number of direct replies to this comment
+             * @example 2
+             */
+            repliesCount?: number;
+            /** @description Requester's relationship state with the comment */
+            requesterContext?: {
+                /**
+                 * @description Requester flagged this as spam
+                 * @example false
+                 */
+                isFlaggingAsSpam?: boolean;
+                /**
+                 * @description Owner has blocked the requester
+                 * @example false
+                 */
+                isInteractionRestricted?: boolean;
+                /**
+                 * @description Requester has liked this comment
+                 * @example false
+                 */
+                isLiking?: boolean;
+                /**
+                 * @description Requester is the comment owner
+                 * @example false
+                 */
+                isOwner?: boolean;
+                /**
+                 * @description Comment is pinned
+                 * @example false
+                 */
+                isPinned?: boolean;
+                /**
+                 * @description Requester is blocking the comment owner
+                 * @example false
+                 */
+                isRequesterBlocking?: boolean;
+                /**
+                 * @description Requester has saved this comment
+                 * @example false
+                 */
+                isSaved?: boolean;
+                /**
+                 * @description Requester is subscribed to notifications
+                 * @example false
+                 */
+                isSubscribed?: boolean;
+            };
+        };
+        /** @description Request body for creating a comment or reply */
+        CommentCreateRequest: {
+            attachments?: components["schemas"]["Attachments"];
+            /**
+             * @description Comment text (max 500 chars)
+             * @example Great analysis! I agree — the fundamentals are solid.
+             */
+            message: string;
+        };
+        /** @description Request body for updating a comment or reply. Owner is derived from the auth token — do not supply it. */
+        CommentUpdateRequest: {
+            attachments?: components["schemas"]["Attachments"];
+            /**
+             * @description Updated text content
+             * @example Great point, I updated my view after reading more.
+             */
+            message?: string;
+        };
+        /** @description Paginated list of comments or replies on a parent entity */
+        CommentsResponse: {
+            /** @description List of comment/reply items */
+            comments?: components["schemas"]["Comment"][];
+            /** @description Pagination info */
+            reactionPaging?: {
+                /**
+                 * @description URL to fetch the next page
+                 * @example /api/v1/reactions/3fa85f64-5717-4562-b3fc-2c963f66afa6/comments?take=20&offsetEntityId=7c9e6679-7425-40de-944b-e07fc1f90ae7
+                 */
+                next?: string;
+                /**
+                 * @description Opaque cursor for next page
+                 * @example 7c9e6679-7425-40de-944b-e07fc1f90ae7
+                 */
+                offsetEntityId?: string;
+                /**
+                 * @description Total number of comments/replies
+                 * @example 42
+                 */
+                totalCount?: number;
+            };
+        };
         /** @description Account manager profile */
         ContactInfo: {
             /** @description Manager avatar images in different sizes */
@@ -5362,38 +6635,6 @@ export interface components {
              */
             userTokenName?: string;
         };
-        CreateApplicationBody: {
-            /** @description GCIDs permitted to use this application. Pass an empty array to clear. */
-            allowedGcids?: number[];
-            /**
-             * Format: uri
-             * @description Publicly reachable URL of the application icon. Format-validated only - the URL is not fetched by the service.
-             * @example https://cdn.etoro.com/icons/my-app.png
-             */
-            applicationIconUrl: string;
-            /**
-             * @description Display name shown to end users in the OAuth consent screen.
-             * @example My Trading App
-             */
-            applicationName: string;
-            /**
-             * @description OAuth redirect URIs registered for the application. Must be unique. Each URI is capped at 500 characters.
-             * @example [
-             *       "https://myapp.com/oauth/callback"
-             *     ]
-             */
-            redirectUris: string[];
-            /** @description Scopes that the application will request from end users. Each `scopeId` must be positive and present in the cached scope catalog. Duplicates are rejected. */
-            scopes: components["schemas"]["ScopeItem"][];
-        };
-        CreateApplicationResponse: {
-            application?: components["schemas"]["ApplicationItem"];
-            /**
-             * Format: uuid
-             * @description OAuth client secret. Returned exactly once at creation time and never again - store it securely.
-             */
-            clientSecret?: string;
-        };
         CreateCashAccountAcceptedResponse: {
             eligibilityStatus: string;
             /** Format: uuid */
@@ -5664,6 +6905,539 @@ export interface components {
              */
             success?: boolean;
         };
+        /** @description A single discussion entry in a feed — wraps a Post with its interaction data */
+        Discussion: {
+            /** @description Inline comments preview */
+            commentsData?: {
+                comments?: components["schemas"]["Comment"][];
+                reactionPaging?: {
+                    /**
+                     * @description Total comment count on this post
+                     * @example 14
+                     */
+                    totalCount?: number;
+                };
+            };
+            /** @description Aggregated emotions (likes) on an entity */
+            emotionsData?: {
+                like?: {
+                    emotions?: components["schemas"]["Emotion"][];
+                    /** @description Pagination cursor info */
+                    paging?: {
+                        /**
+                         * @description URL to next page
+                         * @example /api/v1/reactions/3fa85f64-5717-4562-b3fc-2c963f66afa6/emotions?offset=10&take=10
+                         */
+                        next?: string;
+                        /**
+                         * @description Opaque cursor for next page
+                         * @example b2c3d4e5-f6a7-4890-bcde-f23456789012
+                         */
+                        offsetEntityId?: string;
+                        /**
+                         * @description Total number of items
+                         * @example 42
+                         */
+                        totalCount?: number;
+                    };
+                };
+            };
+            /**
+             * @description Discussion wrapper ID (same as post ID)
+             * @example 3fa85f64-5717-4562-b3fc-2c963f66afa6
+             */
+            id?: string;
+            post?: components["schemas"]["DiscussionsPost"];
+            /**
+             * @description Why this post appears in the feed (ForYou only). May be null or an object: { type: 'followed-user'|'instrument-trending', sourceId, owner }
+             * @example {
+             *       "owner": "johndoe",
+             *       "sourceId": "7890",
+             *       "type": "followed-user"
+             *     }
+             */
+            reason?: unknown;
+            /** @description Requester's relationship state with the post */
+            requesterContext?: {
+                /**
+                 * @description Requester flagged this as spam
+                 * @example false
+                 */
+                isFlaggingAsSpam?: boolean;
+                /**
+                 * @description Requester is following this post
+                 * @example true
+                 */
+                isFollowing?: boolean;
+                /**
+                 * @description Owner has blocked the requester
+                 * @example false
+                 */
+                isInteractionRestricted?: boolean;
+                /**
+                 * @description Requester has liked this post
+                 * @example true
+                 */
+                isLiking?: boolean;
+                /**
+                 * @description Requester is the post owner
+                 * @example false
+                 */
+                isOwner?: boolean;
+                /**
+                 * @description Post is pinned for the requester
+                 * @example false
+                 */
+                isPinned?: boolean;
+                /**
+                 * @description Requester is blocking the post owner
+                 * @example false
+                 */
+                isRequesterBlocking?: boolean;
+                /**
+                 * @description Requester has saved this post
+                 * @example false
+                 */
+                isSaved?: boolean;
+                /**
+                 * @description Requester is subscribed to notifications
+                 * @example false
+                 */
+                isSubscribed?: boolean;
+            };
+            /** @description Post-level engagement counters */
+            summary?: {
+                /**
+                 * @description Number of times this post has been shared
+                 * @example 3
+                 */
+                sharedCount?: number;
+                /**
+                 * @description Sum of all comments and replies
+                 * @example 14
+                 */
+                totalCommentsAndReplies?: number;
+            };
+        };
+        /** @description Request body for creating a new discussion post */
+        DiscussionCreateRequest: {
+            attachments?: components["schemas"]["Attachments"];
+            /**
+             * @description Post text content (max 1000 chars)
+             * @example Just opened a long position on $TSLA — strong earnings ahead!
+             */
+            message?: string;
+        };
+        /** @description Request body for updating a post. Owner is derived from the auth token — do not supply it. */
+        DiscussionUpdateRequest: {
+            attachments?: components["schemas"]["Attachments"];
+            /**
+             * @description Updated text content
+             * @example Updating my view on $TSLA — still bullish but watching earnings closely.
+             */
+            message?: string;
+        };
+        /** @description Post data embedded inside a Discussion feed item */
+        DiscussionsPost: {
+            attachments?: components["schemas"]["Attachment"][];
+            /**
+             * Format: date-time
+             * @description Creation timestamp
+             * @example 2025-01-15T10:30:00Z
+             */
+            created?: string;
+            /**
+             * @description Edit lifecycle status
+             * @example None
+             * @enum {string}
+             */
+            editStatus?: "None" | "Edited" | "Moderated";
+            /**
+             * @description Post ID
+             * @example 3fa85f64-5717-4562-b3fc-2c963f66afa6
+             */
+            id?: string;
+            /**
+             * @description True when soft-deleted
+             * @example false
+             */
+            isDeleted?: boolean;
+            /**
+             * @description True when classified as spam
+             * @example false
+             */
+            isSpam?: boolean;
+            mentions?: {
+                /**
+                 * @description Direct @-mention
+                 * @example true
+                 */
+                isDirect?: boolean;
+                user?: components["schemas"]["User"];
+            }[];
+            /** @description Post/comment text content */
+            message?: {
+                /**
+                 * @description BCP-47 language code
+                 * @example en
+                 */
+                languageCode?: string;
+                /**
+                 * @description Text content
+                 * @example Excited about $TSLA earnings next week!
+                 */
+                text?: string;
+            };
+            /** @description Post type–specific metadata — only the relevant key is populated */
+            metadata?: {
+                /** @description Article metadata — present when post type is Article */
+                article?: {
+                    /**
+                     * @description AI-generated summary
+                     * @example Analyst argues Tesla's pipeline supports a $500 target by year-end.
+                     */
+                    aiSummary?: string;
+                    /**
+                     * @description Full article HTML body
+                     * @example <p>Tesla has shown strong fundamentals...</p>
+                     */
+                    body?: string;
+                    /**
+                     * @description Plain-text preview (≈200 chars)
+                     * @example Tesla has shown strong fundamentals this quarter...
+                     */
+                    bodyPreview?: string;
+                    /**
+                     * Format: date-time
+                     * @description When the article was created
+                     * @example 2025-01-15T10:30:00Z
+                     */
+                    created?: string;
+                    /**
+                     * @description Edit status
+                     * @example None
+                     * @enum {string}
+                     */
+                    editStatus?: "None" | "Edited" | "Moderated";
+                    featuredImage?: components["schemas"]["Attachment"];
+                    /**
+                     * @description Article ID
+                     * @example 9001
+                     */
+                    id?: number;
+                    /**
+                     * @description BCP-47 language code
+                     * @example en
+                     */
+                    languageCode?: string;
+                    /**
+                     * @description Author's internal user ID
+                     * @example 7890
+                     */
+                    ownerId?: number;
+                    /**
+                     * Format: date-time
+                     * @description Publication timestamp
+                     * @example 2025-01-16T09:00:00Z
+                     */
+                    published?: string | null;
+                    /**
+                     * @description Analyst rating
+                     * @example Bullish
+                     * @enum {string|null}
+                     */
+                    rating?: "Bearish" | "Bullish" | null;
+                    /**
+                     * Format: float
+                     * @description Estimated reading time
+                     * @example 3.5
+                     */
+                    readingTimeMinutes?: number;
+                    /**
+                     * @description Publication status
+                     * @example Published
+                     * @enum {string}
+                     */
+                    status?: "Draft" | "Published" | "Deleted";
+                    /**
+                     * @description Article title
+                     * @example Why TSLA Could Hit $500 This Year
+                     */
+                    title?: string;
+                    /**
+                     * Format: date-time
+                     * @description Last edit timestamp
+                     * @example 2025-01-16T08:00:00Z
+                     */
+                    updated?: string | null;
+                    /**
+                     * @description Canonical article URL
+                     * @example https://etoro.com/news/markets/articles/why-tsla-could-hit-500
+                     */
+                    url?: string;
+                    /**
+                     * @description Word count
+                     * @example 750
+                     */
+                    wordCount?: number;
+                };
+                /** @description Copy metadata — present when type is Copy */
+                copy?: {
+                    /**
+                     * @description Copy event type
+                     * @example Start
+                     * @enum {string}
+                     */
+                    type?: "Start" | "Stop";
+                    user?: components["schemas"]["User"];
+                };
+                /** @description Market event metadata — present when type is MarketEvent */
+                marketEvent?: {
+                    /**
+                     * @description Earnings report ID
+                     * @example 1042
+                     */
+                    earningReportId?: number;
+                    /**
+                     * Format: date-time
+                     * @description Earnings announcement date
+                     * @example 2025-01-15T10:30:00Z
+                     */
+                    earningsDate?: string;
+                    /**
+                     * @description Fiscal quarter (1–4)
+                     * @example 1
+                     */
+                    earningsQuarter?: number;
+                    /**
+                     * @description Fiscal year of earnings
+                     * @example 2025
+                     */
+                    earningsYear?: number;
+                    /**
+                     * Format: double
+                     * @description Estimated earnings per share
+                     * @example 1.42
+                     */
+                    estimatedEps?: number;
+                    /**
+                     * Format: double
+                     * @description Estimated revenue in USD
+                     * @example 25000000000
+                     */
+                    estimatedSales?: number;
+                    /**
+                     * @description Event occurs before market open
+                     * @example true
+                     */
+                    isBeforeMarketOpen?: boolean;
+                    market?: components["schemas"]["Market"];
+                    /**
+                     * Format: double
+                     * @description Market capitalisation in USD
+                     * @example 800000000000
+                     */
+                    marketCap?: number;
+                    /**
+                     * @description Industry sector ID
+                     * @example 15
+                     */
+                    stocksIndustryId?: number;
+                    /**
+                     * @description Event tag
+                     * @example Reports
+                     * @enum {string}
+                     */
+                    tagName?: "Reports" | "Dividends" | "Split" | "ReverseSplit";
+                    /**
+                     * @description Localisation key for event label
+                     * @example 3
+                     */
+                    textKey?: number;
+                    /**
+                     * @description Whether the event data is verified
+                     * @example true
+                     */
+                    verified?: boolean;
+                };
+                /** @description Order metadata — present when type is Order */
+                order?: {
+                    /**
+                     * @description Order direction
+                     * @example Long
+                     * @enum {string}
+                     */
+                    direction?: "Long" | "Short";
+                    market?: components["schemas"]["Market"];
+                    /**
+                     * @description Internal order ID
+                     * @example 123456789
+                     */
+                    orderId?: number;
+                    /**
+                     * Format: float
+                     * @description Limit/entry rate
+                     * @example 240
+                     */
+                    rate?: number;
+                    /**
+                     * @description Order lifecycle stage
+                     * @example Open
+                     * @enum {string}
+                     */
+                    type?: "Open" | "Close";
+                };
+                /** @description Poll metadata — present when type is Poll */
+                poll?: {
+                    /**
+                     * @description Poll creator GCID
+                     * @example 7890
+                     */
+                    gcid?: number;
+                    /**
+                     * @description Poll ID
+                     * @example 55
+                     */
+                    id?: number;
+                    options?: {
+                        /**
+                         * @description Option ID
+                         * @example 1
+                         */
+                        id?: number;
+                        /**
+                         * @description Display order (1-based, matches the index supplied at poll creation)
+                         * @example 1
+                         */
+                        index?: number;
+                        /**
+                         * @description Requester voted for this option
+                         * @example false
+                         */
+                        isUserVoted?: boolean;
+                        /**
+                         * @description Option label
+                         * @example Bullish
+                         */
+                        text?: string;
+                        /**
+                         * @description Total votes for this option
+                         * @example 128
+                         */
+                        votesCount?: number;
+                    }[];
+                    /**
+                     * @description Poll question
+                     * @example Where do you see $TSLA by year-end?
+                     */
+                    title?: string;
+                };
+                /** @description Share metadata — present when type is Share */
+                share?: {
+                    sharedOriginPost?: components["schemas"]["DiscussionsPost"];
+                    sharedPost?: components["schemas"]["DiscussionsPost"];
+                };
+                /** @description Trade metadata — present when type is Trade */
+                trade?: {
+                    /**
+                     * @description Trade direction
+                     * @example Long
+                     * @enum {string}
+                     */
+                    direction?: "Long" | "Short";
+                    /**
+                     * Format: float
+                     * @description P&L gain/loss percentage
+                     * @example 12.5
+                     */
+                    gain?: number;
+                    market?: components["schemas"]["Market"];
+                    /**
+                     * @description Internal position ID
+                     * @example 987654321
+                     */
+                    positionId?: number;
+                    /**
+                     * Format: float
+                     * @description Entry/exit rate
+                     * @example 245.3
+                     */
+                    rate?: number;
+                    /**
+                     * @description Trade lifecycle stage
+                     * @example Open
+                     * @enum {string}
+                     */
+                    type?: "Open" | "Close";
+                };
+            };
+            /**
+             * @description Legacy numeric post ID
+             * @example 12345
+             */
+            obsoleteId?: string;
+            owner?: components["schemas"]["User"];
+            tags?: {
+                market?: components["schemas"]["Market"];
+            }[];
+            /**
+             * @description Post type
+             * @example Default
+             * @enum {string}
+             */
+            type?: "Default" | "Share" | "MarketEvent" | "Trade" | "Order" | "Copy" | "Poll" | "Article";
+            /**
+             * Format: date-time
+             * @description Last-edited timestamp
+             * @example 2025-01-16T08:00:00Z
+             */
+            updated?: string | null;
+        };
+        /** @description Paginated feed response containing a list of discussions */
+        DiscussionsResponse: {
+            discussions?: components["schemas"]["Discussion"][];
+            /** @description Feed-level metadata for analytics */
+            metadata?: {
+                /**
+                 * @description Intended stream type (may differ during A/B)
+                 * @example ForYou
+                 */
+                designatedStreamType?: string;
+                /**
+                 * @description Active A/B experiment name
+                 * @example ForYouRankingV2
+                 */
+                experimentName?: string;
+                /**
+                 * @description Actual stream/ranking type served
+                 * @example ForYou
+                 */
+                streamType?: string;
+            };
+            /** @description Pagination info */
+            paging?: {
+                /**
+                 * @description URL to fetch the next page
+                 * @example /api/v1/feeds/user/7890?offset=20&take=20
+                 */
+                next?: string;
+                /**
+                 * @description Current page offset
+                 * @example 0
+                 */
+                offSet?: number;
+                /**
+                 * @description Page size used for this response
+                 * @example 20
+                 */
+                take?: number;
+                /**
+                 * @description API version string
+                 * @example v1
+                 */
+                version?: string;
+            };
+        };
         /** @description Club tier downgrade risk assessment */
         DowngradeRiskResponse: {
             /**
@@ -5676,6 +7450,51 @@ export interface components {
              * @example false
              */
             isAtRisk?: boolean;
+        };
+        /** @description A like reaction on a post or comment */
+        Emotion: {
+            /**
+             * Format: date-time
+             * @description When the like was created
+             * @example 2025-01-15T10:30:00Z
+             */
+            created?: string;
+            /**
+             * @description Emotion ID
+             * @example b2c3d4e5-f6a7-4890-bcde-f23456789012
+             */
+            id?: string;
+            /**
+             * @description Legacy numeric emotion ID
+             * @example 54321
+             */
+            obsoleteId?: string;
+            owner?: components["schemas"]["User"];
+            /** @description Parent entity reference */
+            parent?: {
+                /**
+                 * @description Parent entity ID
+                 * @example 3fa85f64-5717-4562-b3fc-2c963f66afa6
+                 */
+                id?: string;
+                /**
+                 * @description Legacy parent ID
+                 * @example 12345
+                 */
+                obsoleteId?: string;
+                /**
+                 * @description Parent entity type
+                 * @example Post
+                 * @enum {string}
+                 */
+                type?: "Unknown" | "Post" | "Comment" | "Reply";
+            };
+            /**
+             * @description Emotion type (currently only Like is supported)
+             * @example Like
+             * @enum {string}
+             */
+            type?: "Like";
         };
         /** @description Provider-specific balance details, returned only when the request includes expand=equityDetails. All fields are nullable; only fields relevant to the account's provider are populated. Trading accounts populate available/frozenCash/currentPNL/totalUsedMargin; Crypto accounts populate cryptoId, the balance variants, fiatConversionCurrency, and orderIndex; Spaceship accounts return no equityDetails object at all; Plaee accounts populate available (withdrawable cash), frozenCash (cash reserved by resting prediction-market orders), currentPNL (unrealised profit and loss on open positions), realizedPNL (realised profit and loss of closed and settled positions, all time), invested (cost of the open positions), positionsValue (market value of the open positions), openOrdersValue (money in resting orders not yet matched), balance (cash) and totalBalance (cash plus resting orders plus open positions), all in the account currency, plus openPositionsCount (number of open positions) and hasOpenPositions (true when an open position or a resting order exists at Plaee). Currency: the fiat amounts here are denominated in the enclosing account's native currency (its currency field), not in displayCurrency — the object carries no currency marker of its own. The exception is the *InFiat crypto fields, which use fiatConversionCurrency. */
         EquityDetailsData: {
@@ -5769,6 +7588,10 @@ export interface components {
              */
             totalUsedMargin?: number | null;
         };
+        ErrorResponse: {
+            errorCode?: string;
+            errorMessage?: string;
+        };
         EtoroTradingSubAccountsMoneyTransferRequest: {
             /**
              * @description The money-transfer amount in USD. Must be positive and have up to two decimal places.
@@ -5826,10 +7649,6 @@ export interface components {
              * @example my-trading-bot
              */
             userTokenName?: string;
-        };
-        EtoroTradingSubAccountsOperationsApi_ErrorResponse: {
-            errorCode?: string;
-            errorMessage?: string;
         };
         EtoroTradingSubAccountsOperationsApi_GetAllowedScopesResponse: {
             /**
@@ -5967,10 +7786,6 @@ export interface components {
         GetAgentPortfoliosResponse: {
             /** @description The collection of agent-portfolios owned by the user. */
             agentPortfolios?: components["schemas"]["AgentPortfolioItem"][];
-        };
-        GetApplicationsResponse: {
-            /** @description Applications administered by the authenticated user. May be empty. */
-            applications?: components["schemas"]["ApplicationItem"][];
         };
         /** @description Aggregated balances for the authenticated user. */
         GetBalancesResponse: {
@@ -6287,10 +8102,6 @@ export interface components {
             id?: number;
             /** @description Human-readable status name. */
             name?: string;
-        };
-        GetScopesResponse: {
-            /** @description Public catalog of OAuth scopes available for application registration. */
-            scopes?: components["schemas"]["ScopeResponseItem"][];
         };
         /** @description Individual account balance within a historical daily snapshot. */
         HistoricalAccountData: {
@@ -7639,6 +9450,98 @@ export interface components {
         };
         /** @enum {string} */
         LookupAccountType: "trading" | "options" | "cash" | "moneyFarm";
+        /** @description Financial instrument / market */
+        Market: {
+            /**
+             * @description Source application
+             * @example eToro
+             * @enum {string}
+             */
+            application?: "eToro" | "Delta" | "Gatsby";
+            /**
+             * @description Asset class
+             * @example Stocks
+             * @enum {string}
+             */
+            assetType?: "Stocks" | "Bonds" | "ETF" | "Index" | "Warrants" | "Options" | "Futures" | "CFD" | "TRS" | "FOREX" | "CommodityMetals" | "CommodityEnergyAgriculture" | "CryptoCoin" | "NFT";
+            /**
+             * @description Numeric asset type ID
+             * @example 10
+             */
+            assetTypeId?: number;
+            /**
+             * @description Numeric asset sub-category ID
+             * @example 101
+             */
+            assetTypeSubCategoryId?: number;
+            /** @description Market logo images */
+            avatar?: {
+                /**
+                 * @description Large logo URL (128 px)
+                 * @example https://cdn.etoro.com/assets/img/markets/TSLA/large.png
+                 */
+                large?: string;
+                /**
+                 * @description Medium logo URL (64 px)
+                 * @example https://cdn.etoro.com/assets/img/markets/TSLA/medium.png
+                 */
+                medium?: string;
+                /**
+                 * @description Small logo URL (32 px)
+                 * @example https://cdn.etoro.com/assets/img/markets/TSLA/small.png
+                 */
+                small?: string;
+                /** @description SVG logo with brand colours */
+                svg?: {
+                    /**
+                     * @description Brand background colour (hex)
+                     * @example #CC0000
+                     */
+                    backgroundColor?: string;
+                    /**
+                     * @description Brand text colour (hex)
+                     * @example #FFFFFF
+                     */
+                    textColor?: string;
+                    /**
+                     * @description SVG URL
+                     * @example https://cdn.etoro.com/assets/img/markets/TSLA/logo.svg
+                     */
+                    url?: string;
+                } | null;
+            };
+            /**
+             * @description Human-readable name
+             * @example Tesla
+             */
+            displayName?: string;
+            /**
+             * @description Market identifier
+             * @example TSLA
+             */
+            id?: string;
+            /**
+             * @description Internal numeric market ID
+             * @example 59114
+             */
+            internalId?: number;
+            /**
+             * @description Opaque JSON metadata string
+             * @example {}
+             */
+            metadata?: string;
+            /**
+             * @description Ticker symbol
+             * @example TSLA
+             */
+            symbolName?: string;
+            /**
+             * Format: date-time
+             * @description Last update timestamp
+             * @example 2025-01-15T00:00:00Z
+             */
+            updated?: string | null;
+        };
         /** @description Market enrichment data for an instrument referenced by a watchlist item. */
         MarketEnrichData: {
             /**
@@ -8250,132 +10153,6 @@ export interface components {
              */
             totalExternalCosts?: number;
         };
-        /** @description Comprehensive order information response containing order details and all positions opened from this order. */
-        OrderForOpenInfoResponse: {
-            /**
-             * Format: int64
-             * @description Customer ID (CID) associated with the order. This identifies the user account that created the order.
-             * @example 987654321
-             */
-            CID: number;
-            /**
-             * Format: decimal
-             * @description The USD amount that was requested to be invested in the position. This represents the monetary value allocated to the order.
-             * @example 1000
-             */
-            amount?: number;
-            /**
-             * Format: nullable
-             * @description Error code if the order execution failed or encountered an error. This field is null if the order was successful. Error codes are system-specific and should be referenced against the system's error code documentation.
-             * @example null
-             */
-            errorCode?: number;
-            /**
-             * Format: nullable
-             * @description Human-readable error message describing any error that occurred during order processing. This field is null if the order was successful. Provides additional context beyond the errorCode.
-             * @example null
-             */
-            errorMessage?: string;
-            /**
-             * @description The unique identifier of the financial instrument that the order was placed for. This corresponds to the instrument being traded (e.g., stock, currency pair, commodity).
-             * @example 67890
-             */
-            instrumentID: number;
-            /**
-             * @description The action type that triggered the order creation. This indicates the reason or context for opening the position, such as manual trade, copy trading, automated strategy, etc.
-             * @example 1
-             */
-            openActionType?: number;
-            /**
-             * Format: int64
-             * @description The unique identifier of the order. This is the same OrderID that was provided in the request path parameter.
-             * @example 123456789
-             */
-            orderID: number;
-            /**
-             * @description Type of the order. Common values: 1 = Market Order, 2 = Limit Order, 3 = Stop Order. The exact order types depend on the trading system configuration.
-             * @example 1
-             */
-            orderType: number;
-            /** @description List of all positions that were opened as a result of this order. Each position in this array represents a successfully executed position created from the order. This array is empty if the order has not yet been executed or if execution failed. */
-            positions?: components["schemas"]["OrderForOpenPositionInfo"][];
-            /**
-             * @description Reference tracking ID for the order request.
-             * @example 00000000-0000-0000-0000-000000000000
-             */
-            referenceID?: string;
-            /**
-             * Format: date-time
-             * @description The timestamp when the order request was initially created and submitted to the system. This is in ISO 8601 format (UTC).
-             * @example 2024-01-15T10:30:00Z
-             */
-            requestOccurred: string;
-            /**
-             * @description Current status of the order. Common values: 0 = Pending, 1 = Executed, 2 = Cancelled, 3 = Rejected, 4 = Partially Executed. The exact meaning of status codes may vary based on order type and system configuration.
-             * @example 1
-             */
-            statusID: number;
-            /**
-             * @description Tracking token for the request, used for correlation and debugging purposes. This token is generated by the system and can be used to track the request through various system components.
-             * @example 550e8400-e29b-41d4-a716-446655440000
-             */
-            token?: string;
-            /**
-             * Format: decimal
-             * @description The number of units that were requested to be traded. If the order was placed by units rather than amount, this value represents the requested quantity.
-             * @example 10.5
-             */
-            units?: number;
-        };
-        /** @description Detailed information about a position that was opened from an order. This object contains all the essential details needed to identify and track the position. */
-        OrderForOpenPositionInfo: {
-            /**
-             * Format: decimal
-             * @description The USD amount that was invested in this position. This represents the monetary value allocated to this specific position.
-             * @example 1000
-             */
-            amount: number;
-            /**
-             * Format: decimal
-             * @description The currency conversion rate that was applied when opening the position. This rate is used to convert between the instrument's base currency and the account currency (typically USD) at the time of execution.
-             * @example 1
-             */
-            conversionRate?: number;
-            /**
-             * @description Indicates whether the position is currently open (true) or has been closed (false). This status reflects the current state of the position at the time the order information was retrieved.
-             * @example true
-             */
-            isOpen: boolean;
-            /**
-             * Format: date-time
-             * @description The exact timestamp when this position was opened and executed. This is in ISO 8601 format (UTC) and represents when the position became active in the trading system.
-             * @example 2024-01-15T10:30:15Z
-             */
-            occurred: string;
-            /**
-             * @description The type of order that was used to open this position. This matches the orderType from the parent order and indicates the execution method (e.g., Market Order, Limit Order).
-             * @example 1
-             */
-            orderType: number;
-            /**
-             * Format: int64
-             * @description The unique identifier of the position that was opened from this order. This PositionID is the key property that can be used to query detailed position information, track position status, and perform position-specific operations. This is the primary identifier for the position in the trading system.
-             * @example 9876543210
-             */
-            positionID: number;
-            /**
-             * Format: decimal
-             * @description The execution rate (price) at which the position was opened. This is the actual price at which the trade was executed, which may differ from the requested rate depending on market conditions and order type.
-             * @example 1.2345
-             */
-            rate: number;
-            /**
-             * Format: decimal
-             * @description The number of units in the position. This represents the quantity of the instrument that was acquired when the position was opened.
-             * @example 10.5
-             */
-            units: number;
-        };
         /** @description Offset pagination metadata for a collection response. */
         Pagination: {
             /**
@@ -8403,6 +10180,36 @@ export interface components {
         };
         /** @enum {string} */
         PaymentsApi_AccountType: "trading" | "options" | "cash";
+        /** @description Request body for creating a poll post */
+        PollCreateRequest: {
+            attachments?: components["schemas"]["Attachments"];
+            /**
+             * @description Text content of the post (max 1000 chars)
+             * @example Where do you think $TSLA will be in 6 months?
+             */
+            message: string;
+            /** @description Poll configuration */
+            poll: {
+                /** @description Poll answer options (min 2, max 4) */
+                options: {
+                    /**
+                     * @description One-based position index of the option (starts at 1)
+                     * @example 1
+                     */
+                    index: number;
+                    /**
+                     * @description Option label
+                     * @example Above $300
+                     */
+                    text: string;
+                }[];
+                /**
+                 * @description Poll question / title
+                 * @example TSLA price target in 6 months?
+                 */
+                title: string;
+            };
+        };
         /** @description Comprehensive portfolio information including positions, orders, and account status */
         PortfolioResponse: {
             /** @description Container for all portfolio-related information */
@@ -8477,7 +10284,7 @@ export interface components {
                     /** @description Indication if the mirror is in closure process */
                     pendingForClosure?: boolean;
                     /** @description Positions within this copy trading mirror */
-                    positions?: components["schemas"]["TradingDemoApi_Position"][];
+                    positions?: components["schemas"]["TradingRealApi_Position"][];
                     /**
                      * Format: date-time
                      * @description Date and time when the mirror trading was initiated
@@ -8558,7 +10365,7 @@ export interface components {
                 /** @description Active orders to open positions */
                 ordersForOpen?: Record<string, never>[];
                 /** @description List of currently open trading positions */
-                positions?: components["schemas"]["TradingDemoApi_Position"][];
+                positions?: components["schemas"]["TradingRealApi_Position"][];
                 /** @description Obsolete */
                 stockOrders?: Record<string, never>[];
             };
@@ -8590,6 +10397,362 @@ export interface components {
             /** @enum {string} */
             type: "trader" | "smart-portfolio";
             username: string;
+        };
+        /** @description A feed post returned by create / update / get-by-ID */
+        Post: {
+            attachments?: components["schemas"]["Attachment"][];
+            /**
+             * Format: date-time
+             * @description Creation timestamp
+             * @example 2025-01-15T10:30:00Z
+             */
+            created?: string;
+            /**
+             * @description Edit lifecycle status
+             * @example None
+             * @enum {string}
+             */
+            editStatus?: "None" | "Edited" | "Moderated";
+            /**
+             * @description Unique post ID
+             * @example 3fa85f64-5717-4562-b3fc-2c963f66afa6
+             */
+            id?: string;
+            /**
+             * @description True when the post has been soft-deleted
+             * @example false
+             */
+            isDeleted?: boolean;
+            /**
+             * @description True when the post is classified as spam
+             * @example false
+             */
+            isSpam?: boolean;
+            mentions?: {
+                /**
+                 * @description Direct @-mention
+                 * @example true
+                 */
+                isDirect?: boolean;
+                user?: components["schemas"]["User"];
+            }[];
+            /** @description Post/comment text content */
+            message?: {
+                /**
+                 * @description BCP-47 language code
+                 * @example en
+                 */
+                languageCode?: string;
+                /**
+                 * @description Text content
+                 * @example Excited about $TSLA earnings next week!
+                 */
+                text?: string;
+            };
+            /** @description Post type–specific metadata — only the relevant key is populated */
+            metadata?: {
+                /** @description Article metadata — present when post type is Article */
+                article?: {
+                    /**
+                     * @description AI-generated summary
+                     * @example Analyst argues Tesla's pipeline supports a $500 target by year-end.
+                     */
+                    aiSummary?: string;
+                    /**
+                     * @description Full article HTML body
+                     * @example <p>Tesla has shown strong fundamentals...</p>
+                     */
+                    body?: string;
+                    /**
+                     * @description Plain-text preview (≈200 chars)
+                     * @example Tesla has shown strong fundamentals this quarter...
+                     */
+                    bodyPreview?: string;
+                    /**
+                     * Format: date-time
+                     * @description When the article was created
+                     * @example 2025-01-15T10:30:00Z
+                     */
+                    created?: string;
+                    /**
+                     * @description Edit status
+                     * @example None
+                     * @enum {string}
+                     */
+                    editStatus?: "None" | "Edited" | "Moderated";
+                    featuredImage?: components["schemas"]["Attachment"];
+                    /**
+                     * @description Article ID
+                     * @example 9001
+                     */
+                    id?: number;
+                    /**
+                     * @description BCP-47 language code
+                     * @example en
+                     */
+                    languageCode?: string;
+                    /**
+                     * @description Author's internal user ID
+                     * @example 7890
+                     */
+                    ownerId?: number;
+                    /**
+                     * Format: date-time
+                     * @description Publication timestamp
+                     * @example 2025-01-16T09:00:00Z
+                     */
+                    published?: string | null;
+                    /**
+                     * @description Analyst rating
+                     * @example Bullish
+                     * @enum {string|null}
+                     */
+                    rating?: "Bearish" | "Bullish" | null;
+                    /**
+                     * Format: float
+                     * @description Estimated reading time
+                     * @example 3.5
+                     */
+                    readingTimeMinutes?: number;
+                    /**
+                     * @description Publication status
+                     * @example Published
+                     * @enum {string}
+                     */
+                    status?: "Draft" | "Published" | "Deleted";
+                    /**
+                     * @description Article title
+                     * @example Why TSLA Could Hit $500 This Year
+                     */
+                    title?: string;
+                    /**
+                     * Format: date-time
+                     * @description Last edit timestamp
+                     * @example 2025-01-16T08:00:00Z
+                     */
+                    updated?: string | null;
+                    /**
+                     * @description Canonical article URL
+                     * @example https://etoro.com/news/markets/articles/why-tsla-could-hit-500
+                     */
+                    url?: string;
+                    /**
+                     * @description Word count
+                     * @example 750
+                     */
+                    wordCount?: number;
+                };
+                /** @description Copy metadata — present when type is Copy */
+                copy?: {
+                    /**
+                     * @description Copy event type
+                     * @example Start
+                     * @enum {string}
+                     */
+                    type?: "Start" | "Stop";
+                    user?: components["schemas"]["User"];
+                };
+                /** @description Market event metadata — present when type is MarketEvent */
+                marketEvent?: {
+                    /**
+                     * @description Earnings report ID
+                     * @example 1042
+                     */
+                    earningReportId?: number;
+                    /**
+                     * Format: date-time
+                     * @description Earnings announcement date
+                     * @example 2025-01-15T10:30:00Z
+                     */
+                    earningsDate?: string;
+                    /**
+                     * @description Fiscal quarter (1–4)
+                     * @example 1
+                     */
+                    earningsQuarter?: number;
+                    /**
+                     * @description Fiscal year of earnings
+                     * @example 2025
+                     */
+                    earningsYear?: number;
+                    /**
+                     * Format: double
+                     * @description Estimated earnings per share
+                     * @example 1.42
+                     */
+                    estimatedEps?: number;
+                    /**
+                     * Format: double
+                     * @description Estimated revenue in USD
+                     * @example 25000000000
+                     */
+                    estimatedSales?: number;
+                    /**
+                     * @description Event occurs before market open
+                     * @example true
+                     */
+                    isBeforeMarketOpen?: boolean;
+                    market?: components["schemas"]["Market"];
+                    /**
+                     * Format: double
+                     * @description Market capitalisation in USD
+                     * @example 800000000000
+                     */
+                    marketCap?: number;
+                    /**
+                     * @description Industry sector ID
+                     * @example 15
+                     */
+                    stocksIndustryId?: number;
+                    /**
+                     * @description Event tag
+                     * @example Reports
+                     * @enum {string}
+                     */
+                    tagName?: "Reports" | "Dividends" | "Split" | "ReverseSplit";
+                    /**
+                     * @description Localisation key for event label
+                     * @example 3
+                     */
+                    textKey?: number;
+                    /**
+                     * @description Whether the event data is verified
+                     * @example true
+                     */
+                    verified?: boolean;
+                };
+                /** @description Order metadata — present when type is Order */
+                order?: {
+                    /**
+                     * @description Order direction
+                     * @example Long
+                     * @enum {string}
+                     */
+                    direction?: "Long" | "Short";
+                    market?: components["schemas"]["Market"];
+                    /**
+                     * @description Internal order ID
+                     * @example 123456789
+                     */
+                    orderId?: number;
+                    /**
+                     * Format: float
+                     * @description Limit/entry rate
+                     * @example 240
+                     */
+                    rate?: number;
+                    /**
+                     * @description Order lifecycle stage
+                     * @example Open
+                     * @enum {string}
+                     */
+                    type?: "Open" | "Close";
+                };
+                /** @description Poll metadata — present when type is Poll */
+                poll?: {
+                    /**
+                     * @description Poll creator GCID
+                     * @example 7890
+                     */
+                    gcid?: number;
+                    /**
+                     * @description Poll ID
+                     * @example 55
+                     */
+                    id?: number;
+                    options?: {
+                        /**
+                         * @description Option ID
+                         * @example 1
+                         */
+                        id?: number;
+                        /**
+                         * @description Display order (1-based, matches the index supplied at poll creation)
+                         * @example 1
+                         */
+                        index?: number;
+                        /**
+                         * @description Requester voted for this option
+                         * @example false
+                         */
+                        isUserVoted?: boolean;
+                        /**
+                         * @description Option label
+                         * @example Bullish
+                         */
+                        text?: string;
+                        /**
+                         * @description Total votes for this option
+                         * @example 128
+                         */
+                        votesCount?: number;
+                    }[];
+                    /**
+                     * @description Poll question
+                     * @example Where do you see $TSLA by year-end?
+                     */
+                    title?: string;
+                };
+                /** @description Share metadata — present when type is Share */
+                share?: {
+                    sharedOriginPost?: components["schemas"]["Post"];
+                    sharedPost?: components["schemas"]["Post"];
+                };
+                /** @description Trade metadata — present when type is Trade */
+                trade?: {
+                    /**
+                     * @description Trade direction
+                     * @example Long
+                     * @enum {string}
+                     */
+                    direction?: "Long" | "Short";
+                    /**
+                     * Format: float
+                     * @description P&L gain/loss percentage
+                     * @example 12.5
+                     */
+                    gain?: number;
+                    market?: components["schemas"]["Market"];
+                    /**
+                     * @description Internal position ID
+                     * @example 987654321
+                     */
+                    positionId?: number;
+                    /**
+                     * Format: float
+                     * @description Entry/exit rate
+                     * @example 245.3
+                     */
+                    rate?: number;
+                    /**
+                     * @description Trade lifecycle stage
+                     * @example Open
+                     * @enum {string}
+                     */
+                    type?: "Open" | "Close";
+                };
+            };
+            /**
+             * @description Legacy numeric post ID
+             * @example 12345
+             */
+            obsoleteId?: string;
+            owner?: components["schemas"]["User"];
+            tags?: {
+                market?: components["schemas"]["Market"];
+            }[];
+            /**
+             * @description Post type
+             * @example Default
+             * @enum {string}
+             */
+            type?: "Default" | "Share" | "MarketEvent" | "Trade" | "Order" | "Copy" | "Poll" | "Article";
+            /**
+             * Format: date-time
+             * @description Last-edited timestamp
+             * @example 2025-01-16T08:00:00Z
+             */
+            updated?: string | null;
         };
         /** @description A price alert set by the user on a financial instrument */
         PriceAlert: {
@@ -8741,10 +10904,6 @@ export interface components {
         } & {
             [key: string]: unknown;
         };
-        PublicAccountIdentifier: {
-            accountId?: string | null;
-            accountType?: string | null;
-        };
         /** @enum {integer|null} */
         PublicAggregatedInfoAccountStatus: 1 | 2 | null;
         /** @enum {integer|null} */
@@ -8844,94 +11003,6 @@ export interface components {
             verificationLevel?: number;
             /** @description White label partner identifier if user belongs to a partner program */
             whiteLabel?: number | null;
-        };
-        PublicAvatarDto: {
-            /** Format: int32 */
-            height?: number;
-            url?: string | null;
-            /** Format: int32 */
-            width?: number;
-        };
-        PublicClubDashboardResponse: {
-            clubVersion?: string | null;
-            clubs?: components["schemas"]["PublicClubInfoDto"][] | null;
-            contacts?: components["schemas"]["PublicContactsDto"];
-            downgradeRisk?: components["schemas"]["PublicDowngradeRiskDto"];
-            offers?: components["schemas"]["PublicUserOffersDto"];
-            webinars?: components["schemas"]["PublicWebinarsDto"];
-        };
-        PublicClubInfoDto: {
-            /** Format: int32 */
-            maxRealizedEquity?: number | null;
-            /** Format: int32 */
-            minRealizedEquity?: number | null;
-            name?: string | null;
-            /** Format: int32 */
-            rank?: number;
-        };
-        PublicContactsDto: {
-            manager?: components["schemas"]["PublicManagerDto"];
-        };
-        PublicDowngradeRiskDto: {
-            /** Format: int32 */
-            daysUntilDowngrade?: number | null;
-            isAtRisk?: boolean;
-        };
-        PublicManagerDto: {
-            avatars?: components["schemas"]["PublicAvatarDto"][] | null;
-            calendarUrl?: string | null;
-            email?: string | null;
-            firstName?: string | null;
-            lastName?: string | null;
-        };
-        PublicOfferDto: {
-            deliveryMethod?: string | null;
-            description?: string | null;
-            displayName?: string | null;
-            id?: string | null;
-            minimumClubLevel?: string | null;
-            offerUrl?: string | null;
-            offersInBundle?: components["schemas"]["PublicOfferInBundleDto"][] | null;
-            status?: string | null;
-            subOffers?: components["schemas"]["PublicOfferDto"][] | null;
-            subType?: string | null;
-            type?: string | null;
-        };
-        PublicOfferInBundleDto: {
-            /** Format: int32 */
-            offerLimit?: number;
-            type?: string | null;
-        };
-        PublicStaticOfferDto: {
-            deliveryMethod?: string | null;
-            description?: string | null;
-            displayName?: string | null;
-            eligibleClubLevels?: string[] | null;
-            id?: string | null;
-            status?: string | null;
-            type?: string | null;
-        };
-        PublicTransferEligibilityResponse: {
-            destinationAccounts?: components["schemas"]["PublicAccountIdentifier"][] | null;
-            sourceAccount?: components["schemas"]["PublicAccountIdentifier"];
-        };
-        PublicUserOffersDto: {
-            currentPlayerLevelAvailableOffers?: components["schemas"]["PublicOfferDto"][] | null;
-            nextPlayerLevelAvailableOffers?: components["schemas"]["PublicOfferDto"][] | null;
-            staticEligibleOffers?: components["schemas"]["PublicStaticOfferDto"][] | null;
-        };
-        PublicWebinarDto: {
-            /** Format: int64 */
-            id?: number;
-            joinUrl?: string | null;
-            recordUrl?: string | null;
-            /** Format: date-time */
-            startTime?: string;
-            topic?: string | null;
-        };
-        PublicWebinarsDto: {
-            previousWebinars?: components["schemas"]["PublicWebinarDto"][] | null;
-            upcomingWebinars?: components["schemas"]["PublicWebinarDto"][] | null;
         };
         /** @description A single investor ranking row. Identity fields come from PublicAggregatedInfo (GDPR-safe); performance fields come from RankingsAPI and are period-scoped. Nullable identity fields are omitted from the body when their condition is not met. */
         RankItem: {
@@ -9063,24 +11134,6 @@ export interface components {
             username?: string;
             value?: components["schemas"]["RankItem"];
         };
-        RotateClientSecretResponse: {
-            /**
-             * Format: uuid
-             * @description OAuth client identifier of the application whose secret was replaced. Unchanged by the rotation.
-             */
-            clientId?: string;
-            /**
-             * Format: uuid
-             * @description The new OAuth client secret. Returned exactly once and never again - store it securely. The previous secret is already invalid.
-             */
-            clientSecret?: string;
-        };
-        ScopeItem: {
-            /** @description When true, the user cannot deselect this scope on the consent screen. */
-            isMandatory: boolean;
-            /** @description Scope identifier. Must be a known scope from `GET /api/v1/sso/scopes`. */
-            scopeId: number;
-        };
         ScopeNameItem: {
             /**
              * @description The permission scope name.
@@ -9088,11 +11141,60 @@ export interface components {
              */
             name?: string;
         };
-        ScopeResponseItem: {
-            /** @description Scope identifier. */
-            scopeId?: number;
-            /** @description Machine-readable scope name (e.g. `etoro-public:sso-applications:read`). */
-            scopeName?: string;
+        /** @description Request body for sharing a post. Both `message` and `sharedOriginDiscussion` are required. Use `message = ""` for a reshare or a non-empty `message` for a quote share. */
+        SharePostRequest: {
+            attachments?: components["schemas"]["Attachments"];
+            /**
+             * @description Required. Set to `""` (empty string) for a reshare, or to the commentary text for a quote share. Cannot be null or omitted.
+             * @example
+             */
+            message: string;
+            /**
+             * @description Optional. Only set this when `sharedOriginDiscussion` itself points to a share — it identifies the intermediate share, so the created Post's `metadata.share.sharedPost` is set to this post and `metadata.share.sharedOriginPost` to `sharedOriginDiscussion`, collapsing the chain to a 2-level reference in subsequent reads. Leave unset for first-level shares.
+             * @example 3fa85f64-5717-4562-b3fc-2c963f66afa6
+             */
+            sharedDiscussionId?: string;
+            /**
+             * @description Required. ID of the post being shared.
+             * @example d9020c00-c364-11ee-8080-80005148990b
+             */
+            sharedOriginDiscussion: string;
+        };
+        /** @description Paginated list of shares on a post */
+        SharesResponse: {
+            /** @description Pagination info */
+            paging?: {
+                /**
+                 * @description URL to fetch the next page
+                 * @example /api/v1/feeds/post/d9020c00-c364-11ee-8080-80005148990b/shares?take=20&offsetEntityId=c3d4e5f6-a7b8-4901-cdef-345678901234
+                 */
+                next?: string;
+                /**
+                 * @description Opaque cursor for next page
+                 * @example c3d4e5f6-a7b8-4901-cdef-345678901234
+                 */
+                offsetEntityId?: string;
+                /**
+                 * @description Total number of shares
+                 * @example 17
+                 */
+                totalCount?: number;
+            };
+            /** @description List of share entries */
+            postShares?: {
+                /**
+                 * Format: date-time
+                 * @description When the share was created
+                 * @example 2025-01-15T10:30:00Z
+                 */
+                createdAt?: string | null;
+                owner?: components["schemas"]["User"];
+                /**
+                 * @description ID of the share reaction
+                 * @example e5f6a7b8-c9d0-4123-efab-567890123456
+                 */
+                shareReactionId?: string;
+            }[];
         };
         /** @description Sibling instrument information. */
         SiblingData: {
@@ -9472,16 +11574,6 @@ export interface components {
              */
             shortDescription: string;
         };
-        StsMetadataFrontApi_ErrorResponse: {
-            /** @description Machine-readable error code (e.g. `ScopeIdInvalid`, `ScopeIdsDuplicateItems`). */
-            errorCode?: string;
-            /** @description Human-readable error description. */
-            errorMessage?: string;
-        };
-        SubAccountsFacadeApi_ErrorResponse: {
-            errorCode?: string;
-            errorMessage?: string;
-        };
         /** @description SVG avatar with background and text colors. */
         SvgAvatar: {
             /** @description Background color. */
@@ -9548,248 +11640,6 @@ export interface components {
             minExposureAmount?: number;
             /** @description Whether a W-8BEN form is required to trade. */
             requiresW8Ben?: boolean;
-        };
-        /** @description Account-level balance and equity totals. */
-        TradingDemoAdminApi_AggregatedPortfolioAccountTotals: {
-            /**
-             * Format: double
-             * @description Cash available for new trades: accountBalance minus accountFrozenCash.
-             */
-            accountAvailableCash?: number;
-            /**
-             * Format: double
-             * @description Total cash balance (available + frozen), excluding invested amounts.
-             */
-            accountBalance?: number;
-            /**
-             * Format: double
-             * @description Unrealized P&L across all manual positions and copy-trading mirrors in account currency.
-             */
-            accountCurrentPnl?: number;
-            /**
-             * Format: double
-             * @description Cash reserved for pending open orders.
-             */
-            accountFrozenCash?: number;
-            /**
-             * Format: double
-             * @description Total margin in use: manual position margins + frozen order amounts + mirror active margins.
-             */
-            accountTotalUsedMargin?: number;
-            /**
-             * Format: double
-             * @description Total portfolio value: accountAvailableCash + accountTotalUsedMargin + accountCurrentPnl.
-             */
-            accountTotalValue?: number;
-        };
-        /** @description Aggregated data across all positions for a single instrument. */
-        TradingDemoAdminApi_AggregatedPortfolioInstrumentAggregate: {
-            /**
-             * Format: double
-             * @description Unrealized P&L for this instrument in account currency.
-             */
-            accountCurrencyReturn?: number;
-            /**
-             * Format: double
-             * @description Return on equity in account currency: accountCurrencyReturn / totalMarginAccountCurrency.
-             */
-            accountCurrencyRoePercent?: number;
-            /** @description ISO 4217 code of the instrument's base currency (e.g. 'USD', 'EUR'). */
-            assetCurrency?: string;
-            /**
-             * Format: double
-             * @description Weighted average asset-to-account-currency conversion rate at position open.
-             */
-            avgConversionRate?: number;
-            /**
-             * Format: double
-             * @description Weighted average leverage across all positions for this instrument.
-             */
-            avgLeverage?: number;
-            /**
-             * Format: double
-             * @description Weighted average open rate across all positions for this instrument.
-             */
-            avgOpenRate?: number;
-            /**
-             * Format: int32
-             * @description eToro instrument identifier.
-             */
-            instrumentId?: number;
-            /**
-             * Format: double
-             * @description Current liquidation value in account currency: totalMarginAccountCurrency + accountCurrencyReturn.
-             */
-            liquidationValueAccountCurrency?: number;
-            /**
-             * Format: double
-             * @description Current liquidation value in asset currency.
-             */
-            liquidationValueAssetCurrency?: number;
-            /**
-             * Format: double
-             * @description Direction-aware weighted average open rate (long contributions minus short).
-             */
-            netAvgOpenRate?: number;
-            /**
-             * Format: double
-             * @description Net contracts across all positions (positive = net long, negative = net short).
-             */
-            netContracts?: number;
-            /**
-             * Format: double
-             * @description Net current market exposure in account currency.
-             */
-            netCurrentExposureAccountCurrency?: number;
-            /**
-             * Format: double
-             * @description Net current market exposure in asset currency.
-             */
-            netCurrentExposureAssetCurrency?: number;
-            /**
-             * Format: double
-             * @description Net initial exposure at open in account currency.
-             */
-            netInitialExposureAccountCurrency?: number;
-            /**
-             * Format: double
-             * @description Net units across all positions (positive = net long, negative = net short).
-             */
-            netUnits?: number;
-            /**
-             * Format: double
-             * @description Unrealized P&L for this instrument in asset currency.
-             */
-            pnlAssetCurrency?: number | null;
-            /**
-             * Format: double
-             * @description Sum of transaction fees taken on positions of this instrument, in asset currency.
-             */
-            totalFees?: number;
-            /**
-             * Format: double
-             * @description Sum of transaction fees taken on positions of this instrument, in account currency.
-             */
-            totalFeesAcctCcy?: number;
-            /**
-             * Format: double
-             * @description Sum of margins across all positions for this instrument, in account currency.
-             */
-            totalMarginAccountCurrency?: number;
-            /**
-             * Format: double
-             * @description Sum of margins across all positions for this instrument, in asset currency.
-             */
-            totalMarginAssetCurrency?: number;
-            /**
-             * Format: double
-             * @description Sum of taxes for this instrument, in asset currency.
-             */
-            totalTaxes?: number;
-            /**
-             * Format: double
-             * @description Sum of taxes for this instrument, in account currency.
-             */
-            totalTaxesAcctCcy?: number;
-        };
-        /** @description Aggregated data for a single copy-trading relationship. */
-        TradingDemoAdminApi_AggregatedPortfolioMirrorAggregate: {
-            /** @description Aggregated values of all positions across all settlement types for each instrument. */
-            instrumentAggregates?: components["schemas"]["TradingDemoAdminApi_AggregatedPortfolioInstrumentAggregate"][];
-            /**
-             * Format: double
-             * @description Cash available within this mirror for new copy positions.
-             */
-            mirrorAvailableCash?: number;
-            /**
-             * Format: double
-             * @description Accumulated net profit from all closed positions within this mirror, in account currency.
-             */
-            mirrorClosedPositionsPnl?: number;
-            /**
-             * Format: double
-             * @description Total amount ever deposited into this mirror, in account currency.
-             */
-            mirrorDepositTotal?: number;
-            /**
-             * Format: int32
-             * @description Mirror identifier.
-             */
-            mirrorId?: number;
-            /**
-             * Format: double
-             * @description Stop-loss threshold in account currency. The mirror liquidates when its value falls to this level.
-             */
-            mirrorStopLoss?: number;
-            /**
-             * Format: double
-             * @description The percentage of the mirror value that the stop-loss amount represented at the time of the last edit. Adding or removing funds recalculates the stop-loss amount by applying this percentage to the current mirror value.
-             */
-            mirrorStopLossPercentage?: number;
-            mirrorTotals?: components["schemas"]["TradingDemoAdminApi_AggregatedPortfolioMirrorTotals"];
-            /**
-             * Format: double
-             * @description Total amount ever withdrawn from this mirror, in account currency.
-             */
-            mirrorWithdrawalTotal?: number;
-        };
-        /** @description Aggregated totals for a copy-trading mirror. */
-        TradingDemoAdminApi_AggregatedPortfolioMirrorTotals: {
-            /**
-             * Format: double
-             * @description Total margin in active use within this mirror, in account currency: mirrorAvailableCash + sum of position margins minus closed positions P&L.
-             */
-            mirrorActiveMargin?: number;
-            /**
-             * Format: double
-             * @description Current mirror value in account currency: mirrorActiveMargin + mirrorPositionsPnl.
-             */
-            mirrorLiquidationValue?: number;
-            /**
-             * Format: double
-             * @description This mirror's active margin as a percentage of the account's total used margin.
-             */
-            mirrorMarginPercent?: number;
-            /**
-             * Format: double
-             * @description Net amount funded into the mirror, in account currency: mirrorDepositTotal minus mirrorWithdrawalTotal.
-             */
-            mirrorNetFunding?: number;
-            /**
-             * Format: double
-             * @description Total P&L from open and closed positions within the mirror, in account currency.
-             */
-            mirrorPositionsPnl?: number;
-            /**
-             * Format: double
-             * @description mirrorPositionsPnl as a percentage of mirrorLiquidationValue.
-             */
-            mirrorPositionsPnlPercent?: number;
-            /**
-             * Format: double
-             * @description This mirror's liquidation value as a percentage of the account's total value.
-             */
-            mirrorValuePercent?: number;
-        };
-        /** @description Complete snapshot of the authenticated user's investment portfolio, organized by asset. */
-        TradingDemoAdminApi_AggregatedPortfolioResponse: {
-            /** @description ISO 4217 code of the account's base currency (e.g. 'USD'). */
-            accountCurrency?: string;
-            accountTotals?: components["schemas"]["TradingDemoAdminApi_AggregatedPortfolioAccountTotals"];
-            /**
-             * Format: int32
-             * @description The authenticated account ID.
-             */
-            cid?: number;
-            /** @description Aggregated values of all positions across all settlement types for each instrument. */
-            instrumentAggregates?: components["schemas"]["TradingDemoAdminApi_AggregatedPortfolioInstrumentAggregate"][];
-            /** @description Copy-trading sub-portfolios. Each sub-portfolio includes the cash amount and aggregated positions held within that copy-trading relationship. */
-            mirrors?: components["schemas"]["TradingDemoAdminApi_AggregatedPortfolioMirrorAggregate"][];
-            /**
-             * Format: date-time
-             * @description Time at which this portfolio snapshot was calculated.
-             */
-            timestamp?: string;
         };
         /** @description Request payload for creating an order to open or close a position. */
         TradingDemoAdminApi_UnifiedOrderRequest: {
@@ -10009,801 +11859,43 @@ export interface components {
              */
             unitsBaseValueDollars?: number;
         };
-        /** @description Account-level balance and equity totals. */
-        TradingPortfolioDemoApi_AggregatedPortfolioAccountTotals: {
-            /**
-             * Format: double
-             * @description Cash available for new trades: accountBalance minus accountFrozenCash.
-             */
-            accountAvailableCash?: number;
-            /**
-             * Format: double
-             * @description Total cash balance (available + frozen), excluding invested amounts.
-             */
-            accountBalance?: number;
-            /**
-             * Format: double
-             * @description Unrealized P&L across all manual positions and copy-trading mirrors in account currency.
-             */
-            accountCurrentPnl?: number;
-            /**
-             * Format: double
-             * @description Cash reserved for pending open orders.
-             */
-            accountFrozenCash?: number;
-            /**
-             * Format: double
-             * @description Total margin in use: manual position margins + frozen order amounts + mirror active margins.
-             */
-            accountTotalUsedMargin?: number;
-            /**
-             * Format: double
-             * @description Total portfolio value: accountAvailableCash + accountTotalUsedMargin + accountCurrentPnl.
-             */
-            accountTotalValue?: number;
-            /**
-             * Format: double
-             * @description Today's unrealized gain in account currency. Present when pnlLevel=DailyPnl.
-             * @example -24.57
-             */
-            dailyGainAccountCurrency?: number;
-            /**
-             * Format: double
-             * @description Today's gain as a percentage of yesterday's total value. Present when pnlLevel=DailyPnl.
-             * @example -0.47
-             */
-            dailyGainAccountCurrencyPercent?: number;
-            /**
-             * Format: double
-             * @description Total portfolio value as of yesterday's close. Present when pnlLevel=DailyPnl.
-             * @example 5179.05
-             */
-            yesterdayTotalValue?: number;
-        };
-        /** @description Aggregated data across all positions for a single instrument. */
-        TradingPortfolioDemoApi_AggregatedPortfolioInstrumentAggregate: {
-            /**
-             * Format: double
-             * @description Unrealized P&L for this instrument in account currency.
-             */
-            accountCurrencyReturn?: number;
-            /**
-             * Format: double
-             * @description Return on equity in account currency: accountCurrencyReturn / totalMarginAccountCurrency.
-             */
-            accountCurrencyRoePercent?: number;
-            /** @description ISO 4217 code of the instrument's base currency (e.g. 'USD', 'EUR'). */
-            assetCurrency?: string;
-            /**
-             * Format: double
-             * @description Weighted average asset-to-account-currency conversion rate at position open.
-             */
-            avgConversionRate?: number;
-            /**
-             * Format: double
-             * @description Average leverage across all positions for this instrument.
-             */
-            avgLeverage?: number;
-            /**
-             * Format: double
-             * @description Weighted average open rate across all positions for this instrument.
-             */
-            avgOpenRate?: number;
-            /**
-             * Format: double
-             * @description Today's unrealized gain for this instrument in the portfolio, in account currency. Present when pnlLevel=DailyPnl.
-             * @example -18.42
-             */
-            dailyGainAccountCurrency?: number;
-            /**
-             * Format: double
-             * @description Today's unrealized gain for this instrument in the portfolio, in asset currency. Present when pnlLevel=DailyPnl.
-             * @example -18.42
-             */
-            dailyGainAssetCurrency?: number;
-            /**
-             * Format: int32
-             * @description eToro instrument identifier.
-             */
-            instrumentId?: number;
-            /**
-             * Format: double
-             * @description Current liquidation value in account currency: totalMarginAccountCurrency + accountCurrencyReturn.
-             */
-            liquidationValueAccountCurrency?: number;
-            /**
-             * Format: double
-             * @description Current liquidation value in asset currency.
-             */
-            liquidationValueAssetCurrency?: number;
-            /**
-             * Format: double
-             * @description Direction-aware weighted average open rate (long contributions minus short).
-             */
-            netAvgOpenRate?: number;
-            /**
-             * Format: double
-             * @description Net contracts across all positions (positive = net long, negative = net short).
-             */
-            netContracts?: number;
-            /**
-             * Format: double
-             * @description Net current market exposure in account currency.
-             */
-            netCurrentExposureAccountCurrency?: number;
-            /**
-             * Format: double
-             * @description Net current market exposure in asset currency.
-             */
-            netCurrentExposureAssetCurrency?: number;
-            /**
-             * Format: double
-             * @description Net initial exposure at open in account currency.
-             */
-            netInitialExposureAccountCurrency?: number;
-            /**
-             * Format: double
-             * @description Net units across all positions (positive = net long, negative = net short).
-             */
-            netUnits?: number;
-            /**
-             * Format: double
-             * @description Unrealized P&L for this instrument in asset currency. Null when P&L calculation is not requested.
-             */
-            pnlAssetCurrency?: number | null;
-            /**
-             * Format: double
-             * @description Sum of transaction fees taken on positions of this instrument, in asset currency.
-             */
-            totalFees?: number;
-            /**
-             * Format: double
-             * @description Sum of transaction fees taken on positions of this instrument, in account currency.
-             */
-            totalFeesAcctCcy?: number;
-            /**
-             * Format: double
-             * @description Sum of margins across all positions for this instrument, in account currency.
-             */
-            totalMarginAccountCurrency?: number;
-            /**
-             * Format: double
-             * @description Sum of margins across all positions for this instrument, in asset currency.
-             */
-            totalMarginAssetCurrency?: number;
-            /**
-             * Format: double
-             * @description Sum of taxes for this instrument, in asset currency.
-             */
-            totalTaxes?: number;
-            /**
-             * Format: double
-             * @description Sum of taxes for this instrument, in account currency.
-             */
-            totalTaxesAcctCcy?: number;
-        };
-        /** @description Aggregated data for a single copy-trading relationship. */
-        TradingPortfolioDemoApi_AggregatedPortfolioMirrorAggregate: {
-            /** @description Positions held within this copy-trading mirror, grouped by instrument. */
-            instrumentAggregates?: components["schemas"]["TradingPortfolioDemoApi_AggregatedPortfolioInstrumentAggregate"][];
-            /**
-             * Format: double
-             * @description Cash available within this mirror for new copy positions.
-             */
-            mirrorAvailableCash?: number;
-            /**
-             * Format: double
-             * @description Accumulated net profit from all closed positions within this mirror.
-             */
-            mirrorClosedPositionsPnl?: number;
-            /**
-             * Format: double
-             * @description Total amount ever deposited into this mirror: initialInvestment + depositSummary.
-             */
-            mirrorDepositTotal?: number;
-            /**
-             * Format: int32
-             * @description Mirror identifier. A value of 0 represents manually held positions.
-             */
-            mirrorId?: number;
-            /**
-             * Format: double
-             * @description Stop-loss threshold in account currency. The mirror liquidates when its value falls to this level.
-             */
-            mirrorStopLoss?: number;
-            /**
-             * Format: double
-             * @description Stop-loss threshold as a percentage of the mirror's current value.
-             */
-            mirrorStopLossPercentage?: number;
-            mirrorTotals?: components["schemas"]["TradingPortfolioDemoApi_AggregatedPortfolioMirrorTotals"];
-            /**
-             * Format: double
-             * @description Total amount ever withdrawn from this mirror.
-             */
-            mirrorWithdrawalTotal?: number;
-        };
-        /** @description Aggregated totals for a copy-trading mirror. */
-        TradingPortfolioDemoApi_AggregatedPortfolioMirrorTotals: {
-            /**
-             * Format: double
-             * @description Total margin in active use within this mirror: mirrorAvailableCash + sum of position margins minus closed positions P&L.
-             */
-            mirrorActiveMargin?: number;
-            /**
-             * Format: double
-             * @description Today's unrealized gain for this mirror in account currency. Present when pnlLevel=DailyPnl.
-             * @example -6.15
-             */
-            mirrorDailyGainAccountCurrency?: number;
-            /**
-             * Format: double
-             * @description Current mirror value: mirrorActiveMargin + mirrorPositionsPnl.
-             */
-            mirrorLiquidationValue?: number;
-            /**
-             * Format: double
-             * @description This mirror's active margin as a percentage of the account's total used margin.
-             */
-            mirrorMarginPercent?: number;
-            /**
-             * Format: double
-             * @description Net amount funded into the mirror: mirrorDepositTotal minus mirrorWithdrawalTotal.
-             */
-            mirrorNetFunding?: number;
-            /**
-             * Format: double
-             * @description Total P&L from open and closed positions within the mirror, in account currency.
-             */
-            mirrorPositionsPnl?: number;
-            /**
-             * Format: double
-             * @description mirrorPositionsPnl as a percentage of mirrorLiquidationValue.
-             */
-            mirrorPositionsPnlPercent?: number;
-            /**
-             * Format: double
-             * @description This mirror's liquidation value as a percentage of the account's total value.
-             */
-            mirrorValuePercent?: number;
-        };
         /** @description Complete snapshot of the authenticated user's investment portfolio, organized by asset. */
         TradingPortfolioDemoApi_AggregatedPortfolioResponse: {
             /** @description ISO 4217 code of the account's base currency (e.g. 'USD'). */
             accountCurrency?: string;
-            accountTotals?: components["schemas"]["TradingPortfolioDemoApi_AggregatedPortfolioAccountTotals"];
+            accountTotals?: components["schemas"]["AggregatedPortfolioAccountTotals"];
             /**
              * Format: int32
              * @description Customer ID.
              */
             cid?: number;
             /** @description Positions held directly (not via copy trading), grouped by instrument. */
-            instrumentAggregates?: components["schemas"]["TradingPortfolioDemoApi_AggregatedPortfolioInstrumentAggregate"][];
+            instrumentAggregates?: components["schemas"]["AggregatedPortfolioInstrumentAggregate"][];
             /** @description Copy-trading relationships the user has active. */
-            mirrors?: components["schemas"]["TradingPortfolioDemoApi_AggregatedPortfolioMirrorAggregate"][];
+            mirrors?: components["schemas"]["AggregatedPortfolioMirrorAggregate"][];
             /**
              * Format: date-time
              * @description Time at which this portfolio snapshot was calculated.
              */
             timestamp?: string;
-        };
-        /** @description Account-level balance and equity totals. */
-        TradingPortfolioRealApi_AggregatedPortfolioAccountTotals: {
-            /**
-             * Format: double
-             * @description Cash available for new trades: accountBalance minus accountFrozenCash.
-             */
-            accountAvailableCash?: number;
-            /**
-             * Format: double
-             * @description Total cash balance (available + frozen), excluding invested amounts.
-             */
-            accountBalance?: number;
-            /**
-             * Format: double
-             * @description Unrealized P&L across all manual positions and copy-trading mirrors in account currency.
-             */
-            accountCurrentPnl?: number;
-            /**
-             * Format: double
-             * @description Cash reserved for pending open orders.
-             */
-            accountFrozenCash?: number;
-            /**
-             * Format: double
-             * @description Total margin in use: manual position margins + frozen order amounts + mirror active margins.
-             */
-            accountTotalUsedMargin?: number;
-            /**
-             * Format: double
-             * @description Total portfolio value: accountAvailableCash + accountTotalUsedMargin + accountCurrentPnl.
-             */
-            accountTotalValue?: number;
-            /**
-             * Format: double
-             * @description Today's unrealized gain in account currency. Present when pnlLevel=DailyPnl.
-             * @example -24.57
-             */
-            dailyGainAccountCurrency?: number;
-            /**
-             * Format: double
-             * @description Today's gain as a percentage of yesterday's total value. Present when pnlLevel=DailyPnl.
-             * @example -0.47
-             */
-            dailyGainAccountCurrencyPercent?: number;
-            /**
-             * Format: double
-             * @description Total portfolio value as of yesterday's close. Present when pnlLevel=DailyPnl.
-             * @example 5179.05
-             */
-            yesterdayTotalValue?: number;
-        };
-        /** @description Aggregated data across all positions for a single instrument. */
-        TradingPortfolioRealApi_AggregatedPortfolioInstrumentAggregate: {
-            /**
-             * Format: double
-             * @description Unrealized P&L for this instrument in account currency.
-             */
-            accountCurrencyReturn?: number;
-            /**
-             * Format: double
-             * @description Return on equity in account currency: accountCurrencyReturn / totalMarginAccountCurrency.
-             */
-            accountCurrencyRoePercent?: number;
-            /** @description ISO 4217 code of the instrument's base currency (e.g. 'USD', 'EUR'). */
-            assetCurrency?: string;
-            /**
-             * Format: double
-             * @description Weighted average asset-to-account-currency conversion rate at position open.
-             */
-            avgConversionRate?: number;
-            /**
-             * Format: double
-             * @description Average leverage across all positions for this instrument.
-             */
-            avgLeverage?: number;
-            /**
-             * Format: double
-             * @description Weighted average open rate across all positions for this instrument.
-             */
-            avgOpenRate?: number;
-            /**
-             * Format: double
-             * @description Today's unrealized gain for this instrument in the portfolio, in account currency. Present when pnlLevel=DailyPnl.
-             * @example -18.42
-             */
-            dailyGainAccountCurrency?: number;
-            /**
-             * Format: double
-             * @description Today's unrealized gain for this instrument in the portfolio, in asset currency. Present when pnlLevel=DailyPnl.
-             * @example -18.42
-             */
-            dailyGainAssetCurrency?: number;
-            /**
-             * Format: int32
-             * @description eToro instrument identifier.
-             */
-            instrumentId?: number;
-            /**
-             * Format: double
-             * @description Current liquidation value in account currency: totalMarginAccountCurrency + accountCurrencyReturn.
-             */
-            liquidationValueAccountCurrency?: number;
-            /**
-             * Format: double
-             * @description Current liquidation value in asset currency.
-             */
-            liquidationValueAssetCurrency?: number;
-            /**
-             * Format: double
-             * @description Direction-aware weighted average open rate (long contributions minus short).
-             */
-            netAvgOpenRate?: number;
-            /**
-             * Format: double
-             * @description Net contracts across all positions (positive = net long, negative = net short).
-             */
-            netContracts?: number;
-            /**
-             * Format: double
-             * @description Net current market exposure in account currency.
-             */
-            netCurrentExposureAccountCurrency?: number;
-            /**
-             * Format: double
-             * @description Net current market exposure in asset currency.
-             */
-            netCurrentExposureAssetCurrency?: number;
-            /**
-             * Format: double
-             * @description Net initial exposure at open in account currency.
-             */
-            netInitialExposureAccountCurrency?: number;
-            /**
-             * Format: double
-             * @description Net units across all positions (positive = net long, negative = net short).
-             */
-            netUnits?: number;
-            /**
-             * Format: double
-             * @description Unrealized P&L for this instrument in asset currency. Null when P&L calculation is not requested.
-             */
-            pnlAssetCurrency?: number | null;
-            /**
-             * Format: double
-             * @description Sum of transaction fees taken on positions of this instrument, in asset currency.
-             */
-            totalFees?: number;
-            /**
-             * Format: double
-             * @description Sum of transaction fees taken on positions of this instrument, in account currency.
-             */
-            totalFeesAcctCcy?: number;
-            /**
-             * Format: double
-             * @description Sum of margins across all positions for this instrument, in account currency.
-             */
-            totalMarginAccountCurrency?: number;
-            /**
-             * Format: double
-             * @description Sum of margins across all positions for this instrument, in asset currency.
-             */
-            totalMarginAssetCurrency?: number;
-            /**
-             * Format: double
-             * @description Sum of taxes for this instrument, in asset currency.
-             */
-            totalTaxes?: number;
-            /**
-             * Format: double
-             * @description Sum of taxes for this instrument, in account currency.
-             */
-            totalTaxesAcctCcy?: number;
-        };
-        /** @description Aggregated data for a single copy-trading relationship. */
-        TradingPortfolioRealApi_AggregatedPortfolioMirrorAggregate: {
-            /** @description Positions held within this copy-trading mirror, grouped by instrument. */
-            instrumentAggregates?: components["schemas"]["TradingPortfolioRealApi_AggregatedPortfolioInstrumentAggregate"][];
-            /**
-             * Format: double
-             * @description Cash available within this mirror for new copy positions.
-             */
-            mirrorAvailableCash?: number;
-            /**
-             * Format: double
-             * @description Accumulated net profit from all closed positions within this mirror.
-             */
-            mirrorClosedPositionsPnl?: number;
-            /**
-             * Format: double
-             * @description Total amount ever deposited into this mirror: initialInvestment + depositSummary.
-             */
-            mirrorDepositTotal?: number;
-            /**
-             * Format: int32
-             * @description Mirror identifier. A value of 0 represents manually held positions.
-             */
-            mirrorId?: number;
-            /**
-             * Format: double
-             * @description Stop-loss threshold in account currency. The mirror liquidates when its value falls to this level.
-             */
-            mirrorStopLoss?: number;
-            /**
-             * Format: double
-             * @description Stop-loss threshold as a percentage of the mirror's current value.
-             */
-            mirrorStopLossPercentage?: number;
-            mirrorTotals?: components["schemas"]["TradingPortfolioRealApi_AggregatedPortfolioMirrorTotals"];
-            /**
-             * Format: double
-             * @description Total amount ever withdrawn from this mirror.
-             */
-            mirrorWithdrawalTotal?: number;
-        };
-        /** @description Aggregated totals for a copy-trading mirror. */
-        TradingPortfolioRealApi_AggregatedPortfolioMirrorTotals: {
-            /**
-             * Format: double
-             * @description Total margin in active use within this mirror: mirrorAvailableCash + sum of position margins minus closed positions P&L.
-             */
-            mirrorActiveMargin?: number;
-            /**
-             * Format: double
-             * @description Today's unrealized gain for this mirror in account currency. Present when pnlLevel=DailyPnl.
-             * @example -6.15
-             */
-            mirrorDailyGainAccountCurrency?: number;
-            /**
-             * Format: double
-             * @description Current mirror value: mirrorActiveMargin + mirrorPositionsPnl.
-             */
-            mirrorLiquidationValue?: number;
-            /**
-             * Format: double
-             * @description This mirror's active margin as a percentage of the account's total used margin.
-             */
-            mirrorMarginPercent?: number;
-            /**
-             * Format: double
-             * @description Net amount funded into the mirror: mirrorDepositTotal minus mirrorWithdrawalTotal.
-             */
-            mirrorNetFunding?: number;
-            /**
-             * Format: double
-             * @description Total P&L from open and closed positions within the mirror, in account currency.
-             */
-            mirrorPositionsPnl?: number;
-            /**
-             * Format: double
-             * @description mirrorPositionsPnl as a percentage of mirrorLiquidationValue.
-             */
-            mirrorPositionsPnlPercent?: number;
-            /**
-             * Format: double
-             * @description This mirror's liquidation value as a percentage of the account's total value.
-             */
-            mirrorValuePercent?: number;
         };
         /** @description Complete snapshot of the authenticated user's investment portfolio, organized by asset. */
         TradingPortfolioRealApi_AggregatedPortfolioResponse: {
             /** @description ISO 4217 code of the account's base currency (e.g. 'USD'). */
             accountCurrency?: string;
-            accountTotals?: components["schemas"]["TradingPortfolioRealApi_AggregatedPortfolioAccountTotals"];
+            accountTotals?: components["schemas"]["AggregatedPortfolioAccountTotals"];
             /**
              * Format: int32
              * @description Customer ID.
              */
             cid?: number;
             /** @description Positions held directly (not via copy trading), grouped by instrument. */
-            instrumentAggregates?: components["schemas"]["TradingPortfolioRealApi_AggregatedPortfolioInstrumentAggregate"][];
+            instrumentAggregates?: components["schemas"]["AggregatedPortfolioInstrumentAggregate"][];
             /** @description Copy-trading relationships the user has active. */
-            mirrors?: components["schemas"]["TradingPortfolioRealApi_AggregatedPortfolioMirrorAggregate"][];
+            mirrors?: components["schemas"]["AggregatedPortfolioMirrorAggregate"][];
             /**
              * Format: date-time
              * @description Time at which this portfolio snapshot was calculated (UTC).
-             */
-            timestamp?: string;
-        };
-        /** @description Account-level balance and equity totals. */
-        TradingRealAdminApi_AggregatedPortfolioAccountTotals: {
-            /**
-             * Format: double
-             * @description Cash available for new trades: accountBalance minus accountFrozenCash.
-             */
-            accountAvailableCash?: number;
-            /**
-             * Format: double
-             * @description Total cash balance (available + frozen), excluding invested amounts.
-             */
-            accountBalance?: number;
-            /**
-             * Format: double
-             * @description Unrealized P&L across all manual positions and copy-trading mirrors in account currency.
-             */
-            accountCurrentPnl?: number;
-            /**
-             * Format: double
-             * @description Cash reserved for pending open orders.
-             */
-            accountFrozenCash?: number;
-            /**
-             * Format: double
-             * @description Total margin in use: manual position margins + frozen order amounts + mirror active margins.
-             */
-            accountTotalUsedMargin?: number;
-            /**
-             * Format: double
-             * @description Total portfolio value: accountAvailableCash + accountTotalUsedMargin + accountCurrentPnl.
-             */
-            accountTotalValue?: number;
-        };
-        /** @description Aggregated data across all positions for a single instrument. */
-        TradingRealAdminApi_AggregatedPortfolioInstrumentAggregate: {
-            /**
-             * Format: double
-             * @description Unrealized P&L for this instrument in account currency.
-             */
-            accountCurrencyReturn?: number;
-            /**
-             * Format: double
-             * @description Return on equity in account currency: accountCurrencyReturn / totalMarginAccountCurrency.
-             */
-            accountCurrencyRoePercent?: number;
-            /** @description ISO 4217 code of the instrument's base currency (e.g. 'USD', 'EUR'). */
-            assetCurrency?: string;
-            /**
-             * Format: double
-             * @description Weighted average asset-to-account-currency conversion rate at position open.
-             */
-            avgConversionRate?: number;
-            /**
-             * Format: double
-             * @description Weighted average leverage across all positions for this instrument.
-             */
-            avgLeverage?: number;
-            /**
-             * Format: double
-             * @description Weighted average open rate across all positions for this instrument.
-             */
-            avgOpenRate?: number;
-            /**
-             * Format: int32
-             * @description eToro instrument identifier.
-             */
-            instrumentId?: number;
-            /**
-             * Format: double
-             * @description Current liquidation value in account currency: totalMarginAccountCurrency + accountCurrencyReturn.
-             */
-            liquidationValueAccountCurrency?: number;
-            /**
-             * Format: double
-             * @description Current liquidation value in asset currency.
-             */
-            liquidationValueAssetCurrency?: number;
-            /**
-             * Format: double
-             * @description Direction-aware weighted average open rate (long contributions minus short).
-             */
-            netAvgOpenRate?: number;
-            /**
-             * Format: double
-             * @description Net contracts across all positions (positive = net long, negative = net short).
-             */
-            netContracts?: number;
-            /**
-             * Format: double
-             * @description Net current market exposure in account currency.
-             */
-            netCurrentExposureAccountCurrency?: number;
-            /**
-             * Format: double
-             * @description Net current market exposure in asset currency.
-             */
-            netCurrentExposureAssetCurrency?: number;
-            /**
-             * Format: double
-             * @description Net initial exposure at open in account currency.
-             */
-            netInitialExposureAccountCurrency?: number;
-            /**
-             * Format: double
-             * @description Net units across all positions (positive = net long, negative = net short).
-             */
-            netUnits?: number;
-            /**
-             * Format: double
-             * @description Unrealized P&L for this instrument in asset currency.
-             */
-            pnlAssetCurrency?: number | null;
-            /**
-             * Format: double
-             * @description Sum of transaction fees taken on positions of this instrument, in asset currency.
-             */
-            totalFees?: number;
-            /**
-             * Format: double
-             * @description Sum of transaction fees taken on positions of this instrument, in account currency.
-             */
-            totalFeesAcctCcy?: number;
-            /**
-             * Format: double
-             * @description Sum of margins across all positions for this instrument, in account currency.
-             */
-            totalMarginAccountCurrency?: number;
-            /**
-             * Format: double
-             * @description Sum of margins across all positions for this instrument, in asset currency.
-             */
-            totalMarginAssetCurrency?: number;
-            /**
-             * Format: double
-             * @description Sum of taxes for this instrument, in asset currency.
-             */
-            totalTaxes?: number;
-            /**
-             * Format: double
-             * @description Sum of taxes for this instrument, in account currency.
-             */
-            totalTaxesAcctCcy?: number;
-        };
-        /** @description Aggregated data for a single copy-trading relationship. */
-        TradingRealAdminApi_AggregatedPortfolioMirrorAggregate: {
-            /** @description Aggregated values of all positions across all settlement types for each instrument. */
-            instrumentAggregates?: components["schemas"]["TradingRealAdminApi_AggregatedPortfolioInstrumentAggregate"][];
-            /**
-             * Format: double
-             * @description Cash available within this mirror for new copy positions.
-             */
-            mirrorAvailableCash?: number;
-            /**
-             * Format: double
-             * @description Accumulated net profit from all closed positions within this mirror, in account currency.
-             */
-            mirrorClosedPositionsPnl?: number;
-            /**
-             * Format: double
-             * @description Total amount ever deposited into this mirror, in account currency.
-             */
-            mirrorDepositTotal?: number;
-            /**
-             * Format: int32
-             * @description Mirror identifier.
-             */
-            mirrorId?: number;
-            /**
-             * Format: double
-             * @description Stop-loss threshold in account currency. The mirror liquidates when its value falls to this level.
-             */
-            mirrorStopLoss?: number;
-            /**
-             * Format: double
-             * @description The percentage of the mirror value that the stop-loss amount represented at the time of the last edit. Adding or removing funds recalculates the stop-loss amount by applying this percentage to the current mirror value.
-             */
-            mirrorStopLossPercentage?: number;
-            mirrorTotals?: components["schemas"]["TradingRealAdminApi_AggregatedPortfolioMirrorTotals"];
-            /**
-             * Format: double
-             * @description Total amount ever withdrawn from this mirror, in account currency.
-             */
-            mirrorWithdrawalTotal?: number;
-        };
-        /** @description Aggregated totals for a copy-trading mirror. */
-        TradingRealAdminApi_AggregatedPortfolioMirrorTotals: {
-            /**
-             * Format: double
-             * @description Total margin in active use within this mirror, in account currency: mirrorAvailableCash + sum of position margins minus closed positions P&L.
-             */
-            mirrorActiveMargin?: number;
-            /**
-             * Format: double
-             * @description Current mirror value in account currency: mirrorActiveMargin + mirrorPositionsPnl.
-             */
-            mirrorLiquidationValue?: number;
-            /**
-             * Format: double
-             * @description This mirror's active margin as a percentage of the account's total used margin.
-             */
-            mirrorMarginPercent?: number;
-            /**
-             * Format: double
-             * @description Net amount funded into the mirror, in account currency: mirrorDepositTotal minus mirrorWithdrawalTotal.
-             */
-            mirrorNetFunding?: number;
-            /**
-             * Format: double
-             * @description Total P&L from open and closed positions within the mirror, in account currency.
-             */
-            mirrorPositionsPnl?: number;
-            /**
-             * Format: double
-             * @description mirrorPositionsPnl as a percentage of mirrorLiquidationValue.
-             */
-            mirrorPositionsPnlPercent?: number;
-            /**
-             * Format: double
-             * @description This mirror's liquidation value as a percentage of the account's total value.
-             */
-            mirrorValuePercent?: number;
-        };
-        /** @description Complete snapshot of the authenticated user's investment portfolio, organized by asset. */
-        TradingRealAdminApi_AggregatedPortfolioResponse: {
-            /** @description ISO 4217 code of the account's base currency (e.g. 'USD'). */
-            accountCurrency?: string;
-            accountTotals?: components["schemas"]["TradingRealAdminApi_AggregatedPortfolioAccountTotals"];
-            /**
-             * Format: int32
-             * @description The authenticated account ID.
-             */
-            cid?: number;
-            /** @description Aggregated values of all positions across all settlement types for each instrument. */
-            instrumentAggregates?: components["schemas"]["TradingRealAdminApi_AggregatedPortfolioInstrumentAggregate"][];
-            /** @description Copy-trading sub-portfolios. Each sub-portfolio includes the cash amount and aggregated positions held within that copy-trading relationship. */
-            mirrors?: components["schemas"]["TradingRealAdminApi_AggregatedPortfolioMirrorAggregate"][];
-            /**
-             * Format: date-time
-             * @description Time at which this portfolio snapshot was calculated.
              */
             timestamp?: string;
         };
@@ -11343,25 +12435,6 @@ export interface components {
              */
             token?: string;
         };
-        /** @description At least one field must be provided. Omitted fields are left unchanged. */
-        UpdateApplicationBody: {
-            /** @description GCIDs permitted to use this application. Pass an empty array to clear. */
-            allowedGcids?: number[];
-            /**
-             * Format: uri
-             * @description Updated icon URL.
-             */
-            applicationIconUrl?: string;
-            /** @description Updated display name. */
-            applicationName?: string;
-            /** @description Replacement set of redirect URIs. */
-            redirectUris?: string[];
-            /** @description Replacement set of scopes. Each `scopeId` must be positive and present in the cached catalog; no duplicates. */
-            scopes?: components["schemas"]["ScopeItem"][];
-        };
-        UpdateApplicationResponse: {
-            application?: components["schemas"]["ApplicationItem"];
-        };
         /** @description Request payload for patching position stop-loss and take-profit risk parameters. */
         UpdatePositionRequest: {
             /** @description When true, removes stop-loss from the position, if the system allows the position to clear its stop loss. Normally it cannot be done for leveraged and future positions. */
@@ -11487,6 +12560,92 @@ export interface components {
              *     ]
              */
             scopeNames?: string[];
+        };
+        /** @description eToro user profile (slim projection) */
+        User: {
+            /** @description Profile picture URLs */
+            avatar?: {
+                /**
+                 * @description 128 px avatar URL
+                 * @example https://etoro-cdn.etorostatic.com/avatars/300X300/johndoe.jpg
+                 */
+                large?: string;
+                /**
+                 * @description 64 px avatar URL
+                 * @example https://etoro-cdn.etorostatic.com/avatars/200X200/johndoe.jpg
+                 */
+                medium?: string;
+                /**
+                 * @description 32 px avatar URL
+                 * @example https://etoro-cdn.etorostatic.com/avatars/150X150/johndoe.jpg
+                 */
+                small?: string;
+                /** @description SVG avatar with brand colours (null when not available) */
+                svg?: {
+                    /**
+                     * @description Background colour hex
+                     * @example #2196F3
+                     */
+                    backgroundColor?: string;
+                    /**
+                     * @description Text colour hex
+                     * @example #FFFFFF
+                     */
+                    textColor?: string;
+                    /**
+                     * @description SVG URL
+                     * @example https://etoro-cdn.etorostatic.com/avatars/svg/johndoe.svg
+                     */
+                    url?: string;
+                } | null;
+            };
+            /**
+             * @description ISO numeric country code
+             * @example 840
+             */
+            countryCode?: number;
+            /**
+             * @description First name
+             * @example John
+             */
+            firstName?: string;
+            /**
+             * @description User's GCID (string form)
+             * @example 7890
+             */
+            id?: string;
+            /**
+             * @description Owner has blocked the requester
+             * @example false
+             */
+            isBlocked?: boolean;
+            /**
+             * @description User's profile is private
+             * @example false
+             */
+            isPrivate?: boolean;
+            /**
+             * @description Last name
+             * @example Doe
+             */
+            lastName?: string;
+            /**
+             * @description Popular Investor level (0 = not PI)
+             * @example 0
+             */
+            piLevel?: number;
+            /**
+             * @description User roles
+             * @example [
+             *       "Regular"
+             *     ]
+             */
+            roles?: ("Regular" | "PI" | "Moderator" | "Anonymous" | "eToroTeam" | "eTorian" | "CopyPortfolio" | "Depositor" | "Admin" | "Verified" | "Analyst")[];
+            /**
+             * @description Unique username
+             * @example johndoe
+             */
+            username?: string;
         };
         /** @description Enrichment data for a user (popular investor) referenced by a watchlist item. */
         UserEnrichData: {
@@ -12060,69 +13219,6 @@ export interface components {
              */
             officialClosingPrice?: number;
         }[];
-        createExitOrderRequest: {
-            /**
-             * @description The execution type of the order (Good-Till-Canceled or Immediate-Or-Cancel).
-             * @enum {string}
-             */
-            executionType?: "GTC" | "IOC";
-            /** @description The ID of the instrument to trade. */
-            instrumentId?: number;
-            /** @description The ID of the position to close. */
-            positionId?: number;
-            /** @description The number of units being traded. */
-            units?: number;
-        };
-        createExitOrderResponse: {
-            /** @description Unique identifier for the operation. */
-            token?: string;
-        };
-        createOrderRequest: {
-            /**
-             * @description The execution type of the order (Good-Till-Canceled or Immediate-Or-Cancel).
-             * @enum {string}
-             */
-            executionType?: "GTC" | "IOC";
-            /** @description The ID of the instrument to trade. */
-            instrumentId?: number;
-            /** @description The amount of money invested in the trade. */
-            investment?: number;
-            /** @description Indicates if the order is a buy (true) or sell (false). */
-            isBuy?: boolean;
-            /** @description Indicates if the stop-loss is trailing. */
-            isTrailingStopLoss?: boolean;
-            /** @description The leverage level for the trade. */
-            leverage?: number;
-            /** @description The limit price for limit orders. */
-            limitRate?: number;
-            /**
-             * @description The type of order (Market or Limit).
-             * @enum {string}
-             */
-            orderType?: "MKT" | "LMT";
-            /** @description The stop-loss percentage. */
-            stopLossPct?: number;
-            /** @description The stop-loss price level. */
-            stopLossRate?: number;
-            /** @description The take-profit percentage. */
-            takeProfitPct?: number;
-            /** @description The take-profit price level. */
-            takeProfitRate?: number;
-            /** @description The number of units being traded. */
-            units?: number;
-        };
-        createOrderResponse: {
-            /** @description Unique identifier for the operation. */
-            token?: string;
-        };
-        deleteExitOrderResponse: {
-            /** @description Unique identifier for the operation. */
-            token?: string;
-        };
-        deleteOrderResponse: {
-            /** @description Unique identifier for the operation. */
-            token?: string;
-        };
         gainEntry: {
             gain?: number;
             /** Format: date-time */
@@ -12134,54 +13230,6 @@ export interface components {
             errorCode?: string;
             /** @description Human-readable error message */
             errorMessage?: string;
-        };
-        getExitOrderResponse: {
-            /**
-             * Format: date-time
-             * @description The timestamp of the order creation.
-             */
-            openDateTime?: string;
-            /** @description The Id of the exit order. */
-            orderID?: number;
-            /** @description The Id of the position being closed. */
-            positionId?: number;
-            /** @description The Id of the social trade being closed. */
-            socialTradeId?: number;
-        };
-        getOrderResponse: {
-            /**
-             * @description The execution type of the order (Good-Till-Canceled or Immediate-Or-Cancel).
-             * @enum {string}
-             */
-            executionType?: "GTC" | "IOC";
-            /** @description The Id of the instrument being traded. */
-            instrumentId?: number;
-            /** @description The amount of money invested in the trade. */
-            investment?: number;
-            /** @description Indicates if the order is a buy (true) or sell (false). */
-            isBuy?: boolean;
-            /** @description Indicates if the order is an entry or exit order. */
-            isEntry?: boolean;
-            /** @description The leverage level for the trade. */
-            leverage?: number;
-            /** @description The limit price for limit orders. */
-            limitRate?: number;
-            /**
-             * Format: date-time
-             * @description The timestamp of the order creation.
-             */
-            openTimestamp?: string;
-            /** @description The Id of the order. */
-            orderId?: number;
-            /**
-             * @description The type of order (Market or Limit).
-             * @enum {string}
-             */
-            orderType?: "MKT" | "LMT";
-            /** @description The stop-loss price level. */
-            stopLossRate?: number;
-            /** @description The take-profit price level. */
-            takeProfitRate?: number;
         };
         getUserDailyGainResponse: components["schemas"]["gainEntry"][] | {
             gain?: number;
@@ -12269,12 +13317,6 @@ export interface components {
             nextPageToken?: string | null;
             /** @description The page size used for this request. Reflects the default (100) when the pageSize parameter was omitted. */
             pageSize?: number | null;
-        };
-        putTradeRequest: {
-            isTrailingStopLoss?: boolean;
-            positionId?: number;
-            stopLossRate?: number;
-            takeProfitRate?: number;
         };
         /** @description Bid/ask rate for a single instrument */
         rate: {
@@ -12367,7 +13409,7 @@ export interface operations {
                      *       "errorMessage": "Unauthorized"
                      *     }
                      */
-                    "application/json": components["schemas"]["AgentPortfolioApi_ErrorResponse"];
+                    "application/json": components["schemas"]["ErrorResponse"];
                 };
             };
             /** @description Too Many Requests */
@@ -12401,7 +13443,7 @@ export interface operations {
                      *       "errorMessage": "Too many requests"
                      *     }
                      */
-                    "application/json": components["schemas"]["AgentPortfolioApi_ErrorResponse"];
+                    "application/json": components["schemas"]["ErrorResponse"];
                 };
             };
             /** @description Internal Server Error */
@@ -12416,7 +13458,7 @@ export interface operations {
                      *       "errorMessage": "Global Error"
                      *     }
                      */
-                    "application/json": components["schemas"]["AgentPortfolioApi_ErrorResponse"];
+                    "application/json": components["schemas"]["ErrorResponse"];
                 };
             };
         };
@@ -12489,7 +13531,7 @@ export interface operations {
                     [name: string]: unknown;
                 };
                 content: {
-                    "application/json": components["schemas"]["AgentPortfolioApi_ErrorResponse"];
+                    "application/json": components["schemas"]["ErrorResponse"];
                 };
             };
             /** @description Unauthorized */
@@ -12504,7 +13546,7 @@ export interface operations {
                      *       "errorMessage": "Unauthorized"
                      *     }
                      */
-                    "application/json": components["schemas"]["AgentPortfolioApi_ErrorResponse"];
+                    "application/json": components["schemas"]["ErrorResponse"];
                 };
             };
             /** @description Too Many Requests */
@@ -12538,7 +13580,7 @@ export interface operations {
                      *       "errorMessage": "Too many requests"
                      *     }
                      */
-                    "application/json": components["schemas"]["AgentPortfolioApi_ErrorResponse"];
+                    "application/json": components["schemas"]["ErrorResponse"];
                 };
             };
             /** @description Internal Server Error */
@@ -12553,7 +13595,7 @@ export interface operations {
                      *       "errorMessage": "Global Error"
                      *     }
                      */
-                    "application/json": components["schemas"]["AgentPortfolioApi_ErrorResponse"];
+                    "application/json": components["schemas"]["ErrorResponse"];
                 };
             };
         };
@@ -12606,7 +13648,7 @@ export interface operations {
                      *       "errorMessage": "Invalid agent-portfolio ID"
                      *     }
                      */
-                    "application/json": components["schemas"]["AgentPortfolioApi_ErrorResponse"];
+                    "application/json": components["schemas"]["ErrorResponse"];
                 };
             };
             /** @description Unauthorized */
@@ -12621,7 +13663,7 @@ export interface operations {
                      *       "errorMessage": "Unauthorized"
                      *     }
                      */
-                    "application/json": components["schemas"]["AgentPortfolioApi_ErrorResponse"];
+                    "application/json": components["schemas"]["ErrorResponse"];
                 };
             };
             /** @description Agent-portfolio not found */
@@ -12636,7 +13678,7 @@ export interface operations {
                      *       "errorMessage": "Agent-portfolio not found"
                      *     }
                      */
-                    "application/json": components["schemas"]["AgentPortfolioApi_ErrorResponse"];
+                    "application/json": components["schemas"]["ErrorResponse"];
                 };
             };
             /** @description Too Many Requests */
@@ -12670,7 +13712,7 @@ export interface operations {
                      *       "errorMessage": "Too many requests"
                      *     }
                      */
-                    "application/json": components["schemas"]["AgentPortfolioApi_ErrorResponse"];
+                    "application/json": components["schemas"]["ErrorResponse"];
                 };
             };
             /** @description Internal Server Error */
@@ -12685,7 +13727,7 @@ export interface operations {
                      *       "errorMessage": "Global Error"
                      *     }
                      */
-                    "application/json": components["schemas"]["AgentPortfolioApi_ErrorResponse"];
+                    "application/json": components["schemas"]["ErrorResponse"];
                 };
             };
         };
@@ -12738,7 +13780,7 @@ export interface operations {
                     [name: string]: unknown;
                 };
                 content: {
-                    "application/json": components["schemas"]["AgentPortfolioApi_ErrorResponse"];
+                    "application/json": components["schemas"]["ErrorResponse"];
                 };
             };
             /** @description Unauthorized */
@@ -12753,7 +13795,7 @@ export interface operations {
                      *       "errorMessage": "Unauthorized"
                      *     }
                      */
-                    "application/json": components["schemas"]["AgentPortfolioApi_ErrorResponse"];
+                    "application/json": components["schemas"]["ErrorResponse"];
                 };
             };
             /** @description Agent-portfolio not found */
@@ -12768,7 +13810,7 @@ export interface operations {
                      *       "errorMessage": "Agent-portfolio not found"
                      *     }
                      */
-                    "application/json": components["schemas"]["AgentPortfolioApi_ErrorResponse"];
+                    "application/json": components["schemas"]["ErrorResponse"];
                 };
             };
             /** @description Conflict — a user token with the requested name already exists for this agent-portfolio */
@@ -12783,7 +13825,7 @@ export interface operations {
                      *       "errorMessage": "UserKeyName already exists"
                      *     }
                      */
-                    "application/json": components["schemas"]["AgentPortfolioApi_ErrorResponse"];
+                    "application/json": components["schemas"]["ErrorResponse"];
                 };
             };
             /** @description Too Many Requests */
@@ -12817,7 +13859,7 @@ export interface operations {
                      *       "errorMessage": "Maximum number of user tokens exceeded"
                      *     }
                      */
-                    "application/json": components["schemas"]["AgentPortfolioApi_ErrorResponse"];
+                    "application/json": components["schemas"]["ErrorResponse"];
                 };
             };
             /** @description Internal Server Error */
@@ -12832,7 +13874,7 @@ export interface operations {
                      *       "errorMessage": "Global Error"
                      *     }
                      */
-                    "application/json": components["schemas"]["AgentPortfolioApi_ErrorResponse"];
+                    "application/json": components["schemas"]["ErrorResponse"];
                 };
             };
         };
@@ -12887,7 +13929,7 @@ export interface operations {
                      *       "errorMessage": "Invalid agent-portfolio ID or user token ID"
                      *     }
                      */
-                    "application/json": components["schemas"]["AgentPortfolioApi_ErrorResponse"];
+                    "application/json": components["schemas"]["ErrorResponse"];
                 };
             };
             /** @description Unauthorized */
@@ -12902,7 +13944,7 @@ export interface operations {
                      *       "errorMessage": "Unauthorized"
                      *     }
                      */
-                    "application/json": components["schemas"]["AgentPortfolioApi_ErrorResponse"];
+                    "application/json": components["schemas"]["ErrorResponse"];
                 };
             };
             /** @description Agent-portfolio not found */
@@ -12917,7 +13959,7 @@ export interface operations {
                      *       "errorMessage": "Agent-portfolio not found"
                      *     }
                      */
-                    "application/json": components["schemas"]["AgentPortfolioApi_ErrorResponse"];
+                    "application/json": components["schemas"]["ErrorResponse"];
                 };
             };
             /** @description Too Many Requests — the shared rate limit (60 requests / 60s) was exceeded. */
@@ -12958,7 +14000,7 @@ export interface operations {
                      *       "errorMessage": "Global Error"
                      *     }
                      */
-                    "application/json": components["schemas"]["AgentPortfolioApi_ErrorResponse"];
+                    "application/json": components["schemas"]["ErrorResponse"];
                 };
             };
         };
@@ -13011,7 +14053,7 @@ export interface operations {
                     [name: string]: unknown;
                 };
                 content: {
-                    "application/json": components["schemas"]["AgentPortfolioApi_ErrorResponse"];
+                    "application/json": components["schemas"]["ErrorResponse"];
                 };
             };
             /** @description Unauthorized */
@@ -13026,7 +14068,7 @@ export interface operations {
                      *       "errorMessage": "Unauthorized"
                      *     }
                      */
-                    "application/json": components["schemas"]["AgentPortfolioApi_ErrorResponse"];
+                    "application/json": components["schemas"]["ErrorResponse"];
                 };
             };
             /** @description Agent-portfolio or user token not found */
@@ -13035,7 +14077,7 @@ export interface operations {
                     [name: string]: unknown;
                 };
                 content: {
-                    "application/json": components["schemas"]["AgentPortfolioApi_ErrorResponse"];
+                    "application/json": components["schemas"]["ErrorResponse"];
                 };
             };
             /** @description Too Many Requests */
@@ -13069,7 +14111,7 @@ export interface operations {
                      *       "errorMessage": "Too many requests"
                      *     }
                      */
-                    "application/json": components["schemas"]["AgentPortfolioApi_ErrorResponse"];
+                    "application/json": components["schemas"]["ErrorResponse"];
                 };
             };
             /** @description Internal Server Error */
@@ -13084,8 +14126,108 @@ export interface operations {
                      *       "errorMessage": "Global Error"
                      *     }
                      */
-                    "application/json": components["schemas"]["AgentPortfolioApi_ErrorResponse"];
+                    "application/json": components["schemas"]["ErrorResponse"];
                 };
+            };
+        };
+    };
+    postAttachments: {
+        parameters: {
+            query: {
+                /**
+                 * @description Client-generated correlation ID (UUID). Required for request tracing and idempotency.
+                 * @example dcbf75de-be53-47fe-bfd0-61365e74f9d4
+                 */
+                client_request_id: string;
+            };
+            header: {
+                /** @description A unique request identifier. */
+                "x-request-id": string;
+            };
+            path?: never;
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "multipart/form-data": {
+                    /**
+                     * Format: binary
+                     * @description Required. The image file to upload. Supported formats: JPEG and PNG. Maximum size: 8 MB (8,388,608 bytes), enforced server-side.
+                     */
+                    file: string;
+                };
+            };
+        };
+        responses: {
+            /** @description Attachment uploaded successfully */
+            200: {
+                headers: {
+                    /**
+                     * @description Maximum number of requests allowed per window. This is the default shared pool used by every endpoint without a dedicated limit, so it is NOT per-endpoint — requests across those endpoints all draw from this one budget.
+                     * @example 60
+                     */
+                    "RateLimit-Limit"?: number;
+                    /**
+                     * @description Quota policy in the form `<limit>;w=<window-seconds>`.
+                     * @example 60;w=60
+                     */
+                    "RateLimit-Policy"?: string;
+                    /** @description Requests remaining in the current window for this quota. */
+                    "RateLimit-Remaining"?: number;
+                    /** @description Seconds until the current window resets. */
+                    "RateLimit-Reset"?: number;
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["Attachment"];
+                };
+            };
+            /** @description Bad request — missing file or URL */
+            400: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+            /** @description Authentication required */
+            401: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+            /** @description Unsupported file type or file exceeds 8 MB limit */
+            422: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+            /** @description Too Many Requests — the shared rate limit (60 requests / 60s) was exceeded. */
+            429: {
+                headers: {
+                    /**
+                     * @description Maximum number of requests allowed per window. This is the default shared pool used by every endpoint without a dedicated limit, so it is NOT per-endpoint — requests across those endpoints all draw from this one budget.
+                     * @example 60
+                     */
+                    "RateLimit-Limit"?: number;
+                    /**
+                     * @description Quota policy in the form `<limit>;w=<window-seconds>`.
+                     * @example 60;w=60
+                     */
+                    "RateLimit-Policy"?: string;
+                    /** @description Requests remaining in the current window for this quota. */
+                    "RateLimit-Remaining"?: number;
+                    /** @description Seconds until the current window resets. */
+                    "RateLimit-Reset"?: number;
+                    /**
+                     * @description Seconds to wait before retrying.
+                     * @example 60
+                     */
+                    "Retry-After"?: number;
+                    [name: string]: unknown;
+                };
+                content?: never;
             };
         };
     };
@@ -14260,6 +15402,847 @@ export interface operations {
                 headers: {
                     /**
                      * @description Maximum number of requests allowed per window. This limit is dedicated to this endpoint — it is not shared with (pooled across) any other endpoint.
+                     * @example 60
+                     */
+                    "RateLimit-Limit"?: number;
+                    /**
+                     * @description Quota policy in the form `<limit>;w=<window-seconds>`.
+                     * @example 60;w=60
+                     */
+                    "RateLimit-Policy"?: string;
+                    /** @description Requests remaining in the current window for this quota. */
+                    "RateLimit-Remaining"?: number;
+                    /** @description Seconds until the current window resets. */
+                    "RateLimit-Reset"?: number;
+                    /**
+                     * @description Seconds to wait before retrying.
+                     * @example 60
+                     */
+                    "Retry-After"?: number;
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+        };
+    };
+    getFeedsFollowing: {
+        parameters: {
+            query?: {
+                /**
+                 * @description Number of posts to return (1–100, default 20)
+                 * @example 20
+                 */
+                take?: number;
+                /**
+                 * @description Number of posts to skip for pagination
+                 * @example 0
+                 */
+                offset?: number;
+                /**
+                 * @description Number of inline reactions to include per post (1–50, default 10)
+                 * @example 10
+                 */
+                reactionsPageSize?: number;
+                /** @description Include user badges in the response */
+                badgesExperimentIsEnabled?: boolean;
+            };
+            header: {
+                /** @description A unique request identifier. */
+                "x-request-id": string;
+            };
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description Following feed posts */
+            200: {
+                headers: {
+                    /**
+                     * @description Maximum number of requests allowed per window. This budget is SHARED across 9 endpoints (it is NOT per-endpoint): a request to any endpoint in the group spends the same budget. See this operation's description for the full list of endpoints sharing it.
+                     * @example 60
+                     */
+                    "RateLimit-Limit"?: number;
+                    /**
+                     * @description Quota policy in the form `<limit>;w=<window-seconds>`.
+                     * @example 60;w=60
+                     */
+                    "RateLimit-Policy"?: string;
+                    /** @description Requests remaining in the current window for this quota. */
+                    "RateLimit-Remaining"?: number;
+                    /** @description Seconds until the current window resets. */
+                    "RateLimit-Reset"?: number;
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["DiscussionsResponse"];
+                };
+            };
+            /** @description Authentication required */
+            401: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+            /** @description Too Many Requests — the shared rate limit (60 requests / 60s) was exceeded. */
+            429: {
+                headers: {
+                    /**
+                     * @description Maximum number of requests allowed per window. This budget is SHARED across 9 endpoints (it is NOT per-endpoint): a request to any endpoint in the group spends the same budget. See this operation's description for the full list of endpoints sharing it.
+                     * @example 60
+                     */
+                    "RateLimit-Limit"?: number;
+                    /**
+                     * @description Quota policy in the form `<limit>;w=<window-seconds>`.
+                     * @example 60;w=60
+                     */
+                    "RateLimit-Policy"?: string;
+                    /** @description Requests remaining in the current window for this quota. */
+                    "RateLimit-Remaining"?: number;
+                    /** @description Seconds until the current window resets. */
+                    "RateLimit-Reset"?: number;
+                    /**
+                     * @description Seconds to wait before retrying.
+                     * @example 60
+                     */
+                    "Retry-After"?: number;
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+        };
+    };
+    getFeedsForYou: {
+        parameters: {
+            query?: {
+                /**
+                 * @description Number of posts to return (1–100, default 20)
+                 * @example 20
+                 */
+                take?: number;
+                /**
+                 * @description Number of posts to skip for pagination
+                 * @example 0
+                 */
+                offset?: number;
+                /**
+                 * @description Number of inline reactions to include per post (1–50, default 10)
+                 * @example 10
+                 */
+                reactionsPageSize?: number;
+                /** @description Include user badges in the response */
+                badgesExperimentIsEnabled?: boolean;
+            };
+            header: {
+                /** @description A unique request identifier. */
+                "x-request-id": string;
+            };
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description Personalised feed posts */
+            200: {
+                headers: {
+                    /**
+                     * @description Maximum number of requests allowed per window. This budget is SHARED across 9 endpoints (it is NOT per-endpoint): a request to any endpoint in the group spends the same budget. See this operation's description for the full list of endpoints sharing it.
+                     * @example 60
+                     */
+                    "RateLimit-Limit"?: number;
+                    /**
+                     * @description Quota policy in the form `<limit>;w=<window-seconds>`.
+                     * @example 60;w=60
+                     */
+                    "RateLimit-Policy"?: string;
+                    /** @description Requests remaining in the current window for this quota. */
+                    "RateLimit-Remaining"?: number;
+                    /** @description Seconds until the current window resets. */
+                    "RateLimit-Reset"?: number;
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["DiscussionsResponse"];
+                };
+            };
+            /** @description Authentication required */
+            401: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+            /** @description Too Many Requests — the shared rate limit (60 requests / 60s) was exceeded. */
+            429: {
+                headers: {
+                    /**
+                     * @description Maximum number of requests allowed per window. This budget is SHARED across 9 endpoints (it is NOT per-endpoint): a request to any endpoint in the group spends the same budget. See this operation's description for the full list of endpoints sharing it.
+                     * @example 60
+                     */
+                    "RateLimit-Limit"?: number;
+                    /**
+                     * @description Quota policy in the form `<limit>;w=<window-seconds>`.
+                     * @example 60;w=60
+                     */
+                    "RateLimit-Policy"?: string;
+                    /** @description Requests remaining in the current window for this quota. */
+                    "RateLimit-Remaining"?: number;
+                    /** @description Seconds until the current window resets. */
+                    "RateLimit-Reset"?: number;
+                    /**
+                     * @description Seconds to wait before retrying.
+                     * @example 60
+                     */
+                    "Retry-After"?: number;
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+        };
+    };
+    getFeedsInstrumentByMarketId: {
+        parameters: {
+            query?: {
+                /**
+                 * @description ID of the user making the request. Used for personalization and permission checks.
+                 * @example 7890
+                 */
+                requesterUserId?: string;
+                /**
+                 * @description Number of feed posts to retrieve. Used for pagination.
+                 * @example 20
+                 */
+                take?: number;
+                /** @description Flag indicating whether to include user badges in the response. Part of badges feature experiment. */
+                badgesExperimentIsEnabled?: boolean;
+                /** @description Number of feed posts to skip. Used for pagination in combination with take parameter. */
+                offset?: number;
+                /** @description Number of reactions to include per post. Controls the pagination of post reactions. */
+                reactionsPageSize?: number;
+            };
+            header: {
+                /** @description A unique request identifier. */
+                "x-request-id": string;
+            };
+            path: {
+                /**
+                 * @description Unique identifier of the financial instrument/market to retrieve feed posts for
+                 * @example 123456
+                 */
+                marketId: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description Successfully retrieved instrument feed posts */
+            200: {
+                headers: {
+                    /**
+                     * @description Maximum number of requests allowed per window. This budget is SHARED across 9 endpoints (it is NOT per-endpoint): a request to any endpoint in the group spends the same budget. See this operation's description for the full list of endpoints sharing it.
+                     * @example 60
+                     */
+                    "RateLimit-Limit"?: number;
+                    /**
+                     * @description Quota policy in the form `<limit>;w=<window-seconds>`.
+                     * @example 60;w=60
+                     */
+                    "RateLimit-Policy"?: string;
+                    /** @description Requests remaining in the current window for this quota. */
+                    "RateLimit-Remaining"?: number;
+                    /** @description Seconds until the current window resets. */
+                    "RateLimit-Reset"?: number;
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["DiscussionsResponse"];
+                };
+            };
+            /** @description Too Many Requests — the shared rate limit (60 requests / 60s) was exceeded. */
+            429: {
+                headers: {
+                    /**
+                     * @description Maximum number of requests allowed per window. This budget is SHARED across 9 endpoints (it is NOT per-endpoint): a request to any endpoint in the group spends the same budget. See this operation's description for the full list of endpoints sharing it.
+                     * @example 60
+                     */
+                    "RateLimit-Limit"?: number;
+                    /**
+                     * @description Quota policy in the form `<limit>;w=<window-seconds>`.
+                     * @example 60;w=60
+                     */
+                    "RateLimit-Policy"?: string;
+                    /** @description Requests remaining in the current window for this quota. */
+                    "RateLimit-Remaining"?: number;
+                    /** @description Seconds until the current window resets. */
+                    "RateLimit-Reset"?: number;
+                    /**
+                     * @description Seconds to wait before retrying.
+                     * @example 60
+                     */
+                    "Retry-After"?: number;
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+        };
+    };
+    getFeedsMarketsByMarketId: {
+        parameters: {
+            query?: {
+                /**
+                 * @description Number of feed posts to retrieve. Used for pagination.
+                 * @example 20
+                 */
+                take?: number;
+                /** @description Flag indicating whether to include user badges in the response. Part of badges feature experiment. */
+                badgesExperimentIsEnabled?: boolean;
+                /** @description Number of feed posts to skip. Used for pagination in combination with take parameter. */
+                offset?: number;
+                /** @description Number of reactions to include per post. Controls the pagination of post reactions. */
+                reactionsPageSize?: number;
+            };
+            header: {
+                /** @description A unique request identifier. */
+                "x-request-id": string;
+            };
+            path: {
+                /**
+                 * @description Unique identifier of the financial instrument/market to retrieve feed posts for
+                 * @example 123456
+                 */
+                marketId: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description Successfully retrieved instrument feed posts */
+            200: {
+                headers: {
+                    /**
+                     * @description Maximum number of requests allowed per window. This budget is SHARED across 9 endpoints (it is NOT per-endpoint): a request to any endpoint in the group spends the same budget. See this operation's description for the full list of endpoints sharing it.
+                     * @example 60
+                     */
+                    "RateLimit-Limit"?: number;
+                    /**
+                     * @description Quota policy in the form `<limit>;w=<window-seconds>`.
+                     * @example 60;w=60
+                     */
+                    "RateLimit-Policy"?: string;
+                    /** @description Requests remaining in the current window for this quota. */
+                    "RateLimit-Remaining"?: number;
+                    /** @description Seconds until the current window resets. */
+                    "RateLimit-Reset"?: number;
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["DiscussionsResponse"];
+                };
+            };
+            /** @description Authentication required */
+            401: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+            /** @description Too Many Requests — the shared rate limit (60 requests / 60s) was exceeded. */
+            429: {
+                headers: {
+                    /**
+                     * @description Maximum number of requests allowed per window. This budget is SHARED across 9 endpoints (it is NOT per-endpoint): a request to any endpoint in the group spends the same budget. See this operation's description for the full list of endpoints sharing it.
+                     * @example 60
+                     */
+                    "RateLimit-Limit"?: number;
+                    /**
+                     * @description Quota policy in the form `<limit>;w=<window-seconds>`.
+                     * @example 60;w=60
+                     */
+                    "RateLimit-Policy"?: string;
+                    /** @description Requests remaining in the current window for this quota. */
+                    "RateLimit-Remaining"?: number;
+                    /** @description Seconds until the current window resets. */
+                    "RateLimit-Reset"?: number;
+                    /**
+                     * @description Seconds to wait before retrying.
+                     * @example 60
+                     */
+                    "Retry-After"?: number;
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+        };
+    };
+    getFeedsNews: {
+        parameters: {
+            query?: {
+                /**
+                 * @description Number of posts to return (1–100, default 20)
+                 * @example 20
+                 */
+                take?: number;
+                /**
+                 * @description Number of posts to skip for pagination
+                 * @example 0
+                 */
+                offset?: number;
+                /**
+                 * @description Number of inline reactions to include per post (1–50, default 10)
+                 * @example 10
+                 */
+                reactionsPageSize?: number;
+                /** @description Include user badges in the response */
+                badgesExperimentIsEnabled?: boolean;
+            };
+            header: {
+                /** @description A unique request identifier. */
+                "x-request-id": string;
+            };
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description News feed posts */
+            200: {
+                headers: {
+                    /**
+                     * @description Maximum number of requests allowed per window. This budget is SHARED across 9 endpoints (it is NOT per-endpoint): a request to any endpoint in the group spends the same budget. See this operation's description for the full list of endpoints sharing it.
+                     * @example 60
+                     */
+                    "RateLimit-Limit"?: number;
+                    /**
+                     * @description Quota policy in the form `<limit>;w=<window-seconds>`.
+                     * @example 60;w=60
+                     */
+                    "RateLimit-Policy"?: string;
+                    /** @description Requests remaining in the current window for this quota. */
+                    "RateLimit-Remaining"?: number;
+                    /** @description Seconds until the current window resets. */
+                    "RateLimit-Reset"?: number;
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["DiscussionsResponse"];
+                };
+            };
+            /** @description Authentication required */
+            401: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+            /** @description Too Many Requests — the shared rate limit (60 requests / 60s) was exceeded. */
+            429: {
+                headers: {
+                    /**
+                     * @description Maximum number of requests allowed per window. This budget is SHARED across 9 endpoints (it is NOT per-endpoint): a request to any endpoint in the group spends the same budget. See this operation's description for the full list of endpoints sharing it.
+                     * @example 60
+                     */
+                    "RateLimit-Limit"?: number;
+                    /**
+                     * @description Quota policy in the form `<limit>;w=<window-seconds>`.
+                     * @example 60;w=60
+                     */
+                    "RateLimit-Policy"?: string;
+                    /** @description Requests remaining in the current window for this quota. */
+                    "RateLimit-Remaining"?: number;
+                    /** @description Seconds until the current window resets. */
+                    "RateLimit-Reset"?: number;
+                    /**
+                     * @description Seconds to wait before retrying.
+                     * @example 60
+                     */
+                    "Retry-After"?: number;
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+        };
+    };
+    postFeedsPost: {
+        parameters: {
+            query?: never;
+            header: {
+                /** @description A unique request identifier. */
+                "x-request-id": string;
+            };
+            path?: never;
+            cookie?: never;
+        };
+        /** @description Discussion post creation details */
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["DiscussionCreateRequest"];
+            };
+        };
+        responses: {
+            /** @description Post accepted successfully */
+            201: {
+                headers: {
+                    /**
+                     * @description Maximum number of requests allowed per window. This limit is dedicated to this endpoint — it is not shared with (pooled across) any other endpoint.
+                     * @example 20
+                     */
+                    "RateLimit-Limit"?: number;
+                    /**
+                     * @description Quota policy in the form `<limit>;w=<window-seconds>`.
+                     * @example 20;w=60
+                     */
+                    "RateLimit-Policy"?: string;
+                    /** @description Requests remaining in the current window for this quota. */
+                    "RateLimit-Remaining"?: number;
+                    /** @description Seconds until the current window resets. */
+                    "RateLimit-Reset"?: number;
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["Post"];
+                };
+            };
+            /** @description Too Many Requests — the rate limit (20 requests / 60s) was exceeded. */
+            429: {
+                headers: {
+                    /**
+                     * @description Maximum number of requests allowed per window. This limit is dedicated to this endpoint — it is not shared with (pooled across) any other endpoint.
+                     * @example 20
+                     */
+                    "RateLimit-Limit"?: number;
+                    /**
+                     * @description Quota policy in the form `<limit>;w=<window-seconds>`.
+                     * @example 20;w=60
+                     */
+                    "RateLimit-Policy"?: string;
+                    /** @description Requests remaining in the current window for this quota. */
+                    "RateLimit-Remaining"?: number;
+                    /** @description Seconds until the current window resets. */
+                    "RateLimit-Reset"?: number;
+                    /**
+                     * @description Seconds to wait before retrying.
+                     * @example 60
+                     */
+                    "Retry-After"?: number;
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+        };
+    };
+    getFeedsSaved: {
+        parameters: {
+            query?: {
+                /**
+                 * @description Number of posts to return (1–100, default 20)
+                 * @example 20
+                 */
+                take?: number;
+                /**
+                 * @description Number of posts to skip for pagination
+                 * @example 0
+                 */
+                offset?: number;
+                /**
+                 * @description Number of inline reactions to include per post (1–50, default 10)
+                 * @example 10
+                 */
+                reactionsPageSize?: number;
+                /** @description Include user badges in the response */
+                badgesExperimentIsEnabled?: boolean;
+            };
+            header: {
+                /** @description A unique request identifier. */
+                "x-request-id": string;
+            };
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description Saved feed posts */
+            200: {
+                headers: {
+                    /**
+                     * @description Maximum number of requests allowed per window. This budget is SHARED across 9 endpoints (it is NOT per-endpoint): a request to any endpoint in the group spends the same budget. See this operation's description for the full list of endpoints sharing it.
+                     * @example 60
+                     */
+                    "RateLimit-Limit"?: number;
+                    /**
+                     * @description Quota policy in the form `<limit>;w=<window-seconds>`.
+                     * @example 60;w=60
+                     */
+                    "RateLimit-Policy"?: string;
+                    /** @description Requests remaining in the current window for this quota. */
+                    "RateLimit-Remaining"?: number;
+                    /** @description Seconds until the current window resets. */
+                    "RateLimit-Reset"?: number;
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["DiscussionsResponse"];
+                };
+            };
+            /** @description Authentication required */
+            401: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+            /** @description Too Many Requests — the shared rate limit (60 requests / 60s) was exceeded. */
+            429: {
+                headers: {
+                    /**
+                     * @description Maximum number of requests allowed per window. This budget is SHARED across 9 endpoints (it is NOT per-endpoint): a request to any endpoint in the group spends the same budget. See this operation's description for the full list of endpoints sharing it.
+                     * @example 60
+                     */
+                    "RateLimit-Limit"?: number;
+                    /**
+                     * @description Quota policy in the form `<limit>;w=<window-seconds>`.
+                     * @example 60;w=60
+                     */
+                    "RateLimit-Policy"?: string;
+                    /** @description Requests remaining in the current window for this quota. */
+                    "RateLimit-Remaining"?: number;
+                    /** @description Seconds until the current window resets. */
+                    "RateLimit-Reset"?: number;
+                    /**
+                     * @description Seconds to wait before retrying.
+                     * @example 60
+                     */
+                    "Retry-After"?: number;
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+        };
+    };
+    getFeedsUserByUserId: {
+        parameters: {
+            query?: {
+                /**
+                 * @description ID of the user making the request. Used for personalization and permission checks.
+                 * @example 1111
+                 */
+                requesterUserId?: string;
+                /** @description Number of feed posts to retrieve. Used for pagination. */
+                take?: number;
+                /** @description Flag indicating whether to include user badges in the response. Part of badges feature experiment. */
+                badgesExperimentIsEnabled?: boolean;
+                /** @description Number of feed posts to skip. Used for pagination in combination with take parameter. */
+                offset?: number;
+                /** @description Number of reactions to include per post. Controls the pagination of post reactions. */
+                reactionsPageSize?: number;
+            };
+            header: {
+                /** @description A unique request identifier. */
+                "x-request-id": string;
+            };
+            path: {
+                /**
+                 * @description ID of the user whose feed posts should be retrieved
+                 * @example 7890
+                 */
+                userId: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description Successfully retrieved user feed posts */
+            200: {
+                headers: {
+                    /**
+                     * @description Maximum number of requests allowed per window. This budget is SHARED across 9 endpoints (it is NOT per-endpoint): a request to any endpoint in the group spends the same budget. See this operation's description for the full list of endpoints sharing it.
+                     * @example 60
+                     */
+                    "RateLimit-Limit"?: number;
+                    /**
+                     * @description Quota policy in the form `<limit>;w=<window-seconds>`.
+                     * @example 60;w=60
+                     */
+                    "RateLimit-Policy"?: string;
+                    /** @description Requests remaining in the current window for this quota. */
+                    "RateLimit-Remaining"?: number;
+                    /** @description Seconds until the current window resets. */
+                    "RateLimit-Reset"?: number;
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["DiscussionsResponse"];
+                };
+            };
+            /** @description Too Many Requests — the shared rate limit (60 requests / 60s) was exceeded. */
+            429: {
+                headers: {
+                    /**
+                     * @description Maximum number of requests allowed per window. This budget is SHARED across 9 endpoints (it is NOT per-endpoint): a request to any endpoint in the group spends the same budget. See this operation's description for the full list of endpoints sharing it.
+                     * @example 60
+                     */
+                    "RateLimit-Limit"?: number;
+                    /**
+                     * @description Quota policy in the form `<limit>;w=<window-seconds>`.
+                     * @example 60;w=60
+                     */
+                    "RateLimit-Policy"?: string;
+                    /** @description Requests remaining in the current window for this quota. */
+                    "RateLimit-Remaining"?: number;
+                    /** @description Seconds until the current window resets. */
+                    "RateLimit-Reset"?: number;
+                    /**
+                     * @description Seconds to wait before retrying.
+                     * @example 60
+                     */
+                    "Retry-After"?: number;
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+        };
+    };
+    getFeedsUsersByUserId: {
+        parameters: {
+            query?: {
+                /** @description Number of feed posts to retrieve. Used for pagination. */
+                take?: number;
+                /** @description Flag indicating whether to include user badges in the response. Part of badges feature experiment. */
+                badgesExperimentIsEnabled?: boolean;
+                /** @description Number of feed posts to skip. Used for pagination in combination with take parameter. */
+                offset?: number;
+                /** @description Number of reactions to include per post. Controls the pagination of post reactions. */
+                reactionsPageSize?: number;
+            };
+            header: {
+                /** @description A unique request identifier. */
+                "x-request-id": string;
+            };
+            path: {
+                /**
+                 * @description ID of the user whose feed posts should be retrieved
+                 * @example 7890
+                 */
+                userId: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description Successfully retrieved user feed posts */
+            200: {
+                headers: {
+                    /**
+                     * @description Maximum number of requests allowed per window. This budget is SHARED across 9 endpoints (it is NOT per-endpoint): a request to any endpoint in the group spends the same budget. See this operation's description for the full list of endpoints sharing it.
+                     * @example 60
+                     */
+                    "RateLimit-Limit"?: number;
+                    /**
+                     * @description Quota policy in the form `<limit>;w=<window-seconds>`.
+                     * @example 60;w=60
+                     */
+                    "RateLimit-Policy"?: string;
+                    /** @description Requests remaining in the current window for this quota. */
+                    "RateLimit-Remaining"?: number;
+                    /** @description Seconds until the current window resets. */
+                    "RateLimit-Reset"?: number;
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["DiscussionsResponse"];
+                };
+            };
+            /** @description Authentication required */
+            401: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+            /** @description Too Many Requests — the shared rate limit (60 requests / 60s) was exceeded. */
+            429: {
+                headers: {
+                    /**
+                     * @description Maximum number of requests allowed per window. This budget is SHARED across 9 endpoints (it is NOT per-endpoint): a request to any endpoint in the group spends the same budget. See this operation's description for the full list of endpoints sharing it.
+                     * @example 60
+                     */
+                    "RateLimit-Limit"?: number;
+                    /**
+                     * @description Quota policy in the form `<limit>;w=<window-seconds>`.
+                     * @example 60;w=60
+                     */
+                    "RateLimit-Policy"?: string;
+                    /** @description Requests remaining in the current window for this quota. */
+                    "RateLimit-Remaining"?: number;
+                    /** @description Seconds until the current window resets. */
+                    "RateLimit-Reset"?: number;
+                    /**
+                     * @description Seconds to wait before retrying.
+                     * @example 60
+                     */
+                    "Retry-After"?: number;
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+        };
+    };
+    getFeedsUsersByUserIdPinned: {
+        parameters: {
+            query?: {
+                /** @description Flag indicating whether to include user badges in the response. Part of badges feature experiment. */
+                badgesExperimentIsEnabled?: boolean;
+            };
+            header: {
+                /** @description A unique request identifier. */
+                "x-request-id": string;
+            };
+            path: {
+                /**
+                 * @description ID of the user whose pinned posts should be retrieved
+                 * @example 7890
+                 */
+                userId: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description Successfully retrieved user pinned feed posts */
+            200: {
+                headers: {
+                    /**
+                     * @description Maximum number of requests allowed per window. This budget is SHARED across 9 endpoints (it is NOT per-endpoint): a request to any endpoint in the group spends the same budget. See this operation's description for the full list of endpoints sharing it.
+                     * @example 60
+                     */
+                    "RateLimit-Limit"?: number;
+                    /**
+                     * @description Quota policy in the form `<limit>;w=<window-seconds>`.
+                     * @example 60;w=60
+                     */
+                    "RateLimit-Policy"?: string;
+                    /** @description Requests remaining in the current window for this quota. */
+                    "RateLimit-Remaining"?: number;
+                    /** @description Seconds until the current window resets. */
+                    "RateLimit-Reset"?: number;
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["DiscussionsResponse"];
+                };
+            };
+            /** @description Authentication required */
+            401: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+            /** @description Too Many Requests — the shared rate limit (60 requests / 60s) was exceeded. */
+            429: {
+                headers: {
+                    /**
+                     * @description Maximum number of requests allowed per window. This budget is SHARED across 9 endpoints (it is NOT per-endpoint): a request to any endpoint in the group spends the same budget. See this operation's description for the full list of endpoints sharing it.
                      * @example 60
                      */
                     "RateLimit-Limit"?: number;
@@ -16280,6 +18263,2733 @@ export interface operations {
             };
         };
     };
+    postPosts: {
+        parameters: {
+            query?: never;
+            header: {
+                /** @description A unique request identifier. */
+                "x-request-id": string;
+            };
+            path?: never;
+            cookie?: never;
+        };
+        /** @description Discussion post creation details */
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["DiscussionCreateRequest"];
+            };
+        };
+        responses: {
+            /** @description Post created successfully */
+            201: {
+                headers: {
+                    /**
+                     * @description Maximum number of requests allowed per window. This is the default shared pool used by every endpoint without a dedicated limit, so it is NOT per-endpoint — requests across those endpoints all draw from this one budget.
+                     * @example 60
+                     */
+                    "RateLimit-Limit"?: number;
+                    /**
+                     * @description Quota policy in the form `<limit>;w=<window-seconds>`.
+                     * @example 60;w=60
+                     */
+                    "RateLimit-Policy"?: string;
+                    /** @description Requests remaining in the current window for this quota. */
+                    "RateLimit-Remaining"?: number;
+                    /** @description Seconds until the current window resets. */
+                    "RateLimit-Reset"?: number;
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["Post"];
+                };
+            };
+            /** @description Authentication required */
+            401: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+            /** @description User is blocked */
+            403: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+            /** @description Validation error — content rejected (e.g. by the spam classifier) or fields contain invalid data */
+            422: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+            /** @description Too Many Requests — the shared rate limit (60 requests / 60s) was exceeded. */
+            429: {
+                headers: {
+                    /**
+                     * @description Maximum number of requests allowed per window. This is the default shared pool used by every endpoint without a dedicated limit, so it is NOT per-endpoint — requests across those endpoints all draw from this one budget.
+                     * @example 60
+                     */
+                    "RateLimit-Limit"?: number;
+                    /**
+                     * @description Quota policy in the form `<limit>;w=<window-seconds>`.
+                     * @example 60;w=60
+                     */
+                    "RateLimit-Policy"?: string;
+                    /** @description Requests remaining in the current window for this quota. */
+                    "RateLimit-Remaining"?: number;
+                    /** @description Seconds until the current window resets. */
+                    "RateLimit-Reset"?: number;
+                    /**
+                     * @description Seconds to wait before retrying.
+                     * @example 60
+                     */
+                    "Retry-After"?: number;
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+        };
+    };
+    postPostsPolls: {
+        parameters: {
+            query?: never;
+            header: {
+                /** @description A unique request identifier. */
+                "x-request-id": string;
+            };
+            path?: never;
+            cookie?: never;
+        };
+        /** @description Poll post content */
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["PollCreateRequest"];
+            };
+        };
+        responses: {
+            /** @description Poll post created */
+            201: {
+                headers: {
+                    /**
+                     * @description Maximum number of requests allowed per window. This is the default shared pool used by every endpoint without a dedicated limit, so it is NOT per-endpoint — requests across those endpoints all draw from this one budget.
+                     * @example 60
+                     */
+                    "RateLimit-Limit"?: number;
+                    /**
+                     * @description Quota policy in the form `<limit>;w=<window-seconds>`.
+                     * @example 60;w=60
+                     */
+                    "RateLimit-Policy"?: string;
+                    /** @description Requests remaining in the current window for this quota. */
+                    "RateLimit-Remaining"?: number;
+                    /** @description Seconds until the current window resets. */
+                    "RateLimit-Reset"?: number;
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["Post"];
+                };
+            };
+            /** @description Authentication required */
+            401: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+            /** @description Validation error — missing message, missing poll title/options, or poll creation failed */
+            422: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+            /** @description Too Many Requests — the shared rate limit (60 requests / 60s) was exceeded. */
+            429: {
+                headers: {
+                    /**
+                     * @description Maximum number of requests allowed per window. This is the default shared pool used by every endpoint without a dedicated limit, so it is NOT per-endpoint — requests across those endpoints all draw from this one budget.
+                     * @example 60
+                     */
+                    "RateLimit-Limit"?: number;
+                    /**
+                     * @description Quota policy in the form `<limit>;w=<window-seconds>`.
+                     * @example 60;w=60
+                     */
+                    "RateLimit-Policy"?: string;
+                    /** @description Requests remaining in the current window for this quota. */
+                    "RateLimit-Remaining"?: number;
+                    /** @description Seconds until the current window resets. */
+                    "RateLimit-Reset"?: number;
+                    /**
+                     * @description Seconds to wait before retrying.
+                     * @example 60
+                     */
+                    "Retry-After"?: number;
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+        };
+    };
+    postPostsShares: {
+        parameters: {
+            query?: never;
+            header: {
+                /** @description A unique request identifier. */
+                "x-request-id": string;
+            };
+            path?: never;
+            cookie?: never;
+        };
+        /**
+         * @description Share payload.
+         *
+         *     - `message` (required) — set to `""` for a reshare, or to your commentary text for a quote share. Must be present; cannot be null.
+         *     - `sharedOriginDiscussion` (required) — the ID of the post being shared.
+         *     - `sharedDiscussionId` (optional) — set this only when `sharedOriginDiscussion` itself points to a share. It collapses the chain so the created Post's `metadata.share.sharedPost` refers to `sharedDiscussionId` and `metadata.share.sharedOriginPost` refers to `sharedOriginDiscussion`, giving readers a flat 2-level reference instead of recursing through the share history. Leave unset for first-level shares.
+         */
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["SharePostRequest"];
+            };
+        };
+        responses: {
+            /** @description Share post created */
+            201: {
+                headers: {
+                    /**
+                     * @description Maximum number of requests allowed per window. This is the default shared pool used by every endpoint without a dedicated limit, so it is NOT per-endpoint — requests across those endpoints all draw from this one budget.
+                     * @example 60
+                     */
+                    "RateLimit-Limit"?: number;
+                    /**
+                     * @description Quota policy in the form `<limit>;w=<window-seconds>`.
+                     * @example 60;w=60
+                     */
+                    "RateLimit-Policy"?: string;
+                    /** @description Requests remaining in the current window for this quota. */
+                    "RateLimit-Remaining"?: number;
+                    /** @description Seconds until the current window resets. */
+                    "RateLimit-Reset"?: number;
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["Post"];
+                };
+            };
+            /** @description Request body is missing or malformed */
+            400: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+            /** @description Authentication required */
+            401: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+            /** @description Original owner has blocked the requester or restricted interactions */
+            403: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+            /** @description Original post not found */
+            404: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+            /** @description Validation failed — quote message rejected by spam classifier */
+            422: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+            /** @description Too Many Requests — the shared rate limit (60 requests / 60s) was exceeded. */
+            429: {
+                headers: {
+                    /**
+                     * @description Maximum number of requests allowed per window. This is the default shared pool used by every endpoint without a dedicated limit, so it is NOT per-endpoint — requests across those endpoints all draw from this one budget.
+                     * @example 60
+                     */
+                    "RateLimit-Limit"?: number;
+                    /**
+                     * @description Quota policy in the form `<limit>;w=<window-seconds>`.
+                     * @example 60;w=60
+                     */
+                    "RateLimit-Policy"?: string;
+                    /** @description Requests remaining in the current window for this quota. */
+                    "RateLimit-Remaining"?: number;
+                    /** @description Seconds until the current window resets. */
+                    "RateLimit-Reset"?: number;
+                    /**
+                     * @description Seconds to wait before retrying.
+                     * @example 60
+                     */
+                    "Retry-After"?: number;
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+        };
+    };
+    getPostsByPostId: {
+        parameters: {
+            query?: {
+                /** @description Number of inline comments to include in the response */
+                take?: number;
+                /** @description Flag indicating whether to include user badges in the response */
+                badgesExperimentIsEnabled?: boolean;
+            };
+            header: {
+                /** @description A unique request identifier. */
+                "x-request-id": string;
+            };
+            path: {
+                /**
+                 * @description ID of the post to retrieve (UUID)
+                 * @example 3fa85f64-5717-4562-b3fc-2c963f66afa6
+                 */
+                postId: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description Post retrieved successfully */
+            200: {
+                headers: {
+                    /**
+                     * @description Maximum number of requests allowed per window. This is the default shared pool used by every endpoint without a dedicated limit, so it is NOT per-endpoint — requests across those endpoints all draw from this one budget.
+                     * @example 60
+                     */
+                    "RateLimit-Limit"?: number;
+                    /**
+                     * @description Quota policy in the form `<limit>;w=<window-seconds>`.
+                     * @example 60;w=60
+                     */
+                    "RateLimit-Policy"?: string;
+                    /** @description Requests remaining in the current window for this quota. */
+                    "RateLimit-Remaining"?: number;
+                    /** @description Seconds until the current window resets. */
+                    "RateLimit-Reset"?: number;
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["Discussion"];
+                };
+            };
+            /** @description Post not found */
+            404: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+            /** @description Too Many Requests — the shared rate limit (60 requests / 60s) was exceeded. */
+            429: {
+                headers: {
+                    /**
+                     * @description Maximum number of requests allowed per window. This is the default shared pool used by every endpoint without a dedicated limit, so it is NOT per-endpoint — requests across those endpoints all draw from this one budget.
+                     * @example 60
+                     */
+                    "RateLimit-Limit"?: number;
+                    /**
+                     * @description Quota policy in the form `<limit>;w=<window-seconds>`.
+                     * @example 60;w=60
+                     */
+                    "RateLimit-Policy"?: string;
+                    /** @description Requests remaining in the current window for this quota. */
+                    "RateLimit-Remaining"?: number;
+                    /** @description Seconds until the current window resets. */
+                    "RateLimit-Reset"?: number;
+                    /**
+                     * @description Seconds to wait before retrying.
+                     * @example 60
+                     */
+                    "Retry-After"?: number;
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+        };
+    };
+    putPostsByPostId: {
+        parameters: {
+            query?: never;
+            header: {
+                /** @description A unique request identifier. */
+                "x-request-id": string;
+            };
+            path: {
+                /**
+                 * @description ID of the post to update (UUID)
+                 * @example 3fa85f64-5717-4562-b3fc-2c963f66afa6
+                 */
+                postId: string;
+            };
+            cookie?: never;
+        };
+        /** @description Fields to update on the post */
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["DiscussionUpdateRequest"];
+            };
+        };
+        responses: {
+            /** @description Post updated successfully */
+            200: {
+                headers: {
+                    /**
+                     * @description Maximum number of requests allowed per window. This is the default shared pool used by every endpoint without a dedicated limit, so it is NOT per-endpoint — requests across those endpoints all draw from this one budget.
+                     * @example 60
+                     */
+                    "RateLimit-Limit"?: number;
+                    /**
+                     * @description Quota policy in the form `<limit>;w=<window-seconds>`.
+                     * @example 60;w=60
+                     */
+                    "RateLimit-Policy"?: string;
+                    /** @description Requests remaining in the current window for this quota. */
+                    "RateLimit-Remaining"?: number;
+                    /** @description Seconds until the current window resets. */
+                    "RateLimit-Reset"?: number;
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["Post"];
+                };
+            };
+            /** @description Authentication required */
+            401: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+            /** @description Requester is not the post owner */
+            403: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+            /** @description Post not found */
+            404: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+            /** @description Validation failed — missing message body or spam classification rejected the content */
+            422: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+            /** @description Too Many Requests — the shared rate limit (60 requests / 60s) was exceeded. */
+            429: {
+                headers: {
+                    /**
+                     * @description Maximum number of requests allowed per window. This is the default shared pool used by every endpoint without a dedicated limit, so it is NOT per-endpoint — requests across those endpoints all draw from this one budget.
+                     * @example 60
+                     */
+                    "RateLimit-Limit"?: number;
+                    /**
+                     * @description Quota policy in the form `<limit>;w=<window-seconds>`.
+                     * @example 60;w=60
+                     */
+                    "RateLimit-Policy"?: string;
+                    /** @description Requests remaining in the current window for this quota. */
+                    "RateLimit-Remaining"?: number;
+                    /** @description Seconds until the current window resets. */
+                    "RateLimit-Reset"?: number;
+                    /**
+                     * @description Seconds to wait before retrying.
+                     * @example 60
+                     */
+                    "Retry-After"?: number;
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+        };
+    };
+    deletePostsByPostId: {
+        parameters: {
+            query?: never;
+            header: {
+                /** @description A unique request identifier. */
+                "x-request-id": string;
+            };
+            path: {
+                /**
+                 * @description ID of the post to delete (UUID)
+                 * @example 3fa85f64-5717-4562-b3fc-2c963f66afa6
+                 */
+                postId: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description Post deleted successfully */
+            204: {
+                headers: {
+                    /**
+                     * @description Maximum number of requests allowed per window. This is the default shared pool used by every endpoint without a dedicated limit, so it is NOT per-endpoint — requests across those endpoints all draw from this one budget.
+                     * @example 60
+                     */
+                    "RateLimit-Limit"?: number;
+                    /**
+                     * @description Quota policy in the form `<limit>;w=<window-seconds>`.
+                     * @example 60;w=60
+                     */
+                    "RateLimit-Policy"?: string;
+                    /** @description Requests remaining in the current window for this quota. */
+                    "RateLimit-Remaining"?: number;
+                    /** @description Seconds until the current window resets. */
+                    "RateLimit-Reset"?: number;
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+            /** @description Authentication required */
+            401: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+            /** @description Requester is not the post owner */
+            403: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+            /** @description Post not found or already deleted */
+            404: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+            /** @description Too Many Requests — the shared rate limit (60 requests / 60s) was exceeded. */
+            429: {
+                headers: {
+                    /**
+                     * @description Maximum number of requests allowed per window. This is the default shared pool used by every endpoint without a dedicated limit, so it is NOT per-endpoint — requests across those endpoints all draw from this one budget.
+                     * @example 60
+                     */
+                    "RateLimit-Limit"?: number;
+                    /**
+                     * @description Quota policy in the form `<limit>;w=<window-seconds>`.
+                     * @example 60;w=60
+                     */
+                    "RateLimit-Policy"?: string;
+                    /** @description Requests remaining in the current window for this quota. */
+                    "RateLimit-Remaining"?: number;
+                    /** @description Seconds until the current window resets. */
+                    "RateLimit-Reset"?: number;
+                    /**
+                     * @description Seconds to wait before retrying.
+                     * @example 60
+                     */
+                    "Retry-After"?: number;
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+        };
+    };
+    getPostsByPostIdComments: {
+        parameters: {
+            query?: {
+                /**
+                 * @description Number of items to return (1–100, default 20)
+                 * @example 20
+                 */
+                take?: number;
+                /**
+                 * @description Opaque cursor from previous response for stable paging
+                 * @example b2c3d4e5-f6a7-4890-bcde-f23456789012
+                 */
+                offsetEntityId?: string;
+                /**
+                 * @description Sort order
+                 * @example Desc
+                 */
+                order?: "Asc" | "Desc";
+                /** @description Include user badges in the response */
+                badgesExperimentIsEnabled?: boolean;
+            };
+            header: {
+                /** @description A unique request identifier. */
+                "x-request-id": string;
+            };
+            path: {
+                /**
+                 * @description ID of the parent post (UUID)
+                 * @example 3fa85f64-5717-4562-b3fc-2c963f66afa6
+                 */
+                postId: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description Paginated comment list */
+            200: {
+                headers: {
+                    /**
+                     * @description Maximum number of requests allowed per window. This is the default shared pool used by every endpoint without a dedicated limit, so it is NOT per-endpoint — requests across those endpoints all draw from this one budget.
+                     * @example 60
+                     */
+                    "RateLimit-Limit"?: number;
+                    /**
+                     * @description Quota policy in the form `<limit>;w=<window-seconds>`.
+                     * @example 60;w=60
+                     */
+                    "RateLimit-Policy"?: string;
+                    /** @description Requests remaining in the current window for this quota. */
+                    "RateLimit-Remaining"?: number;
+                    /** @description Seconds until the current window resets. */
+                    "RateLimit-Reset"?: number;
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["CommentsResponse"];
+                };
+            };
+            /** @description Post not found */
+            404: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+            /** @description Too Many Requests — the shared rate limit (60 requests / 60s) was exceeded. */
+            429: {
+                headers: {
+                    /**
+                     * @description Maximum number of requests allowed per window. This is the default shared pool used by every endpoint without a dedicated limit, so it is NOT per-endpoint — requests across those endpoints all draw from this one budget.
+                     * @example 60
+                     */
+                    "RateLimit-Limit"?: number;
+                    /**
+                     * @description Quota policy in the form `<limit>;w=<window-seconds>`.
+                     * @example 60;w=60
+                     */
+                    "RateLimit-Policy"?: string;
+                    /** @description Requests remaining in the current window for this quota. */
+                    "RateLimit-Remaining"?: number;
+                    /** @description Seconds until the current window resets. */
+                    "RateLimit-Reset"?: number;
+                    /**
+                     * @description Seconds to wait before retrying.
+                     * @example 60
+                     */
+                    "Retry-After"?: number;
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+        };
+    };
+    postPostsByPostIdComments: {
+        parameters: {
+            query?: never;
+            header: {
+                /** @description A unique request identifier. */
+                "x-request-id": string;
+            };
+            path: {
+                /**
+                 * @description ID of the post to comment on (UUID)
+                 * @example 3fa85f64-5717-4562-b3fc-2c963f66afa6
+                 */
+                postId: string;
+            };
+            cookie?: never;
+        };
+        /** @description Comment creation details. `message` is required; `attachments` is optional. */
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["CommentCreateRequest"];
+            };
+        };
+        responses: {
+            /** @description Comment created successfully */
+            201: {
+                headers: {
+                    /**
+                     * @description Maximum number of requests allowed per window. This is the default shared pool used by every endpoint without a dedicated limit, so it is NOT per-endpoint — requests across those endpoints all draw from this one budget.
+                     * @example 60
+                     */
+                    "RateLimit-Limit"?: number;
+                    /**
+                     * @description Quota policy in the form `<limit>;w=<window-seconds>`.
+                     * @example 60;w=60
+                     */
+                    "RateLimit-Policy"?: string;
+                    /** @description Requests remaining in the current window for this quota. */
+                    "RateLimit-Remaining"?: number;
+                    /** @description Seconds until the current window resets. */
+                    "RateLimit-Reset"?: number;
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["Comment"];
+                };
+            };
+            /** @description Authentication required */
+            401: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+            /** @description Parent post not found */
+            404: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+            /** @description Validation failed — missing message body or spam classification rejected the content */
+            422: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+            /** @description Too Many Requests — the shared rate limit (60 requests / 60s) was exceeded. */
+            429: {
+                headers: {
+                    /**
+                     * @description Maximum number of requests allowed per window. This is the default shared pool used by every endpoint without a dedicated limit, so it is NOT per-endpoint — requests across those endpoints all draw from this one budget.
+                     * @example 60
+                     */
+                    "RateLimit-Limit"?: number;
+                    /**
+                     * @description Quota policy in the form `<limit>;w=<window-seconds>`.
+                     * @example 60;w=60
+                     */
+                    "RateLimit-Policy"?: string;
+                    /** @description Requests remaining in the current window for this quota. */
+                    "RateLimit-Remaining"?: number;
+                    /** @description Seconds until the current window resets. */
+                    "RateLimit-Reset"?: number;
+                    /**
+                     * @description Seconds to wait before retrying.
+                     * @example 60
+                     */
+                    "Retry-After"?: number;
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+        };
+    };
+    putPostsByPostIdCommentsByCommentId: {
+        parameters: {
+            query?: never;
+            header: {
+                /** @description A unique request identifier. */
+                "x-request-id": string;
+            };
+            path: {
+                /**
+                 * @description ID of the parent post (UUID)
+                 * @example 3fa85f64-5717-4562-b3fc-2c963f66afa6
+                 */
+                postId: string;
+                /**
+                 * @description ID of the comment (UUID)
+                 * @example 7c9e6679-7425-40de-944b-e07fc1f90ae7
+                 */
+                commentId: string;
+            };
+            cookie?: never;
+        };
+        /** @description Updated comment content */
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["CommentUpdateRequest"];
+            };
+        };
+        responses: {
+            /** @description Updated comment */
+            200: {
+                headers: {
+                    /**
+                     * @description Maximum number of requests allowed per window. This is the default shared pool used by every endpoint without a dedicated limit, so it is NOT per-endpoint — requests across those endpoints all draw from this one budget.
+                     * @example 60
+                     */
+                    "RateLimit-Limit"?: number;
+                    /**
+                     * @description Quota policy in the form `<limit>;w=<window-seconds>`.
+                     * @example 60;w=60
+                     */
+                    "RateLimit-Policy"?: string;
+                    /** @description Requests remaining in the current window for this quota. */
+                    "RateLimit-Remaining"?: number;
+                    /** @description Seconds until the current window resets. */
+                    "RateLimit-Reset"?: number;
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["Comment"];
+                };
+            };
+            /** @description Authentication required */
+            401: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+            /** @description Requester is not the comment owner */
+            403: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+            /** @description Post or comment not found */
+            404: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+            /** @description Validation failed — missing message body or spam classification rejected the content */
+            422: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+            /** @description Too Many Requests — the shared rate limit (60 requests / 60s) was exceeded. */
+            429: {
+                headers: {
+                    /**
+                     * @description Maximum number of requests allowed per window. This is the default shared pool used by every endpoint without a dedicated limit, so it is NOT per-endpoint — requests across those endpoints all draw from this one budget.
+                     * @example 60
+                     */
+                    "RateLimit-Limit"?: number;
+                    /**
+                     * @description Quota policy in the form `<limit>;w=<window-seconds>`.
+                     * @example 60;w=60
+                     */
+                    "RateLimit-Policy"?: string;
+                    /** @description Requests remaining in the current window for this quota. */
+                    "RateLimit-Remaining"?: number;
+                    /** @description Seconds until the current window resets. */
+                    "RateLimit-Reset"?: number;
+                    /**
+                     * @description Seconds to wait before retrying.
+                     * @example 60
+                     */
+                    "Retry-After"?: number;
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+        };
+    };
+    deletePostsByPostIdCommentsByCommentId: {
+        parameters: {
+            query?: never;
+            header: {
+                /** @description A unique request identifier. */
+                "x-request-id": string;
+            };
+            path: {
+                /**
+                 * @description ID of the parent post (UUID)
+                 * @example 3fa85f64-5717-4562-b3fc-2c963f66afa6
+                 */
+                postId: string;
+                /**
+                 * @description ID of the comment (UUID)
+                 * @example 7c9e6679-7425-40de-944b-e07fc1f90ae7
+                 */
+                commentId: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description Comment deleted successfully */
+            204: {
+                headers: {
+                    /**
+                     * @description Maximum number of requests allowed per window. This is the default shared pool used by every endpoint without a dedicated limit, so it is NOT per-endpoint — requests across those endpoints all draw from this one budget.
+                     * @example 60
+                     */
+                    "RateLimit-Limit"?: number;
+                    /**
+                     * @description Quota policy in the form `<limit>;w=<window-seconds>`.
+                     * @example 60;w=60
+                     */
+                    "RateLimit-Policy"?: string;
+                    /** @description Requests remaining in the current window for this quota. */
+                    "RateLimit-Remaining"?: number;
+                    /** @description Seconds until the current window resets. */
+                    "RateLimit-Reset"?: number;
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+            /** @description Authentication required */
+            401: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+            /** @description Requester is not the comment owner */
+            403: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+            /** @description Post or comment not found */
+            404: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+            /** @description Too Many Requests — the shared rate limit (60 requests / 60s) was exceeded. */
+            429: {
+                headers: {
+                    /**
+                     * @description Maximum number of requests allowed per window. This is the default shared pool used by every endpoint without a dedicated limit, so it is NOT per-endpoint — requests across those endpoints all draw from this one budget.
+                     * @example 60
+                     */
+                    "RateLimit-Limit"?: number;
+                    /**
+                     * @description Quota policy in the form `<limit>;w=<window-seconds>`.
+                     * @example 60;w=60
+                     */
+                    "RateLimit-Policy"?: string;
+                    /** @description Requests remaining in the current window for this quota. */
+                    "RateLimit-Remaining"?: number;
+                    /** @description Seconds until the current window resets. */
+                    "RateLimit-Reset"?: number;
+                    /**
+                     * @description Seconds to wait before retrying.
+                     * @example 60
+                     */
+                    "Retry-After"?: number;
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+        };
+    };
+    postPostsByPostIdCommentsByCommentIdLikes: {
+        parameters: {
+            query?: never;
+            header: {
+                /** @description A unique request identifier. */
+                "x-request-id": string;
+            };
+            path: {
+                /**
+                 * @description ID of the parent post (UUID)
+                 * @example 3fa85f64-5717-4562-b3fc-2c963f66afa6
+                 */
+                postId: string;
+                /**
+                 * @description ID of the parent comment (UUID)
+                 * @example 7c9e6679-7425-40de-944b-e07fc1f90ae7
+                 */
+                commentId: string;
+            };
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                /** @example {} */
+                "application/json": Record<string, never>;
+            };
+        };
+        responses: {
+            /** @description Like recorded successfully */
+            204: {
+                headers: {
+                    /**
+                     * @description Maximum number of requests allowed per window. This is the default shared pool used by every endpoint without a dedicated limit, so it is NOT per-endpoint — requests across those endpoints all draw from this one budget.
+                     * @example 60
+                     */
+                    "RateLimit-Limit"?: number;
+                    /**
+                     * @description Quota policy in the form `<limit>;w=<window-seconds>`.
+                     * @example 60;w=60
+                     */
+                    "RateLimit-Policy"?: string;
+                    /** @description Requests remaining in the current window for this quota. */
+                    "RateLimit-Remaining"?: number;
+                    /** @description Seconds until the current window resets. */
+                    "RateLimit-Reset"?: number;
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+            /** @description Authentication required */
+            401: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+            /** @description Requester is blocked by the entity owner or unable to interact */
+            403: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+            /** @description Entity not found */
+            404: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+            /** @description Too Many Requests — the shared rate limit (60 requests / 60s) was exceeded. */
+            429: {
+                headers: {
+                    /**
+                     * @description Maximum number of requests allowed per window. This is the default shared pool used by every endpoint without a dedicated limit, so it is NOT per-endpoint — requests across those endpoints all draw from this one budget.
+                     * @example 60
+                     */
+                    "RateLimit-Limit"?: number;
+                    /**
+                     * @description Quota policy in the form `<limit>;w=<window-seconds>`.
+                     * @example 60;w=60
+                     */
+                    "RateLimit-Policy"?: string;
+                    /** @description Requests remaining in the current window for this quota. */
+                    "RateLimit-Remaining"?: number;
+                    /** @description Seconds until the current window resets. */
+                    "RateLimit-Reset"?: number;
+                    /**
+                     * @description Seconds to wait before retrying.
+                     * @example 60
+                     */
+                    "Retry-After"?: number;
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+        };
+    };
+    deletePostsByPostIdCommentsByCommentIdLikes: {
+        parameters: {
+            query?: never;
+            header: {
+                /** @description A unique request identifier. */
+                "x-request-id": string;
+            };
+            path: {
+                /**
+                 * @description ID of the parent post (UUID)
+                 * @example 3fa85f64-5717-4562-b3fc-2c963f66afa6
+                 */
+                postId: string;
+                /**
+                 * @description ID of the parent comment (UUID)
+                 * @example 7c9e6679-7425-40de-944b-e07fc1f90ae7
+                 */
+                commentId: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description Like removed successfully */
+            204: {
+                headers: {
+                    /**
+                     * @description Maximum number of requests allowed per window. This is the default shared pool used by every endpoint without a dedicated limit, so it is NOT per-endpoint — requests across those endpoints all draw from this one budget.
+                     * @example 60
+                     */
+                    "RateLimit-Limit"?: number;
+                    /**
+                     * @description Quota policy in the form `<limit>;w=<window-seconds>`.
+                     * @example 60;w=60
+                     */
+                    "RateLimit-Policy"?: string;
+                    /** @description Requests remaining in the current window for this quota. */
+                    "RateLimit-Remaining"?: number;
+                    /** @description Seconds until the current window resets. */
+                    "RateLimit-Reset"?: number;
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+            /** @description Authentication required */
+            401: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+            /** @description Requester is blocked by the entity owner or unable to interact */
+            403: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+            /** @description Entity not found */
+            404: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+            /** @description Too Many Requests — the shared rate limit (60 requests / 60s) was exceeded. */
+            429: {
+                headers: {
+                    /**
+                     * @description Maximum number of requests allowed per window. This is the default shared pool used by every endpoint without a dedicated limit, so it is NOT per-endpoint — requests across those endpoints all draw from this one budget.
+                     * @example 60
+                     */
+                    "RateLimit-Limit"?: number;
+                    /**
+                     * @description Quota policy in the form `<limit>;w=<window-seconds>`.
+                     * @example 60;w=60
+                     */
+                    "RateLimit-Policy"?: string;
+                    /** @description Requests remaining in the current window for this quota. */
+                    "RateLimit-Remaining"?: number;
+                    /** @description Seconds until the current window resets. */
+                    "RateLimit-Reset"?: number;
+                    /**
+                     * @description Seconds to wait before retrying.
+                     * @example 60
+                     */
+                    "Retry-After"?: number;
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+        };
+    };
+    getPostsByPostIdCommentsByCommentIdReplies: {
+        parameters: {
+            query?: {
+                /**
+                 * @description Number of items to return (1–100, default 20)
+                 * @example 20
+                 */
+                take?: number;
+                /**
+                 * @description Opaque cursor from previous response for stable paging
+                 * @example b2c3d4e5-f6a7-4890-bcde-f23456789012
+                 */
+                offsetEntityId?: string;
+                /**
+                 * @description Sort order
+                 * @example Desc
+                 */
+                order?: "Asc" | "Desc";
+                /** @description Include user badges in the response */
+                badgesExperimentIsEnabled?: boolean;
+            };
+            header: {
+                /** @description A unique request identifier. */
+                "x-request-id": string;
+            };
+            path: {
+                /**
+                 * @description ID of the parent post (UUID)
+                 * @example 3fa85f64-5717-4562-b3fc-2c963f66afa6
+                 */
+                postId: string;
+                /**
+                 * @description ID of the comment (UUID)
+                 * @example 7c9e6679-7425-40de-944b-e07fc1f90ae7
+                 */
+                commentId: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description Paginated reply list */
+            200: {
+                headers: {
+                    /**
+                     * @description Maximum number of requests allowed per window. This is the default shared pool used by every endpoint without a dedicated limit, so it is NOT per-endpoint — requests across those endpoints all draw from this one budget.
+                     * @example 60
+                     */
+                    "RateLimit-Limit"?: number;
+                    /**
+                     * @description Quota policy in the form `<limit>;w=<window-seconds>`.
+                     * @example 60;w=60
+                     */
+                    "RateLimit-Policy"?: string;
+                    /** @description Requests remaining in the current window for this quota. */
+                    "RateLimit-Remaining"?: number;
+                    /** @description Seconds until the current window resets. */
+                    "RateLimit-Reset"?: number;
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["CommentsResponse"];
+                };
+            };
+            /** @description Post or comment not found */
+            404: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+            /** @description Too Many Requests — the shared rate limit (60 requests / 60s) was exceeded. */
+            429: {
+                headers: {
+                    /**
+                     * @description Maximum number of requests allowed per window. This is the default shared pool used by every endpoint without a dedicated limit, so it is NOT per-endpoint — requests across those endpoints all draw from this one budget.
+                     * @example 60
+                     */
+                    "RateLimit-Limit"?: number;
+                    /**
+                     * @description Quota policy in the form `<limit>;w=<window-seconds>`.
+                     * @example 60;w=60
+                     */
+                    "RateLimit-Policy"?: string;
+                    /** @description Requests remaining in the current window for this quota. */
+                    "RateLimit-Remaining"?: number;
+                    /** @description Seconds until the current window resets. */
+                    "RateLimit-Reset"?: number;
+                    /**
+                     * @description Seconds to wait before retrying.
+                     * @example 60
+                     */
+                    "Retry-After"?: number;
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+        };
+    };
+    postPostsByPostIdCommentsByCommentIdReplies: {
+        parameters: {
+            query?: never;
+            header: {
+                /** @description A unique request identifier. */
+                "x-request-id": string;
+            };
+            path: {
+                /**
+                 * @description ID of the parent post (UUID)
+                 * @example 3fa85f64-5717-4562-b3fc-2c963f66afa6
+                 */
+                postId: string;
+                /**
+                 * @description ID of the comment (UUID)
+                 * @example 7c9e6679-7425-40de-944b-e07fc1f90ae7
+                 */
+                commentId: string;
+            };
+            cookie?: never;
+        };
+        /** @description Reply content. `message` is required; `attachments` is optional. */
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["CommentCreateRequest"];
+            };
+        };
+        responses: {
+            /** @description Reply created */
+            201: {
+                headers: {
+                    /**
+                     * @description Maximum number of requests allowed per window. This is the default shared pool used by every endpoint without a dedicated limit, so it is NOT per-endpoint — requests across those endpoints all draw from this one budget.
+                     * @example 60
+                     */
+                    "RateLimit-Limit"?: number;
+                    /**
+                     * @description Quota policy in the form `<limit>;w=<window-seconds>`.
+                     * @example 60;w=60
+                     */
+                    "RateLimit-Policy"?: string;
+                    /** @description Requests remaining in the current window for this quota. */
+                    "RateLimit-Remaining"?: number;
+                    /** @description Seconds until the current window resets. */
+                    "RateLimit-Reset"?: number;
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["Comment"];
+                };
+            };
+            /** @description Authentication required */
+            401: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+            /** @description Post or comment not found */
+            404: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+            /** @description Validation failed — missing message body or spam classification rejected the content */
+            422: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+            /** @description Too Many Requests — the shared rate limit (60 requests / 60s) was exceeded. */
+            429: {
+                headers: {
+                    /**
+                     * @description Maximum number of requests allowed per window. This is the default shared pool used by every endpoint without a dedicated limit, so it is NOT per-endpoint — requests across those endpoints all draw from this one budget.
+                     * @example 60
+                     */
+                    "RateLimit-Limit"?: number;
+                    /**
+                     * @description Quota policy in the form `<limit>;w=<window-seconds>`.
+                     * @example 60;w=60
+                     */
+                    "RateLimit-Policy"?: string;
+                    /** @description Requests remaining in the current window for this quota. */
+                    "RateLimit-Remaining"?: number;
+                    /** @description Seconds until the current window resets. */
+                    "RateLimit-Reset"?: number;
+                    /**
+                     * @description Seconds to wait before retrying.
+                     * @example 60
+                     */
+                    "Retry-After"?: number;
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+        };
+    };
+    putPostsByPostIdCommentsByCommentIdRepliesByReplyId: {
+        parameters: {
+            query?: never;
+            header: {
+                /** @description A unique request identifier. */
+                "x-request-id": string;
+            };
+            path: {
+                /**
+                 * @description ID of the parent post (UUID)
+                 * @example 3fa85f64-5717-4562-b3fc-2c963f66afa6
+                 */
+                postId: string;
+                /**
+                 * @description ID of the comment (UUID)
+                 * @example 7c9e6679-7425-40de-944b-e07fc1f90ae7
+                 */
+                commentId: string;
+                /**
+                 * @description ID of the reply (UUID)
+                 * @example a1b2c3d4-e5f6-7890-abcd-ef1234567890
+                 */
+                replyId: string;
+            };
+            cookie?: never;
+        };
+        /** @description Updated reply content */
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["CommentUpdateRequest"];
+            };
+        };
+        responses: {
+            /** @description Updated reply */
+            200: {
+                headers: {
+                    /**
+                     * @description Maximum number of requests allowed per window. This is the default shared pool used by every endpoint without a dedicated limit, so it is NOT per-endpoint — requests across those endpoints all draw from this one budget.
+                     * @example 60
+                     */
+                    "RateLimit-Limit"?: number;
+                    /**
+                     * @description Quota policy in the form `<limit>;w=<window-seconds>`.
+                     * @example 60;w=60
+                     */
+                    "RateLimit-Policy"?: string;
+                    /** @description Requests remaining in the current window for this quota. */
+                    "RateLimit-Remaining"?: number;
+                    /** @description Seconds until the current window resets. */
+                    "RateLimit-Reset"?: number;
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["Comment"];
+                };
+            };
+            /** @description Authentication required */
+            401: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+            /** @description Requester is not the reply owner */
+            403: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+            /** @description Post, comment, or reply not found */
+            404: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+            /** @description Validation failed — missing message body or spam classification rejected the content */
+            422: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+            /** @description Too Many Requests — the shared rate limit (60 requests / 60s) was exceeded. */
+            429: {
+                headers: {
+                    /**
+                     * @description Maximum number of requests allowed per window. This is the default shared pool used by every endpoint without a dedicated limit, so it is NOT per-endpoint — requests across those endpoints all draw from this one budget.
+                     * @example 60
+                     */
+                    "RateLimit-Limit"?: number;
+                    /**
+                     * @description Quota policy in the form `<limit>;w=<window-seconds>`.
+                     * @example 60;w=60
+                     */
+                    "RateLimit-Policy"?: string;
+                    /** @description Requests remaining in the current window for this quota. */
+                    "RateLimit-Remaining"?: number;
+                    /** @description Seconds until the current window resets. */
+                    "RateLimit-Reset"?: number;
+                    /**
+                     * @description Seconds to wait before retrying.
+                     * @example 60
+                     */
+                    "Retry-After"?: number;
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+        };
+    };
+    deletePostsByPostIdCommentsByCommentIdRepliesByReplyId: {
+        parameters: {
+            query?: never;
+            header: {
+                /** @description A unique request identifier. */
+                "x-request-id": string;
+            };
+            path: {
+                /**
+                 * @description ID of the parent post (UUID)
+                 * @example 3fa85f64-5717-4562-b3fc-2c963f66afa6
+                 */
+                postId: string;
+                /**
+                 * @description ID of the comment (UUID)
+                 * @example 7c9e6679-7425-40de-944b-e07fc1f90ae7
+                 */
+                commentId: string;
+                /**
+                 * @description ID of the reply (UUID)
+                 * @example a1b2c3d4-e5f6-7890-abcd-ef1234567890
+                 */
+                replyId: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description Reply deleted successfully */
+            204: {
+                headers: {
+                    /**
+                     * @description Maximum number of requests allowed per window. This is the default shared pool used by every endpoint without a dedicated limit, so it is NOT per-endpoint — requests across those endpoints all draw from this one budget.
+                     * @example 60
+                     */
+                    "RateLimit-Limit"?: number;
+                    /**
+                     * @description Quota policy in the form `<limit>;w=<window-seconds>`.
+                     * @example 60;w=60
+                     */
+                    "RateLimit-Policy"?: string;
+                    /** @description Requests remaining in the current window for this quota. */
+                    "RateLimit-Remaining"?: number;
+                    /** @description Seconds until the current window resets. */
+                    "RateLimit-Reset"?: number;
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+            /** @description Authentication required */
+            401: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+            /** @description Requester is not the reply owner */
+            403: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+            /** @description Post, comment, or reply not found */
+            404: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+            /** @description Too Many Requests — the shared rate limit (60 requests / 60s) was exceeded. */
+            429: {
+                headers: {
+                    /**
+                     * @description Maximum number of requests allowed per window. This is the default shared pool used by every endpoint without a dedicated limit, so it is NOT per-endpoint — requests across those endpoints all draw from this one budget.
+                     * @example 60
+                     */
+                    "RateLimit-Limit"?: number;
+                    /**
+                     * @description Quota policy in the form `<limit>;w=<window-seconds>`.
+                     * @example 60;w=60
+                     */
+                    "RateLimit-Policy"?: string;
+                    /** @description Requests remaining in the current window for this quota. */
+                    "RateLimit-Remaining"?: number;
+                    /** @description Seconds until the current window resets. */
+                    "RateLimit-Reset"?: number;
+                    /**
+                     * @description Seconds to wait before retrying.
+                     * @example 60
+                     */
+                    "Retry-After"?: number;
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+        };
+    };
+    postPostsByPostIdCommentsByCommentIdRepliesByReplyIdLikes: {
+        parameters: {
+            query?: never;
+            header: {
+                /** @description A unique request identifier. */
+                "x-request-id": string;
+            };
+            path: {
+                /**
+                 * @description ID of the parent post (UUID)
+                 * @example 3fa85f64-5717-4562-b3fc-2c963f66afa6
+                 */
+                postId: string;
+                /**
+                 * @description ID of the parent comment (UUID)
+                 * @example 7c9e6679-7425-40de-944b-e07fc1f90ae7
+                 */
+                commentId: string;
+                /**
+                 * @description ID of the reply (UUID)
+                 * @example a1b2c3d4-e5f6-7890-abcd-ef1234567890
+                 */
+                replyId: string;
+            };
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                /** @example {} */
+                "application/json": Record<string, never>;
+            };
+        };
+        responses: {
+            /** @description Like recorded successfully */
+            204: {
+                headers: {
+                    /**
+                     * @description Maximum number of requests allowed per window. This is the default shared pool used by every endpoint without a dedicated limit, so it is NOT per-endpoint — requests across those endpoints all draw from this one budget.
+                     * @example 60
+                     */
+                    "RateLimit-Limit"?: number;
+                    /**
+                     * @description Quota policy in the form `<limit>;w=<window-seconds>`.
+                     * @example 60;w=60
+                     */
+                    "RateLimit-Policy"?: string;
+                    /** @description Requests remaining in the current window for this quota. */
+                    "RateLimit-Remaining"?: number;
+                    /** @description Seconds until the current window resets. */
+                    "RateLimit-Reset"?: number;
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+            /** @description Authentication required */
+            401: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+            /** @description Requester is blocked by the entity owner or unable to interact */
+            403: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+            /** @description Entity not found */
+            404: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+            /** @description Too Many Requests — the shared rate limit (60 requests / 60s) was exceeded. */
+            429: {
+                headers: {
+                    /**
+                     * @description Maximum number of requests allowed per window. This is the default shared pool used by every endpoint without a dedicated limit, so it is NOT per-endpoint — requests across those endpoints all draw from this one budget.
+                     * @example 60
+                     */
+                    "RateLimit-Limit"?: number;
+                    /**
+                     * @description Quota policy in the form `<limit>;w=<window-seconds>`.
+                     * @example 60;w=60
+                     */
+                    "RateLimit-Policy"?: string;
+                    /** @description Requests remaining in the current window for this quota. */
+                    "RateLimit-Remaining"?: number;
+                    /** @description Seconds until the current window resets. */
+                    "RateLimit-Reset"?: number;
+                    /**
+                     * @description Seconds to wait before retrying.
+                     * @example 60
+                     */
+                    "Retry-After"?: number;
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+        };
+    };
+    deletePostsByPostIdCommentsByCommentIdRepliesByReplyIdLikes: {
+        parameters: {
+            query?: never;
+            header: {
+                /** @description A unique request identifier. */
+                "x-request-id": string;
+            };
+            path: {
+                /**
+                 * @description ID of the parent post (UUID)
+                 * @example 3fa85f64-5717-4562-b3fc-2c963f66afa6
+                 */
+                postId: string;
+                /**
+                 * @description ID of the parent comment (UUID)
+                 * @example 7c9e6679-7425-40de-944b-e07fc1f90ae7
+                 */
+                commentId: string;
+                /**
+                 * @description ID of the reply (UUID)
+                 * @example a1b2c3d4-e5f6-7890-abcd-ef1234567890
+                 */
+                replyId: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description Like removed successfully */
+            204: {
+                headers: {
+                    /**
+                     * @description Maximum number of requests allowed per window. This is the default shared pool used by every endpoint without a dedicated limit, so it is NOT per-endpoint — requests across those endpoints all draw from this one budget.
+                     * @example 60
+                     */
+                    "RateLimit-Limit"?: number;
+                    /**
+                     * @description Quota policy in the form `<limit>;w=<window-seconds>`.
+                     * @example 60;w=60
+                     */
+                    "RateLimit-Policy"?: string;
+                    /** @description Requests remaining in the current window for this quota. */
+                    "RateLimit-Remaining"?: number;
+                    /** @description Seconds until the current window resets. */
+                    "RateLimit-Reset"?: number;
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+            /** @description Authentication required */
+            401: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+            /** @description Requester is blocked by the entity owner or unable to interact */
+            403: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+            /** @description Entity not found */
+            404: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+            /** @description Too Many Requests — the shared rate limit (60 requests / 60s) was exceeded. */
+            429: {
+                headers: {
+                    /**
+                     * @description Maximum number of requests allowed per window. This is the default shared pool used by every endpoint without a dedicated limit, so it is NOT per-endpoint — requests across those endpoints all draw from this one budget.
+                     * @example 60
+                     */
+                    "RateLimit-Limit"?: number;
+                    /**
+                     * @description Quota policy in the form `<limit>;w=<window-seconds>`.
+                     * @example 60;w=60
+                     */
+                    "RateLimit-Policy"?: string;
+                    /** @description Requests remaining in the current window for this quota. */
+                    "RateLimit-Remaining"?: number;
+                    /** @description Seconds until the current window resets. */
+                    "RateLimit-Reset"?: number;
+                    /**
+                     * @description Seconds to wait before retrying.
+                     * @example 60
+                     */
+                    "Retry-After"?: number;
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+        };
+    };
+    postPostsByPostIdFollows: {
+        parameters: {
+            query?: never;
+            header: {
+                /** @description A unique request identifier. */
+                "x-request-id": string;
+            };
+            path: {
+                /**
+                 * @description ID of the post to follow (UUID)
+                 * @example 3fa85f64-5717-4562-b3fc-2c963f66afa6
+                 */
+                postId: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description Post followed successfully */
+            204: {
+                headers: {
+                    /**
+                     * @description Maximum number of requests allowed per window. This is the default shared pool used by every endpoint without a dedicated limit, so it is NOT per-endpoint — requests across those endpoints all draw from this one budget.
+                     * @example 60
+                     */
+                    "RateLimit-Limit"?: number;
+                    /**
+                     * @description Quota policy in the form `<limit>;w=<window-seconds>`.
+                     * @example 60;w=60
+                     */
+                    "RateLimit-Policy"?: string;
+                    /** @description Requests remaining in the current window for this quota. */
+                    "RateLimit-Remaining"?: number;
+                    /** @description Seconds until the current window resets. */
+                    "RateLimit-Reset"?: number;
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+            /** @description Authentication required */
+            401: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+            /** @description Post not found */
+            404: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+            /** @description Too Many Requests — the shared rate limit (60 requests / 60s) was exceeded. */
+            429: {
+                headers: {
+                    /**
+                     * @description Maximum number of requests allowed per window. This is the default shared pool used by every endpoint without a dedicated limit, so it is NOT per-endpoint — requests across those endpoints all draw from this one budget.
+                     * @example 60
+                     */
+                    "RateLimit-Limit"?: number;
+                    /**
+                     * @description Quota policy in the form `<limit>;w=<window-seconds>`.
+                     * @example 60;w=60
+                     */
+                    "RateLimit-Policy"?: string;
+                    /** @description Requests remaining in the current window for this quota. */
+                    "RateLimit-Remaining"?: number;
+                    /** @description Seconds until the current window resets. */
+                    "RateLimit-Reset"?: number;
+                    /**
+                     * @description Seconds to wait before retrying.
+                     * @example 60
+                     */
+                    "Retry-After"?: number;
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+        };
+    };
+    deletePostsByPostIdFollows: {
+        parameters: {
+            query?: never;
+            header: {
+                /** @description A unique request identifier. */
+                "x-request-id": string;
+            };
+            path: {
+                /**
+                 * @description ID of the post to unfollow (UUID)
+                 * @example 3fa85f64-5717-4562-b3fc-2c963f66afa6
+                 */
+                postId: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description Post unfollowed successfully */
+            204: {
+                headers: {
+                    /**
+                     * @description Maximum number of requests allowed per window. This is the default shared pool used by every endpoint without a dedicated limit, so it is NOT per-endpoint — requests across those endpoints all draw from this one budget.
+                     * @example 60
+                     */
+                    "RateLimit-Limit"?: number;
+                    /**
+                     * @description Quota policy in the form `<limit>;w=<window-seconds>`.
+                     * @example 60;w=60
+                     */
+                    "RateLimit-Policy"?: string;
+                    /** @description Requests remaining in the current window for this quota. */
+                    "RateLimit-Remaining"?: number;
+                    /** @description Seconds until the current window resets. */
+                    "RateLimit-Reset"?: number;
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+            /** @description Authentication required */
+            401: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+            /** @description Post not found */
+            404: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+            /** @description Too Many Requests — the shared rate limit (60 requests / 60s) was exceeded. */
+            429: {
+                headers: {
+                    /**
+                     * @description Maximum number of requests allowed per window. This is the default shared pool used by every endpoint without a dedicated limit, so it is NOT per-endpoint — requests across those endpoints all draw from this one budget.
+                     * @example 60
+                     */
+                    "RateLimit-Limit"?: number;
+                    /**
+                     * @description Quota policy in the form `<limit>;w=<window-seconds>`.
+                     * @example 60;w=60
+                     */
+                    "RateLimit-Policy"?: string;
+                    /** @description Requests remaining in the current window for this quota. */
+                    "RateLimit-Remaining"?: number;
+                    /** @description Seconds until the current window resets. */
+                    "RateLimit-Reset"?: number;
+                    /**
+                     * @description Seconds to wait before retrying.
+                     * @example 60
+                     */
+                    "Retry-After"?: number;
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+        };
+    };
+    postPostsByPostIdLikes: {
+        parameters: {
+            query?: never;
+            header: {
+                /** @description A unique request identifier. */
+                "x-request-id": string;
+            };
+            path: {
+                /**
+                 * @description ID of the parent post (UUID)
+                 * @example 3fa85f64-5717-4562-b3fc-2c963f66afa6
+                 */
+                postId: string;
+            };
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                /** @example {} */
+                "application/json": Record<string, never>;
+            };
+        };
+        responses: {
+            /** @description Like recorded successfully */
+            204: {
+                headers: {
+                    /**
+                     * @description Maximum number of requests allowed per window. This is the default shared pool used by every endpoint without a dedicated limit, so it is NOT per-endpoint — requests across those endpoints all draw from this one budget.
+                     * @example 60
+                     */
+                    "RateLimit-Limit"?: number;
+                    /**
+                     * @description Quota policy in the form `<limit>;w=<window-seconds>`.
+                     * @example 60;w=60
+                     */
+                    "RateLimit-Policy"?: string;
+                    /** @description Requests remaining in the current window for this quota. */
+                    "RateLimit-Remaining"?: number;
+                    /** @description Seconds until the current window resets. */
+                    "RateLimit-Reset"?: number;
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+            /** @description Authentication required */
+            401: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+            /** @description Requester is blocked by the entity owner or unable to interact */
+            403: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+            /** @description Entity not found */
+            404: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+            /** @description Too Many Requests — the shared rate limit (60 requests / 60s) was exceeded. */
+            429: {
+                headers: {
+                    /**
+                     * @description Maximum number of requests allowed per window. This is the default shared pool used by every endpoint without a dedicated limit, so it is NOT per-endpoint — requests across those endpoints all draw from this one budget.
+                     * @example 60
+                     */
+                    "RateLimit-Limit"?: number;
+                    /**
+                     * @description Quota policy in the form `<limit>;w=<window-seconds>`.
+                     * @example 60;w=60
+                     */
+                    "RateLimit-Policy"?: string;
+                    /** @description Requests remaining in the current window for this quota. */
+                    "RateLimit-Remaining"?: number;
+                    /** @description Seconds until the current window resets. */
+                    "RateLimit-Reset"?: number;
+                    /**
+                     * @description Seconds to wait before retrying.
+                     * @example 60
+                     */
+                    "Retry-After"?: number;
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+        };
+    };
+    deletePostsByPostIdLikes: {
+        parameters: {
+            query?: never;
+            header: {
+                /** @description A unique request identifier. */
+                "x-request-id": string;
+            };
+            path: {
+                /**
+                 * @description ID of the parent post (UUID)
+                 * @example 3fa85f64-5717-4562-b3fc-2c963f66afa6
+                 */
+                postId: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description Like removed successfully */
+            204: {
+                headers: {
+                    /**
+                     * @description Maximum number of requests allowed per window. This is the default shared pool used by every endpoint without a dedicated limit, so it is NOT per-endpoint — requests across those endpoints all draw from this one budget.
+                     * @example 60
+                     */
+                    "RateLimit-Limit"?: number;
+                    /**
+                     * @description Quota policy in the form `<limit>;w=<window-seconds>`.
+                     * @example 60;w=60
+                     */
+                    "RateLimit-Policy"?: string;
+                    /** @description Requests remaining in the current window for this quota. */
+                    "RateLimit-Remaining"?: number;
+                    /** @description Seconds until the current window resets. */
+                    "RateLimit-Reset"?: number;
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+            /** @description Authentication required */
+            401: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+            /** @description Requester is blocked by the entity owner or unable to interact */
+            403: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+            /** @description Entity not found */
+            404: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+            /** @description Too Many Requests — the shared rate limit (60 requests / 60s) was exceeded. */
+            429: {
+                headers: {
+                    /**
+                     * @description Maximum number of requests allowed per window. This is the default shared pool used by every endpoint without a dedicated limit, so it is NOT per-endpoint — requests across those endpoints all draw from this one budget.
+                     * @example 60
+                     */
+                    "RateLimit-Limit"?: number;
+                    /**
+                     * @description Quota policy in the form `<limit>;w=<window-seconds>`.
+                     * @example 60;w=60
+                     */
+                    "RateLimit-Policy"?: string;
+                    /** @description Requests remaining in the current window for this quota. */
+                    "RateLimit-Remaining"?: number;
+                    /** @description Seconds until the current window resets. */
+                    "RateLimit-Reset"?: number;
+                    /**
+                     * @description Seconds to wait before retrying.
+                     * @example 60
+                     */
+                    "Retry-After"?: number;
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+        };
+    };
+    postPostsByPostIdPins: {
+        parameters: {
+            query?: never;
+            header: {
+                /** @description A unique request identifier. */
+                "x-request-id": string;
+            };
+            path: {
+                /**
+                 * @description ID of the post to pin (UUID)
+                 * @example 3fa85f64-5717-4562-b3fc-2c963f66afa6
+                 */
+                postId: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description Post pinned successfully */
+            204: {
+                headers: {
+                    /**
+                     * @description Maximum number of requests allowed per window. This is the default shared pool used by every endpoint without a dedicated limit, so it is NOT per-endpoint — requests across those endpoints all draw from this one budget.
+                     * @example 60
+                     */
+                    "RateLimit-Limit"?: number;
+                    /**
+                     * @description Quota policy in the form `<limit>;w=<window-seconds>`.
+                     * @example 60;w=60
+                     */
+                    "RateLimit-Policy"?: string;
+                    /** @description Requests remaining in the current window for this quota. */
+                    "RateLimit-Remaining"?: number;
+                    /** @description Seconds until the current window resets. */
+                    "RateLimit-Reset"?: number;
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+            /** @description Authentication required */
+            401: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+            /** @description Requester is not allowed to pin the specified post (e.g., not the post owner) */
+            403: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+            /** @description Post not found */
+            404: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+            /** @description Too Many Requests — the shared rate limit (60 requests / 60s) was exceeded. */
+            429: {
+                headers: {
+                    /**
+                     * @description Maximum number of requests allowed per window. This is the default shared pool used by every endpoint without a dedicated limit, so it is NOT per-endpoint — requests across those endpoints all draw from this one budget.
+                     * @example 60
+                     */
+                    "RateLimit-Limit"?: number;
+                    /**
+                     * @description Quota policy in the form `<limit>;w=<window-seconds>`.
+                     * @example 60;w=60
+                     */
+                    "RateLimit-Policy"?: string;
+                    /** @description Requests remaining in the current window for this quota. */
+                    "RateLimit-Remaining"?: number;
+                    /** @description Seconds until the current window resets. */
+                    "RateLimit-Reset"?: number;
+                    /**
+                     * @description Seconds to wait before retrying.
+                     * @example 60
+                     */
+                    "Retry-After"?: number;
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+        };
+    };
+    deletePostsByPostIdPins: {
+        parameters: {
+            query?: never;
+            header: {
+                /** @description A unique request identifier. */
+                "x-request-id": string;
+            };
+            path: {
+                /**
+                 * @description ID of the post to unpin (UUID)
+                 * @example 3fa85f64-5717-4562-b3fc-2c963f66afa6
+                 */
+                postId: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description Post unpinned successfully */
+            204: {
+                headers: {
+                    /**
+                     * @description Maximum number of requests allowed per window. This is the default shared pool used by every endpoint without a dedicated limit, so it is NOT per-endpoint — requests across those endpoints all draw from this one budget.
+                     * @example 60
+                     */
+                    "RateLimit-Limit"?: number;
+                    /**
+                     * @description Quota policy in the form `<limit>;w=<window-seconds>`.
+                     * @example 60;w=60
+                     */
+                    "RateLimit-Policy"?: string;
+                    /** @description Requests remaining in the current window for this quota. */
+                    "RateLimit-Remaining"?: number;
+                    /** @description Seconds until the current window resets. */
+                    "RateLimit-Reset"?: number;
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+            /** @description Authentication required */
+            401: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+            /** @description Requester is not allowed to unpin the specified post */
+            403: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+            /** @description Post not found */
+            404: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+            /** @description Too Many Requests — the shared rate limit (60 requests / 60s) was exceeded. */
+            429: {
+                headers: {
+                    /**
+                     * @description Maximum number of requests allowed per window. This is the default shared pool used by every endpoint without a dedicated limit, so it is NOT per-endpoint — requests across those endpoints all draw from this one budget.
+                     * @example 60
+                     */
+                    "RateLimit-Limit"?: number;
+                    /**
+                     * @description Quota policy in the form `<limit>;w=<window-seconds>`.
+                     * @example 60;w=60
+                     */
+                    "RateLimit-Policy"?: string;
+                    /** @description Requests remaining in the current window for this quota. */
+                    "RateLimit-Remaining"?: number;
+                    /** @description Seconds until the current window resets. */
+                    "RateLimit-Reset"?: number;
+                    /**
+                     * @description Seconds to wait before retrying.
+                     * @example 60
+                     */
+                    "Retry-After"?: number;
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+        };
+    };
+    postPostsByPostIdPollsByPollIdOptionsByOptionIdVotes: {
+        parameters: {
+            query: {
+                /**
+                 * @description Client-generated correlation ID (UUID). Required for request tracing and idempotency.
+                 * @example 6a7aa746-d94d-4c4f-a755-32827ea53141
+                 */
+                client_request_id: string;
+            };
+            header: {
+                /** @description A unique request identifier. */
+                "x-request-id": string;
+            };
+            path: {
+                /**
+                 * @description ID of the post containing the poll (UUID)
+                 * @example 3fa85f64-5717-4562-b3fc-2c963f66afa6
+                 */
+                postId: string;
+                /**
+                 * @description ID of the poll
+                 * @example 42
+                 */
+                pollId: number;
+                /**
+                 * @description ID of the option to vote for
+                 * @example 1
+                 */
+                optionId: number;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description Vote accepted */
+            202: {
+                headers: {
+                    /**
+                     * @description Maximum number of requests allowed per window. This is the default shared pool used by every endpoint without a dedicated limit, so it is NOT per-endpoint — requests across those endpoints all draw from this one budget.
+                     * @example 60
+                     */
+                    "RateLimit-Limit"?: number;
+                    /**
+                     * @description Quota policy in the form `<limit>;w=<window-seconds>`.
+                     * @example 60;w=60
+                     */
+                    "RateLimit-Policy"?: string;
+                    /** @description Requests remaining in the current window for this quota. */
+                    "RateLimit-Remaining"?: number;
+                    /** @description Seconds until the current window resets. */
+                    "RateLimit-Reset"?: number;
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+            /** @description Authentication required */
+            401: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+            /** @description Post, poll, or option not found */
+            404: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+            /** @description Poll is not part of the specified post */
+            422: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+            /** @description Too Many Requests — the shared rate limit (60 requests / 60s) was exceeded. */
+            429: {
+                headers: {
+                    /**
+                     * @description Maximum number of requests allowed per window. This is the default shared pool used by every endpoint without a dedicated limit, so it is NOT per-endpoint — requests across those endpoints all draw from this one budget.
+                     * @example 60
+                     */
+                    "RateLimit-Limit"?: number;
+                    /**
+                     * @description Quota policy in the form `<limit>;w=<window-seconds>`.
+                     * @example 60;w=60
+                     */
+                    "RateLimit-Policy"?: string;
+                    /** @description Requests remaining in the current window for this quota. */
+                    "RateLimit-Remaining"?: number;
+                    /** @description Seconds until the current window resets. */
+                    "RateLimit-Reset"?: number;
+                    /**
+                     * @description Seconds to wait before retrying.
+                     * @example 60
+                     */
+                    "Retry-After"?: number;
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+        };
+    };
+    deletePostsByPostIdPollsByPollIdOptionsByOptionIdVotes: {
+        parameters: {
+            query: {
+                /**
+                 * @description Client-generated correlation ID (UUID). Required for request tracing and idempotency.
+                 * @example 6a7aa746-d94d-4c4f-a755-32827ea53141
+                 */
+                client_request_id: string;
+            };
+            header: {
+                /** @description A unique request identifier. */
+                "x-request-id": string;
+            };
+            path: {
+                /**
+                 * @description ID of the post containing the poll (UUID)
+                 * @example 3fa85f64-5717-4562-b3fc-2c963f66afa6
+                 */
+                postId: string;
+                /**
+                 * @description ID of the poll
+                 * @example 42
+                 */
+                pollId: number;
+                /**
+                 * @description ID of the option to unvote
+                 * @example 1
+                 */
+                optionId: number;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description Unvote accepted */
+            202: {
+                headers: {
+                    /**
+                     * @description Maximum number of requests allowed per window. This is the default shared pool used by every endpoint without a dedicated limit, so it is NOT per-endpoint — requests across those endpoints all draw from this one budget.
+                     * @example 60
+                     */
+                    "RateLimit-Limit"?: number;
+                    /**
+                     * @description Quota policy in the form `<limit>;w=<window-seconds>`.
+                     * @example 60;w=60
+                     */
+                    "RateLimit-Policy"?: string;
+                    /** @description Requests remaining in the current window for this quota. */
+                    "RateLimit-Remaining"?: number;
+                    /** @description Seconds until the current window resets. */
+                    "RateLimit-Reset"?: number;
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+            /** @description Authentication required */
+            401: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+            /** @description Post, poll, or option not found */
+            404: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+            /** @description Poll is not part of the specified post */
+            422: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+            /** @description Too Many Requests — the shared rate limit (60 requests / 60s) was exceeded. */
+            429: {
+                headers: {
+                    /**
+                     * @description Maximum number of requests allowed per window. This is the default shared pool used by every endpoint without a dedicated limit, so it is NOT per-endpoint — requests across those endpoints all draw from this one budget.
+                     * @example 60
+                     */
+                    "RateLimit-Limit"?: number;
+                    /**
+                     * @description Quota policy in the form `<limit>;w=<window-seconds>`.
+                     * @example 60;w=60
+                     */
+                    "RateLimit-Policy"?: string;
+                    /** @description Requests remaining in the current window for this quota. */
+                    "RateLimit-Remaining"?: number;
+                    /** @description Seconds until the current window resets. */
+                    "RateLimit-Reset"?: number;
+                    /**
+                     * @description Seconds to wait before retrying.
+                     * @example 60
+                     */
+                    "Retry-After"?: number;
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+        };
+    };
+    postPostsByPostIdSaves: {
+        parameters: {
+            query?: never;
+            header: {
+                /** @description A unique request identifier. */
+                "x-request-id": string;
+            };
+            path: {
+                /**
+                 * @description ID of the post to save (UUID)
+                 * @example 3fa85f64-5717-4562-b3fc-2c963f66afa6
+                 */
+                postId: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description Post saved successfully */
+            204: {
+                headers: {
+                    /**
+                     * @description Maximum number of requests allowed per window. This is the default shared pool used by every endpoint without a dedicated limit, so it is NOT per-endpoint — requests across those endpoints all draw from this one budget.
+                     * @example 60
+                     */
+                    "RateLimit-Limit"?: number;
+                    /**
+                     * @description Quota policy in the form `<limit>;w=<window-seconds>`.
+                     * @example 60;w=60
+                     */
+                    "RateLimit-Policy"?: string;
+                    /** @description Requests remaining in the current window for this quota. */
+                    "RateLimit-Remaining"?: number;
+                    /** @description Seconds until the current window resets. */
+                    "RateLimit-Reset"?: number;
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+            /** @description Authentication required */
+            401: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+            /** @description Post not found */
+            404: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+            /** @description Too Many Requests — the shared rate limit (60 requests / 60s) was exceeded. */
+            429: {
+                headers: {
+                    /**
+                     * @description Maximum number of requests allowed per window. This is the default shared pool used by every endpoint without a dedicated limit, so it is NOT per-endpoint — requests across those endpoints all draw from this one budget.
+                     * @example 60
+                     */
+                    "RateLimit-Limit"?: number;
+                    /**
+                     * @description Quota policy in the form `<limit>;w=<window-seconds>`.
+                     * @example 60;w=60
+                     */
+                    "RateLimit-Policy"?: string;
+                    /** @description Requests remaining in the current window for this quota. */
+                    "RateLimit-Remaining"?: number;
+                    /** @description Seconds until the current window resets. */
+                    "RateLimit-Reset"?: number;
+                    /**
+                     * @description Seconds to wait before retrying.
+                     * @example 60
+                     */
+                    "Retry-After"?: number;
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+        };
+    };
+    deletePostsByPostIdSaves: {
+        parameters: {
+            query?: never;
+            header: {
+                /** @description A unique request identifier. */
+                "x-request-id": string;
+            };
+            path: {
+                /**
+                 * @description ID of the post to unsave (UUID)
+                 * @example 3fa85f64-5717-4562-b3fc-2c963f66afa6
+                 */
+                postId: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description Post unsaved successfully */
+            204: {
+                headers: {
+                    /**
+                     * @description Maximum number of requests allowed per window. This is the default shared pool used by every endpoint without a dedicated limit, so it is NOT per-endpoint — requests across those endpoints all draw from this one budget.
+                     * @example 60
+                     */
+                    "RateLimit-Limit"?: number;
+                    /**
+                     * @description Quota policy in the form `<limit>;w=<window-seconds>`.
+                     * @example 60;w=60
+                     */
+                    "RateLimit-Policy"?: string;
+                    /** @description Requests remaining in the current window for this quota. */
+                    "RateLimit-Remaining"?: number;
+                    /** @description Seconds until the current window resets. */
+                    "RateLimit-Reset"?: number;
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+            /** @description Authentication required */
+            401: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+            /** @description Post not found */
+            404: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+            /** @description Too Many Requests — the shared rate limit (60 requests / 60s) was exceeded. */
+            429: {
+                headers: {
+                    /**
+                     * @description Maximum number of requests allowed per window. This is the default shared pool used by every endpoint without a dedicated limit, so it is NOT per-endpoint — requests across those endpoints all draw from this one budget.
+                     * @example 60
+                     */
+                    "RateLimit-Limit"?: number;
+                    /**
+                     * @description Quota policy in the form `<limit>;w=<window-seconds>`.
+                     * @example 60;w=60
+                     */
+                    "RateLimit-Policy"?: string;
+                    /** @description Requests remaining in the current window for this quota. */
+                    "RateLimit-Remaining"?: number;
+                    /** @description Seconds until the current window resets. */
+                    "RateLimit-Reset"?: number;
+                    /**
+                     * @description Seconds to wait before retrying.
+                     * @example 60
+                     */
+                    "Retry-After"?: number;
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+        };
+    };
+    getPostsByPostIdShares: {
+        parameters: {
+            query: {
+                /**
+                 * @description Number of items to return (1–100, default 20)
+                 * @example 20
+                 */
+                take?: number;
+                /**
+                 * @description Opaque cursor from a previous response for stable paging
+                 * @example c3d4e5f6-a7b8-4901-cdef-345678901234
+                 */
+                offsetEntityId?: string;
+                /**
+                 * @description Sort order
+                 * @example Desc
+                 */
+                order?: "Asc" | "Desc";
+                /**
+                 * @description Client-generated correlation ID (UUID). Required for request tracing and idempotency.
+                 * @example 2b6361e3-079c-42a1-b6d5-4b9c16601ae1
+                 */
+                client_request_id: string;
+            };
+            header: {
+                /** @description A unique request identifier. */
+                "x-request-id": string;
+            };
+            path: {
+                /**
+                 * @description ID of the post to list shares of (UUID)
+                 * @example d9020c00-c364-11ee-8080-80005148990b
+                 */
+                postId: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description Paginated list of shares */
+            200: {
+                headers: {
+                    /**
+                     * @description Maximum number of requests allowed per window. This is the default shared pool used by every endpoint without a dedicated limit, so it is NOT per-endpoint — requests across those endpoints all draw from this one budget.
+                     * @example 60
+                     */
+                    "RateLimit-Limit"?: number;
+                    /**
+                     * @description Quota policy in the form `<limit>;w=<window-seconds>`.
+                     * @example 60;w=60
+                     */
+                    "RateLimit-Policy"?: string;
+                    /** @description Requests remaining in the current window for this quota. */
+                    "RateLimit-Remaining"?: number;
+                    /** @description Seconds until the current window resets. */
+                    "RateLimit-Reset"?: number;
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["SharesResponse"];
+                };
+            };
+            /** @description Post not found */
+            404: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+            /** @description Too Many Requests — the shared rate limit (60 requests / 60s) was exceeded. */
+            429: {
+                headers: {
+                    /**
+                     * @description Maximum number of requests allowed per window. This is the default shared pool used by every endpoint without a dedicated limit, so it is NOT per-endpoint — requests across those endpoints all draw from this one budget.
+                     * @example 60
+                     */
+                    "RateLimit-Limit"?: number;
+                    /**
+                     * @description Quota policy in the form `<limit>;w=<window-seconds>`.
+                     * @example 60;w=60
+                     */
+                    "RateLimit-Policy"?: string;
+                    /** @description Requests remaining in the current window for this quota. */
+                    "RateLimit-Remaining"?: number;
+                    /** @description Seconds until the current window resets. */
+                    "RateLimit-Reset"?: number;
+                    /**
+                     * @description Seconds to wait before retrying.
+                     * @example 60
+                     */
+                    "Retry-After"?: number;
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+        };
+    };
     getPriceAlerts: {
         parameters: {
             query?: {
@@ -16986,122 +21696,40 @@ export interface operations {
             };
         };
     };
-    getApplications: {
+    postReactionsByPostIdComment: {
         parameters: {
             query?: never;
             header: {
                 /** @description A unique request identifier. */
                 "x-request-id": string;
             };
-            path?: never;
+            path: {
+                /**
+                 * @description ID of the post to comment on
+                 * @example 12345
+                 */
+                postId: string;
+            };
             cookie?: never;
         };
-        requestBody?: never;
-        responses: {
-            /** @description Successfully retrieved the list of administered applications. May be empty if the caller administers no applications. */
-            200: {
-                headers: {
-                    /**
-                     * @description Maximum number of requests allowed per window. This is the default shared pool used by every endpoint without a dedicated limit, so it is NOT per-endpoint — requests across those endpoints all draw from this one budget.
-                     * @example 60
-                     */
-                    "RateLimit-Limit"?: number;
-                    /**
-                     * @description Quota policy in the form `<limit>;w=<window-seconds>`.
-                     * @example 60;w=60
-                     */
-                    "RateLimit-Policy"?: string;
-                    /** @description Requests remaining in the current window for this quota. */
-                    "RateLimit-Remaining"?: number;
-                    /** @description Seconds until the current window resets. */
-                    "RateLimit-Reset"?: number;
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["GetApplicationsResponse"];
-                };
-            };
-            /** @description Missing or invalid STS access token. */
-            401: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content?: never;
-            };
-            /** @description Too Many Requests — the shared rate limit (60 requests / 60s) was exceeded. */
-            429: {
-                headers: {
-                    /**
-                     * @description Maximum number of requests allowed per window. This is the default shared pool used by every endpoint without a dedicated limit, so it is NOT per-endpoint — requests across those endpoints all draw from this one budget.
-                     * @example 60
-                     */
-                    "RateLimit-Limit"?: number;
-                    /**
-                     * @description Quota policy in the form `<limit>;w=<window-seconds>`.
-                     * @example 60;w=60
-                     */
-                    "RateLimit-Policy"?: string;
-                    /** @description Requests remaining in the current window for this quota. */
-                    "RateLimit-Remaining"?: number;
-                    /** @description Seconds until the current window resets. */
-                    "RateLimit-Reset"?: number;
-                    /**
-                     * @description Seconds to wait before retrying.
-                     * @example 60
-                     */
-                    "Retry-After"?: number;
-                    [name: string]: unknown;
-                };
-                content?: never;
-            };
-        };
-    };
-    createApplications: {
-        parameters: {
-            query?: never;
-            header: {
-                /** @description A unique request identifier. */
-                "x-request-id": string;
-            };
-            path?: never;
-            cookie?: never;
-        };
+        /** @description Comment creation details */
         requestBody: {
             content: {
-                /**
-                 * @example {
-                 *       "applicationIconUrl": "https://cdn.etoro.com/icons/my-app.png",
-                 *       "applicationName": "My Trading App",
-                 *       "redirectUris": [
-                 *         "https://myapp.com/oauth/callback"
-                 *       ],
-                 *       "scopes": [
-                 *         {
-                 *           "isMandatory": true,
-                 *           "scopeId": 224
-                 *         },
-                 *         {
-                 *           "isMandatory": false,
-                 *           "scopeId": 226
-                 *         }
-                 *       ]
-                 *     }
-                 */
-                "application/json": components["schemas"]["CreateApplicationBody"];
+                "application/json": components["schemas"]["CommentCreateRequest"];
             };
         };
         responses: {
-            /** @description Application created successfully. The `clientSecret` is included once and only once. */
+            /** @description Comment created successfully */
             201: {
                 headers: {
                     /**
-                     * @description Maximum number of requests allowed per window. This is the default shared pool used by every endpoint without a dedicated limit, so it is NOT per-endpoint — requests across those endpoints all draw from this one budget.
-                     * @example 60
+                     * @description Maximum number of requests allowed per window. This limit is dedicated to this endpoint — it is not shared with (pooled across) any other endpoint.
+                     * @example 20
                      */
                     "RateLimit-Limit"?: number;
                     /**
                      * @description Quota policy in the form `<limit>;w=<window-seconds>`.
-                     * @example 60;w=60
+                     * @example 20;w=60
                      */
                     "RateLimit-Policy"?: string;
                     /** @description Requests remaining in the current window for this quota. */
@@ -17111,445 +21739,20 @@ export interface operations {
                     [name: string]: unknown;
                 };
                 content: {
-                    "application/json": components["schemas"]["CreateApplicationResponse"];
+                    "application/json": components["schemas"]["Comment"];
                 };
             };
-            /** @description Validation error - missing required field, malformed URL, duplicate redirect URI, duplicate scope ids, or a scope id that `GET /api/v1/sso/scopes` does not list (unknown, or reserved for partner applications). */
-            400: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["StsMetadataFrontApi_ErrorResponse"];
-                };
-            };
-            /** @description Missing or invalid STS access token. */
-            401: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content?: never;
-            };
-            /** @description The caller's SSO application allowance is zero - they may not create applications at all. Retrying cannot succeed. */
-            403: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["StsMetadataFrontApi_ErrorResponse"];
-                };
-            };
-            /** @description The generated application identifiers collided with an existing application. Retry the request. */
-            409: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["StsMetadataFrontApi_ErrorResponse"];
-                };
-            };
-            /** @description The caller is at their SSO application limit, or the service is temporarily unavailable. Carries `Retry-After` when a retry hint is available. */
+            /** @description Too Many Requests — the rate limit (20 requests / 60s) was exceeded. */
             429: {
                 headers: {
                     /**
-                     * @description Maximum number of requests allowed per window. This is the default shared pool used by every endpoint without a dedicated limit, so it is NOT per-endpoint — requests across those endpoints all draw from this one budget.
-                     * @example 60
+                     * @description Maximum number of requests allowed per window. This limit is dedicated to this endpoint — it is not shared with (pooled across) any other endpoint.
+                     * @example 20
                      */
                     "RateLimit-Limit"?: number;
                     /**
                      * @description Quota policy in the form `<limit>;w=<window-seconds>`.
-                     * @example 60;w=60
-                     */
-                    "RateLimit-Policy"?: string;
-                    /** @description Requests remaining in the current window for this quota. */
-                    "RateLimit-Remaining"?: number;
-                    /** @description Seconds until the current window resets. */
-                    "RateLimit-Reset"?: number;
-                    /**
-                     * @description Seconds to wait before retrying.
-                     * @example 60
-                     */
-                    "Retry-After"?: number;
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["StsMetadataFrontApi_ErrorResponse"];
-                };
-            };
-            /** @description The request could not be completed. Try again. */
-            500: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content?: never;
-            };
-        };
-    };
-    updateApplicationsByClientId: {
-        parameters: {
-            query?: never;
-            header: {
-                /** @description A unique request identifier. */
-                "x-request-id": string;
-            };
-            path: {
-                /** @description The OAuth `clientId` of the application to update. */
-                clientId: string;
-            };
-            cookie?: never;
-        };
-        requestBody: {
-            content: {
-                /**
-                 * @example {
-                 *       "applicationName": "My Renamed Trading App",
-                 *       "redirectUris": [
-                 *         "https://myapp.com/oauth/callback",
-                 *         "https://myapp.com/oauth/callback-staging"
-                 *       ]
-                 *     }
-                 */
-                "application/json": components["schemas"]["UpdateApplicationBody"];
-            };
-        };
-        responses: {
-            /** @description Application updated successfully. */
-            200: {
-                headers: {
-                    /**
-                     * @description Maximum number of requests allowed per window. This is the default shared pool used by every endpoint without a dedicated limit, so it is NOT per-endpoint — requests across those endpoints all draw from this one budget.
-                     * @example 60
-                     */
-                    "RateLimit-Limit"?: number;
-                    /**
-                     * @description Quota policy in the form `<limit>;w=<window-seconds>`.
-                     * @example 60;w=60
-                     */
-                    "RateLimit-Policy"?: string;
-                    /** @description Requests remaining in the current window for this quota. */
-                    "RateLimit-Remaining"?: number;
-                    /** @description Seconds until the current window resets. */
-                    "RateLimit-Reset"?: number;
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["UpdateApplicationResponse"];
-                };
-            };
-            /** @description Validation error - the same rules as create: malformed URL, duplicate redirect URI, duplicate scope ids, or a scope id that `GET /api/v1/sso/scopes` does not list (unknown, or reserved for partner applications). */
-            400: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["StsMetadataFrontApi_ErrorResponse"];
-                };
-            };
-            /** @description Missing or invalid STS access token. */
-            401: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content?: never;
-            };
-            /** @description Application not found, or the caller is not an admin of the application. */
-            404: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content?: never;
-            };
-            /** @description The caller is at their SSO application limit, or the service is temporarily unavailable. Carries `Retry-After` when a retry hint is available. */
-            429: {
-                headers: {
-                    /**
-                     * @description Maximum number of requests allowed per window. This is the default shared pool used by every endpoint without a dedicated limit, so it is NOT per-endpoint — requests across those endpoints all draw from this one budget.
-                     * @example 60
-                     */
-                    "RateLimit-Limit"?: number;
-                    /**
-                     * @description Quota policy in the form `<limit>;w=<window-seconds>`.
-                     * @example 60;w=60
-                     */
-                    "RateLimit-Policy"?: string;
-                    /** @description Requests remaining in the current window for this quota. */
-                    "RateLimit-Remaining"?: number;
-                    /** @description Seconds until the current window resets. */
-                    "RateLimit-Reset"?: number;
-                    /**
-                     * @description Seconds to wait before retrying.
-                     * @example 60
-                     */
-                    "Retry-After"?: number;
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["StsMetadataFrontApi_ErrorResponse"];
-                };
-            };
-            /** @description The request could not be completed. Try again. */
-            500: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content?: never;
-            };
-        };
-    };
-    deleteApplicationsByClientId: {
-        parameters: {
-            query?: never;
-            header: {
-                /** @description A unique request identifier. */
-                "x-request-id": string;
-            };
-            path: {
-                /** @description The OAuth `clientId` of the application to delete. */
-                clientId: string;
-            };
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            /** @description Application deleted successfully. No content is returned. */
-            204: {
-                headers: {
-                    /**
-                     * @description Maximum number of requests allowed per window. This is the default shared pool used by every endpoint without a dedicated limit, so it is NOT per-endpoint — requests across those endpoints all draw from this one budget.
-                     * @example 60
-                     */
-                    "RateLimit-Limit"?: number;
-                    /**
-                     * @description Quota policy in the form `<limit>;w=<window-seconds>`.
-                     * @example 60;w=60
-                     */
-                    "RateLimit-Policy"?: string;
-                    /** @description Requests remaining in the current window for this quota. */
-                    "RateLimit-Remaining"?: number;
-                    /** @description Seconds until the current window resets. */
-                    "RateLimit-Reset"?: number;
-                    [name: string]: unknown;
-                };
-                content?: never;
-            };
-            /** @description Missing or invalid STS access token. */
-            401: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content?: never;
-            };
-            /** @description Application not found, or the caller is not an admin of the application. */
-            404: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content?: never;
-            };
-            /** @description The caller is at their SSO application limit, or the service is temporarily unavailable. Carries `Retry-After` when a retry hint is available. */
-            429: {
-                headers: {
-                    /**
-                     * @description Maximum number of requests allowed per window. This is the default shared pool used by every endpoint without a dedicated limit, so it is NOT per-endpoint — requests across those endpoints all draw from this one budget.
-                     * @example 60
-                     */
-                    "RateLimit-Limit"?: number;
-                    /**
-                     * @description Quota policy in the form `<limit>;w=<window-seconds>`.
-                     * @example 60;w=60
-                     */
-                    "RateLimit-Policy"?: string;
-                    /** @description Requests remaining in the current window for this quota. */
-                    "RateLimit-Remaining"?: number;
-                    /** @description Seconds until the current window resets. */
-                    "RateLimit-Reset"?: number;
-                    /**
-                     * @description Seconds to wait before retrying.
-                     * @example 60
-                     */
-                    "Retry-After"?: number;
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["StsMetadataFrontApi_ErrorResponse"];
-                };
-            };
-            /** @description The request could not be completed. Try again. */
-            500: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content?: never;
-            };
-        };
-    };
-    rotateApplicationsClientSecretByClientId: {
-        parameters: {
-            query?: never;
-            header: {
-                /** @description A unique request identifier. */
-                "x-request-id": string;
-            };
-            path: {
-                /** @description The OAuth `clientId` of the application whose secret should be replaced. */
-                clientId: string;
-            };
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            /** @description Secret replaced. The new `clientSecret` is included once and only once. */
-            200: {
-                headers: {
-                    /**
-                     * @description Maximum number of requests allowed per window. This is the default shared pool used by every endpoint without a dedicated limit, so it is NOT per-endpoint — requests across those endpoints all draw from this one budget.
-                     * @example 60
-                     */
-                    "RateLimit-Limit"?: number;
-                    /**
-                     * @description Quota policy in the form `<limit>;w=<window-seconds>`.
-                     * @example 60;w=60
-                     */
-                    "RateLimit-Policy"?: string;
-                    /** @description Requests remaining in the current window for this quota. */
-                    "RateLimit-Remaining"?: number;
-                    /** @description Seconds until the current window resets. */
-                    "RateLimit-Reset"?: number;
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["RotateClientSecretResponse"];
-                };
-            };
-            /** @description `clientId` is not a valid GUID. */
-            400: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content?: never;
-            };
-            /** @description Missing or invalid STS access token. */
-            401: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content?: never;
-            };
-            /** @description Application not found, or the caller is not an admin of the application. */
-            404: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content?: never;
-            };
-            /** @description Temporarily unavailable. Carries `Retry-After` when a retry hint is available. */
-            429: {
-                headers: {
-                    /**
-                     * @description Maximum number of requests allowed per window. This is the default shared pool used by every endpoint without a dedicated limit, so it is NOT per-endpoint — requests across those endpoints all draw from this one budget.
-                     * @example 60
-                     */
-                    "RateLimit-Limit"?: number;
-                    /**
-                     * @description Quota policy in the form `<limit>;w=<window-seconds>`.
-                     * @example 60;w=60
-                     */
-                    "RateLimit-Policy"?: string;
-                    /** @description Requests remaining in the current window for this quota. */
-                    "RateLimit-Remaining"?: number;
-                    /** @description Seconds until the current window resets. */
-                    "RateLimit-Reset"?: number;
-                    /**
-                     * @description Seconds to wait before retrying.
-                     * @example 60
-                     */
-                    "Retry-After"?: number;
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["StsMetadataFrontApi_ErrorResponse"];
-                };
-            };
-            /** @description The request could not be completed. Try again. */
-            500: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content?: never;
-            };
-        };
-    };
-    getScopes: {
-        parameters: {
-            query?: never;
-            header: {
-                /** @description A unique request identifier. */
-                "x-request-id": string;
-            };
-            path?: never;
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            /** @description Successfully retrieved the list of supported scopes. */
-            200: {
-                headers: {
-                    /**
-                     * @description Maximum number of requests allowed per window. This is the default shared pool used by every endpoint without a dedicated limit, so it is NOT per-endpoint — requests across those endpoints all draw from this one budget.
-                     * @example 60
-                     */
-                    "RateLimit-Limit"?: number;
-                    /**
-                     * @description Quota policy in the form `<limit>;w=<window-seconds>`.
-                     * @example 60;w=60
-                     */
-                    "RateLimit-Policy"?: string;
-                    /** @description Requests remaining in the current window for this quota. */
-                    "RateLimit-Remaining"?: number;
-                    /** @description Seconds until the current window resets. */
-                    "RateLimit-Reset"?: number;
-                    [name: string]: unknown;
-                };
-                content: {
-                    /**
-                     * @example {
-                     *       "scopes": [
-                     *         {
-                     *           "scopeId": 224,
-                     *           "scopeName": "etoro-public:sso-applications:read"
-                     *         },
-                     *         {
-                     *           "scopeId": 225,
-                     *           "scopeName": "etoro-public:sso-applications:write"
-                     *         },
-                     *         {
-                     *           "scopeId": 226,
-                     *           "scopeName": "etoro-public:sso-scopes:read"
-                     *         }
-                     *       ]
-                     *     }
-                     */
-                    "application/json": components["schemas"]["GetScopesResponse"];
-                };
-            };
-            /** @description Missing or invalid STS access token. */
-            401: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content?: never;
-            };
-            /** @description Too Many Requests — the shared rate limit (60 requests / 60s) was exceeded. */
-            429: {
-                headers: {
-                    /**
-                     * @description Maximum number of requests allowed per window. This is the default shared pool used by every endpoint without a dedicated limit, so it is NOT per-endpoint — requests across those endpoints all draw from this one budget.
-                     * @example 60
-                     */
-                    "RateLimit-Limit"?: number;
-                    /**
-                     * @description Quota policy in the form `<limit>;w=<window-seconds>`.
-                     * @example 60;w=60
+                     * @example 20;w=60
                      */
                     "RateLimit-Policy"?: string;
                     /** @description Requests remaining in the current window for this quota. */
@@ -17612,7 +21815,7 @@ export interface operations {
                     [name: string]: unknown;
                 };
                 content: {
-                    "application/json": components["schemas"]["EtoroTradingSubAccountsOperationsApi_ErrorResponse"];
+                    "application/json": components["schemas"]["ErrorResponse"];
                 };
             };
             /** @description Unauthorized */
@@ -17627,7 +21830,7 @@ export interface operations {
                      *       "errorMessage": "Unauthorized"
                      *     }
                      */
-                    "application/json": components["schemas"]["EtoroTradingSubAccountsOperationsApi_ErrorResponse"];
+                    "application/json": components["schemas"]["ErrorResponse"];
                 };
             };
             /** @description Forbidden — the sub-account's gcid does not match the caller's token gcid */
@@ -17642,7 +21845,7 @@ export interface operations {
                      *       "errorMessage": "Forbidden"
                      *     }
                      */
-                    "application/json": components["schemas"]["EtoroTradingSubAccountsOperationsApi_ErrorResponse"];
+                    "application/json": components["schemas"]["ErrorResponse"];
                 };
             };
             /** @description Too Many Requests — the money-transfer dependency is throttling requests */
@@ -17676,7 +21879,7 @@ export interface operations {
                      *       "errorMessage": "Money transfer is throttled"
                      *     }
                      */
-                    "application/json": components["schemas"]["EtoroTradingSubAccountsOperationsApi_ErrorResponse"];
+                    "application/json": components["schemas"]["ErrorResponse"];
                 };
             };
             /** @description Internal Server Error — the transfer could not be completed */
@@ -17691,7 +21894,7 @@ export interface operations {
                      *       "errorMessage": "Money transfer could not be completed"
                      *     }
                      */
-                    "application/json": components["schemas"]["EtoroTradingSubAccountsOperationsApi_ErrorResponse"];
+                    "application/json": components["schemas"]["ErrorResponse"];
                 };
             };
         };
@@ -17743,7 +21946,7 @@ export interface operations {
                      *       "errorMessage": "Unauthorized"
                      *     }
                      */
-                    "application/json": components["schemas"]["EtoroTradingSubAccountsOperationsApi_ErrorResponse"];
+                    "application/json": components["schemas"]["ErrorResponse"];
                 };
             };
             /** @description Too Many Requests — a downstream dependency is throttling requests */
@@ -17777,7 +21980,7 @@ export interface operations {
                      *       "errorMessage": "Too many requests"
                      *     }
                      */
-                    "application/json": components["schemas"]["EtoroTradingSubAccountsOperationsApi_ErrorResponse"];
+                    "application/json": components["schemas"]["ErrorResponse"];
                 };
             };
             /** @description Internal Server Error */
@@ -17792,7 +21995,7 @@ export interface operations {
                      *       "errorMessage": "Global Error"
                      *     }
                      */
-                    "application/json": components["schemas"]["EtoroTradingSubAccountsOperationsApi_ErrorResponse"];
+                    "application/json": components["schemas"]["ErrorResponse"];
                 };
             };
         };
@@ -17844,7 +22047,7 @@ export interface operations {
                     [name: string]: unknown;
                 };
                 content: {
-                    "application/json": components["schemas"]["EtoroTradingSubAccountsOperationsApi_ErrorResponse"];
+                    "application/json": components["schemas"]["ErrorResponse"];
                 };
             };
             /** @description Unauthorized */
@@ -17859,7 +22062,7 @@ export interface operations {
                      *       "errorMessage": "Unauthorized"
                      *     }
                      */
-                    "application/json": components["schemas"]["EtoroTradingSubAccountsOperationsApi_ErrorResponse"];
+                    "application/json": components["schemas"]["ErrorResponse"];
                 };
             };
             /** @description Forbidden — a requested scope name is not allowed, or the sub-account is not owned by the caller */
@@ -17868,7 +22071,7 @@ export interface operations {
                     [name: string]: unknown;
                 };
                 content: {
-                    "application/json": components["schemas"]["EtoroTradingSubAccountsOperationsApi_ErrorResponse"];
+                    "application/json": components["schemas"]["ErrorResponse"];
                 };
             };
             /** @description Conflict — a user token with the requested name already exists for this sub-account */
@@ -17883,7 +22086,7 @@ export interface operations {
                      *       "errorMessage": "UserKeyName already exists"
                      *     }
                      */
-                    "application/json": components["schemas"]["EtoroTradingSubAccountsOperationsApi_ErrorResponse"];
+                    "application/json": components["schemas"]["ErrorResponse"];
                 };
             };
             /** @description Too Many Requests — the per-user token cap was exceeded, or a downstream dependency is throttling requests */
@@ -17911,7 +22114,7 @@ export interface operations {
                     [name: string]: unknown;
                 };
                 content: {
-                    "application/json": components["schemas"]["EtoroTradingSubAccountsOperationsApi_ErrorResponse"];
+                    "application/json": components["schemas"]["ErrorResponse"];
                 };
             };
             /** @description Internal Server Error */
@@ -17926,7 +22129,7 @@ export interface operations {
                      *       "errorMessage": "Global Error"
                      *     }
                      */
-                    "application/json": components["schemas"]["EtoroTradingSubAccountsOperationsApi_ErrorResponse"];
+                    "application/json": components["schemas"]["ErrorResponse"];
                 };
             };
         };
@@ -17978,7 +22181,7 @@ export interface operations {
                      *       "errorMessage": "Unauthorized"
                      *     }
                      */
-                    "application/json": components["schemas"]["EtoroTradingSubAccountsOperationsApi_ErrorResponse"];
+                    "application/json": components["schemas"]["ErrorResponse"];
                 };
             };
             /** @description Too Many Requests — the shared rate limit (60 requests / 60s) was exceeded. */
@@ -18019,7 +22222,7 @@ export interface operations {
                      *       "errorMessage": "Global Error"
                      *     }
                      */
-                    "application/json": components["schemas"]["EtoroTradingSubAccountsOperationsApi_ErrorResponse"];
+                    "application/json": components["schemas"]["ErrorResponse"];
                 };
             };
         };
@@ -18074,7 +22277,7 @@ export interface operations {
                      *       "errorMessage": "Invalid Sub Account Id"
                      *     }
                      */
-                    "application/json": components["schemas"]["EtoroTradingSubAccountsOperationsApi_ErrorResponse"];
+                    "application/json": components["schemas"]["ErrorResponse"];
                 };
             };
             /** @description Unauthorized */
@@ -18089,7 +22292,7 @@ export interface operations {
                      *       "errorMessage": "Unauthorized"
                      *     }
                      */
-                    "application/json": components["schemas"]["EtoroTradingSubAccountsOperationsApi_ErrorResponse"];
+                    "application/json": components["schemas"]["ErrorResponse"];
                 };
             };
             /** @description Forbidden — the sub-account's gcid does not match the caller's token gcid */
@@ -18104,7 +22307,7 @@ export interface operations {
                      *       "errorMessage": "Forbidden"
                      *     }
                      */
-                    "application/json": components["schemas"]["EtoroTradingSubAccountsOperationsApi_ErrorResponse"];
+                    "application/json": components["schemas"]["ErrorResponse"];
                 };
             };
             /** @description Too Many Requests — a downstream dependency is throttling requests */
@@ -18138,7 +22341,7 @@ export interface operations {
                      *       "errorMessage": "Too many requests"
                      *     }
                      */
-                    "application/json": components["schemas"]["EtoroTradingSubAccountsOperationsApi_ErrorResponse"];
+                    "application/json": components["schemas"]["ErrorResponse"];
                 };
             };
             /** @description Internal Server Error */
@@ -18153,7 +22356,7 @@ export interface operations {
                      *       "errorMessage": "Global Error"
                      *     }
                      */
-                    "application/json": components["schemas"]["EtoroTradingSubAccountsOperationsApi_ErrorResponse"];
+                    "application/json": components["schemas"]["ErrorResponse"];
                 };
             };
         };
@@ -18206,7 +22409,7 @@ export interface operations {
                     [name: string]: unknown;
                 };
                 content: {
-                    "application/json": components["schemas"]["EtoroTradingSubAccountsOperationsApi_ErrorResponse"];
+                    "application/json": components["schemas"]["ErrorResponse"];
                 };
             };
             /** @description Unauthorized */
@@ -18221,7 +22424,7 @@ export interface operations {
                      *       "errorMessage": "Unauthorized"
                      *     }
                      */
-                    "application/json": components["schemas"]["EtoroTradingSubAccountsOperationsApi_ErrorResponse"];
+                    "application/json": components["schemas"]["ErrorResponse"];
                 };
             };
             /** @description Forbidden — a requested scope name is not allowed, or the sub-account is not owned by the caller */
@@ -18230,7 +22433,7 @@ export interface operations {
                     [name: string]: unknown;
                 };
                 content: {
-                    "application/json": components["schemas"]["EtoroTradingSubAccountsOperationsApi_ErrorResponse"];
+                    "application/json": components["schemas"]["ErrorResponse"];
                 };
             };
             /** @description The user token does not exist for the sub-account */
@@ -18245,7 +22448,7 @@ export interface operations {
                      *       "errorMessage": "User token not found"
                      *     }
                      */
-                    "application/json": components["schemas"]["EtoroTradingSubAccountsOperationsApi_ErrorResponse"];
+                    "application/json": components["schemas"]["ErrorResponse"];
                 };
             };
             /** @description Too Many Requests — a downstream dependency is throttling requests */
@@ -18279,7 +22482,7 @@ export interface operations {
                      *       "errorMessage": "Too many requests"
                      *     }
                      */
-                    "application/json": components["schemas"]["EtoroTradingSubAccountsOperationsApi_ErrorResponse"];
+                    "application/json": components["schemas"]["ErrorResponse"];
                 };
             };
             /** @description Internal Server Error */
@@ -18294,7 +22497,7 @@ export interface operations {
                      *       "errorMessage": "Global Error"
                      *     }
                      */
-                    "application/json": components["schemas"]["EtoroTradingSubAccountsOperationsApi_ErrorResponse"];
+                    "application/json": components["schemas"]["ErrorResponse"];
                 };
             };
         };
@@ -24504,7 +28707,7 @@ export interface operations {
                     [name: string]: unknown;
                 };
                 content: {
-                    "application/json": components["schemas"]["AgentPortfolioApi_ErrorResponse"];
+                    "application/json": components["schemas"]["ErrorResponse"];
                 };
             };
             /** @description Unauthorized */
@@ -24519,7 +28722,7 @@ export interface operations {
                      *       "errorMessage": "Unauthorized"
                      *     }
                      */
-                    "application/json": components["schemas"]["AgentPortfolioApi_ErrorResponse"];
+                    "application/json": components["schemas"]["ErrorResponse"];
                 };
             };
             /** @description Too Many Requests */
@@ -24553,7 +28756,7 @@ export interface operations {
                      *       "errorMessage": "Too many requests"
                      *     }
                      */
-                    "application/json": components["schemas"]["AgentPortfolioApi_ErrorResponse"];
+                    "application/json": components["schemas"]["ErrorResponse"];
                 };
             };
             /** @description Internal Server Error */
@@ -24568,7 +28771,7 @@ export interface operations {
                      *       "errorMessage": "Global Error"
                      *     }
                      */
-                    "application/json": components["schemas"]["AgentPortfolioApi_ErrorResponse"];
+                    "application/json": components["schemas"]["ErrorResponse"];
                 };
             };
         };
@@ -24620,7 +28823,7 @@ export interface operations {
                      *       "errorMessage": "Unauthorized"
                      *     }
                      */
-                    "application/json": components["schemas"]["AgentPortfolioApi_ErrorResponse"];
+                    "application/json": components["schemas"]["ErrorResponse"];
                 };
             };
             /** @description Too Many Requests */
@@ -24654,7 +28857,7 @@ export interface operations {
                      *       "errorMessage": "Too many requests"
                      *     }
                      */
-                    "application/json": components["schemas"]["AgentPortfolioApi_ErrorResponse"];
+                    "application/json": components["schemas"]["ErrorResponse"];
                 };
             };
             /** @description Internal Server Error */
@@ -24669,7 +28872,7 @@ export interface operations {
                      *       "errorMessage": "Global Error"
                      *     }
                      */
-                    "application/json": components["schemas"]["AgentPortfolioApi_ErrorResponse"];
+                    "application/json": components["schemas"]["ErrorResponse"];
                 };
             };
         };
@@ -24722,7 +28925,7 @@ export interface operations {
                     [name: string]: unknown;
                 };
                 content: {
-                    "application/json": components["schemas"]["AgentPortfolioApi_ErrorResponse"];
+                    "application/json": components["schemas"]["ErrorResponse"];
                 };
             };
             /** @description Unauthorized */
@@ -24737,7 +28940,7 @@ export interface operations {
                      *       "errorMessage": "Unauthorized"
                      *     }
                      */
-                    "application/json": components["schemas"]["AgentPortfolioApi_ErrorResponse"];
+                    "application/json": components["schemas"]["ErrorResponse"];
                 };
             };
             /** @description Forbidden — a requested scope name is not allowed */
@@ -24752,7 +28955,7 @@ export interface operations {
                      *       "errorMessage": "Scope name not allowed"
                      *     }
                      */
-                    "application/json": components["schemas"]["AgentPortfolioApi_ErrorResponse"];
+                    "application/json": components["schemas"]["ErrorResponse"];
                 };
             };
             /** @description Agent-portfolio not found */
@@ -24767,7 +28970,7 @@ export interface operations {
                      *       "errorMessage": "Agent-portfolio not found"
                      *     }
                      */
-                    "application/json": components["schemas"]["AgentPortfolioApi_ErrorResponse"];
+                    "application/json": components["schemas"]["ErrorResponse"];
                 };
             };
             /** @description Conflict — a user token with the requested name already exists for this agent-portfolio */
@@ -24782,7 +28985,7 @@ export interface operations {
                      *       "errorMessage": "UserKeyName already exists"
                      *     }
                      */
-                    "application/json": components["schemas"]["AgentPortfolioApi_ErrorResponse"];
+                    "application/json": components["schemas"]["ErrorResponse"];
                 };
             };
             /** @description Too Many Requests */
@@ -24816,7 +29019,7 @@ export interface operations {
                      *       "errorMessage": "Maximum number of user tokens exceeded"
                      *     }
                      */
-                    "application/json": components["schemas"]["AgentPortfolioApi_ErrorResponse"];
+                    "application/json": components["schemas"]["ErrorResponse"];
                 };
             };
             /** @description Internal Server Error */
@@ -24831,7 +29034,7 @@ export interface operations {
                      *       "errorMessage": "Global Error"
                      *     }
                      */
-                    "application/json": components["schemas"]["AgentPortfolioApi_ErrorResponse"];
+                    "application/json": components["schemas"]["ErrorResponse"];
                 };
             };
         };
@@ -24884,7 +29087,7 @@ export interface operations {
                     [name: string]: unknown;
                 };
                 content: {
-                    "application/json": components["schemas"]["AgentPortfolioApi_ErrorResponse"];
+                    "application/json": components["schemas"]["ErrorResponse"];
                 };
             };
             /** @description Unauthorized */
@@ -24899,7 +29102,7 @@ export interface operations {
                      *       "errorMessage": "Unauthorized"
                      *     }
                      */
-                    "application/json": components["schemas"]["AgentPortfolioApi_ErrorResponse"];
+                    "application/json": components["schemas"]["ErrorResponse"];
                 };
             };
             /** @description Forbidden — a requested scope name is not allowed */
@@ -24914,7 +29117,7 @@ export interface operations {
                      *       "errorMessage": "Scope name not allowed"
                      *     }
                      */
-                    "application/json": components["schemas"]["AgentPortfolioApi_ErrorResponse"];
+                    "application/json": components["schemas"]["ErrorResponse"];
                 };
             };
             /** @description Agent-portfolio or user token not found */
@@ -24923,7 +29126,7 @@ export interface operations {
                     [name: string]: unknown;
                 };
                 content: {
-                    "application/json": components["schemas"]["AgentPortfolioApi_ErrorResponse"];
+                    "application/json": components["schemas"]["ErrorResponse"];
                 };
             };
             /** @description Too Many Requests */
@@ -24957,7 +29160,7 @@ export interface operations {
                      *       "errorMessage": "Too many requests"
                      *     }
                      */
-                    "application/json": components["schemas"]["AgentPortfolioApi_ErrorResponse"];
+                    "application/json": components["schemas"]["ErrorResponse"];
                 };
             };
             /** @description Internal Server Error */
@@ -24972,7 +29175,7 @@ export interface operations {
                      *       "errorMessage": "Global Error"
                      *     }
                      */
-                    "application/json": components["schemas"]["AgentPortfolioApi_ErrorResponse"];
+                    "application/json": components["schemas"]["ErrorResponse"];
                 };
             };
         };

@@ -1,16 +1,16 @@
 {
   "schemaVersion": 1,
-  "retrievedAt": "2026-12-25T13:10:02.679Z",
+  "retrievedAt": "2027-01-01T13:10:14.133Z",
   "sources": {
     "swagger": {
       "id": "swagger",
       "file": "etoro.swagger.json",
       "url": "https://public-api.etoro.com/swagger/swagger.json",
-      "apiVersion": "v1.484.0",
+      "apiVersion": "1.484.1-44aa365",
       "openApiVersion": "3.0.1",
-      "operations": 153,
-      "rawSha256": "a1b6887bc771e457f480d84a7c8d3e46a22049c2f745eba2cf4b667b76f3ca62",
-      "canonicalSha256": "dab8a4ebde125c606fa13d6b82ed697fa9ee304eb88f8f2f4cb9160597a69372"
+      "operations": 188,
+      "rawSha256": "fbddd66ac8863c1e1c917e5d11f6c49ef198ce290cf1c9a4d41cf8301355a08c",
+      "canonicalSha256": "2708acc0242c218b8f6cd7ee6749d03164803268e89760398b2233f65204e4f9"
     },
     "core": {
       "id": "core",

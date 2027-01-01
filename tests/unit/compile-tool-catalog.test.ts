@@ -69,10 +69,11 @@ describe("catalog policy validation", () => {
       deprecatedDocument,
       policy,
     });
-    expect(catalog.warnings).toHaveLength(1);
-    expect(catalog.warnings[0]).toMatch(
+    expect(catalog.warnings).toHaveLength(2);
+    expect(catalog.warnings[0]).toMatch(/Core-only operations absent from Swagger UI:.*getScopes/u);
+    expect(catalog.warnings[1]).toMatch(
       /Swagger UI operations absent from both portal documents:.*getWatchlists/u,
     );
-    expect(catalog.operations).toHaveLength(153);
+    expect(catalog.operations).toHaveLength(188);
   });
 });

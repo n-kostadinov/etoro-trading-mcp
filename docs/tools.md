@@ -1,8 +1,8 @@
 # Tool reference
 
-This file is generated from eToro Swagger UI **v1.484.0** (canonical SHA-256 `dab8a4ebde125c606fa13d6b82ed697fa9ee304eb88f8f2f4cb9160597a69372`). Do not edit it directly; run `npm run generate`.
+This file is generated from eToro Swagger UI **1.484.1-44aa365** (canonical SHA-256 `2708acc0242c218b8f6cd7ee6749d03164803268e89760398b2233f65204e4f9`). Do not edit it directly; run `npm run generate`.
 
-The catalog contains **153 tools** in **25 toolsets**. All toolsets are disabled by default; enable toolsets or individual tools through configuration. See the README quick look for a sample configuration.
+The catalog contains **188 tools** in **24 toolsets**. All toolsets are disabled by default; enable toolsets or individual tools through configuration. See the README quick look for a sample configuration.
 
 - OAuth scopes listed in one alternative are alternatives to the key-pair authentication method; separate rows separated by OR are alternatives to each other. See [trading.md](trading.md).
 - Real-money mutations require the separate `allowRealMoney` opt-in in addition to tool selection.
@@ -20,7 +20,6 @@ The catalog contains **153 tools** in **25 toolsets**. All toolsets are disabled
 | `createAgentPortfoliosByAgentPortfolioIdUserTokens` | agent-portfolios | `POST /api/v1/agent-portfolios/{agentPortfolioId}/user-tokens` | yes | no | no | 60/60s, default shared pool | etoro-public:real:write<br>OR etoro-public:agent-portfolio:write | `createAgentPortfoliosByAgentPortfolioIdUserTokensV2` |
 | `createAgentPortfoliosByAgentPortfolioIdUserTokensV2` | agent-portfolios | `POST /api/v2/agent-portfolios/{agentPortfolioId}/user-tokens` | no | no | no | 60/60s, default shared pool | etoro-public:agent-portfolio:write | --- |
 | `createAgentPortfoliosV2` | agent-portfolios | `POST /api/v2/agent-portfolios` | no | no | no | 60/60s, default shared pool | etoro-public:agent-portfolio:write | --- |
-| `createApplications` | sso-applications | `POST /api/v1/sso/applications` | no | no | no | 60/60s, default shared pool | etoro-public:sso-applications:write | --- |
 | `createMySubAccount` | sub-accounts | `POST /api/v1/sub-accounts/me/accounts` | no | no | no | 60/60s, default shared pool | etoro-public:sub-accounts:write | --- |
 | `createSubAccountMoneyTransfer` | sub-accounts-etoro-trading | `POST /api/v1/sub-accounts/etoro-trading/money-transfers` | no | no | yes | 60/60s, default shared pool | etoro-public:money:transfer | --- |
 | `createSubAccountUserToken` | sub-accounts-etoro-trading | `POST /api/v1/sub-accounts/etoro-trading/user-tokens` | no | no | no | 60/60s, default shared pool | etoro-public:sub-accounts:write | --- |
@@ -38,7 +37,16 @@ The catalog contains **153 tools** in **25 toolsets**. All toolsets are disabled
 | `createTradingExecutionOrdersV3` | trading-real | `POST /api/v3/trading/execution/orders` | no | no | yes | 20/60s, shared pool | etoro-public:real:write<br>OR etoro-public:trade.real:write | --- |
 | `deleteAgentPortfoliosByAgentPortfolioId` | agent-portfolios | `DELETE /api/v1/agent-portfolios/{agentPortfolioId}` | no | no | no | 60/60s, default shared pool | etoro-public:real:write<br>OR etoro-public:agent-portfolio:write | --- |
 | `deleteAgentPortfoliosByAgentPortfolioIdUserTokensByUserTokenId` | agent-portfolios | `DELETE /api/v1/agent-portfolios/{agentPortfolioId}/user-tokens/{userTokenId}` | no | no | no | 60/60s, default shared pool | etoro-public:real:write<br>OR etoro-public:agent-portfolio:write | --- |
-| `deleteApplicationsByClientId` | sso-applications | `DELETE /api/v1/sso/applications/{clientId}` | no | no | no | 60/60s, default shared pool | etoro-public:sso-applications:write | --- |
+| `deletePostsByPostId` | social-feeds | `DELETE /api/v1/posts/{postId}` | no | no | no | 60/60s, default shared pool | etoro-public:feed:write | --- |
+| `deletePostsByPostIdCommentsByCommentId` | social-feeds | `DELETE /api/v1/posts/{postId}/comments/{commentId}` | no | no | no | 60/60s, default shared pool | etoro-public:feed:write | --- |
+| `deletePostsByPostIdCommentsByCommentIdLikes` | social-feeds | `DELETE /api/v1/posts/{postId}/comments/{commentId}/likes` | no | no | no | 60/60s, default shared pool | etoro-public:feed:write | --- |
+| `deletePostsByPostIdCommentsByCommentIdRepliesByReplyId` | social-feeds | `DELETE /api/v1/posts/{postId}/comments/{commentId}/replies/{replyId}` | no | no | no | 60/60s, default shared pool | etoro-public:feed:write | --- |
+| `deletePostsByPostIdCommentsByCommentIdRepliesByReplyIdLikes` | social-feeds | `DELETE /api/v1/posts/{postId}/comments/{commentId}/replies/{replyId}/likes` | no | no | no | 60/60s, default shared pool | etoro-public:feed:write | --- |
+| `deletePostsByPostIdFollows` | social-feeds | `DELETE /api/v1/posts/{postId}/follows` | no | no | no | 60/60s, default shared pool | etoro-public:feed:write | --- |
+| `deletePostsByPostIdLikes` | social-feeds | `DELETE /api/v1/posts/{postId}/likes` | no | no | no | 60/60s, default shared pool | etoro-public:feed:write | --- |
+| `deletePostsByPostIdPins` | social-feeds | `DELETE /api/v1/posts/{postId}/pins` | no | no | no | 60/60s, default shared pool | etoro-public:feed:write | --- |
+| `deletePostsByPostIdPollsByPollIdOptionsByOptionIdVotes` | social-feeds | `DELETE /api/v1/posts/{postId}/polls/{pollId}/options/{optionId}/votes` | no | no | no | 60/60s, default shared pool | etoro-public:feed:write | --- |
+| `deletePostsByPostIdSaves` | social-feeds | `DELETE /api/v1/posts/{postId}/saves` | no | no | no | 60/60s, default shared pool | etoro-public:feed:write | --- |
 | `deletePriceAlertsByAlertId` | price-alerts | `DELETE /api/v1/price-alerts/{alertId}` | no | no | no | 60/60s, default shared pool | etoro-public:price-alerts:write | --- |
 | `deleteSubAccountUserToken` | sub-accounts-etoro-trading | `DELETE /api/v1/sub-accounts/etoro-trading/user-tokens/{userTokenId}` | no | no | no | 60/60s, default shared pool | etoro-public:sub-accounts:write | --- |
 | `deleteTradingExecutionDemoLimitOrdersByOrderId` | trading-demo | `DELETE /api/v1/trading/execution/demo/limit-orders/{orderId}` | yes | no | no | 20/60s, shared pool | etoro-public:demo:write<br>OR etoro-public:trade.demo:write | --- |
@@ -57,7 +65,6 @@ The catalog contains **153 tools** in **25 toolsets**. All toolsets are disabled
 | `getAgentPortfoliosScopes` | agent-portfolios | `GET /api/v2/agent-portfolios/user-tokens/scopes` | no | yes | no | 60/60s, default shared pool | etoro-public:agent-portfolio:read<br>OR etoro-public:agent-portfolio:write | --- |
 | `getAggregatedPortfolio` | trading-real | `GET /api/v1/trading/info/aggregate-portfolio` | no | yes | no | 60/60s, shared pool | etoro-public:trade.real:read | --- |
 | `getAggregatedPortfolioDemo` | trading-demo | `GET /api/v1/trading/info/demo/aggregate-portfolio` | no | yes | no | 60/60s, shared pool | etoro-public:trade.demo:read | --- |
-| `getApplications` | sso-applications | `GET /api/v1/sso/applications` | no | yes | no | 60/60s, default shared pool | etoro-public:sso-applications:read<br>OR etoro-public:sso-applications:write | --- |
 | `getAssetsHistory` | user-stats | `GET /api/v2/portfolios/{username}/assets/history` | no | yes | no | 60/60s, default shared pool | (unscoped OAuth) | --- |
 | `getBalanceByAccount` | balances | `GET /api/v1/balances/{accountType}/{accountId}` | no | yes | no | 60/60s, default shared pool | etoro-public:money.balance:read | --- |
 | `getBalances` | balances | `GET /api/v1/balances` | no | yes | no | 60/60s, default shared pool | etoro-public:money.balance:read | --- |
@@ -71,6 +78,15 @@ The catalog contains **153 tools** in **25 toolsets**. All toolsets are disabled
 | `getCostDemo` | trading-demo | `POST /api/v2/trading/info/demo/costs` | no | yes | no | 20/60s | etoro-public:demo:read<br>OR etoro-public:demo:write<br>OR etoro-public:trade.demo:read<br>OR etoro-public:trade.demo:write | --- |
 | `getCuratedLists` | watchlists | `GET /api/v1/curated-lists` | no | yes | no | 60/60s | etoro-public:demo:read<br>OR etoro-public:real:read<br>OR etoro-public:demo:write<br>OR etoro-public:real:write<br>OR etoro-public:watchlist:read<br>OR etoro-public:watchlist:write | --- |
 | `getExposureHistory` | user-stats | `GET /api/v2/portfolios/{username}/exposure/history` | no | yes | no | 60/60s, default shared pool | (unscoped OAuth) | --- |
+| `getFeedsFollowing` | social-feeds | `GET /api/v1/feeds/following` | no | yes | no | 60/60s, shared pool | (unscoped OAuth) | --- |
+| `getFeedsForYou` | social-feeds | `GET /api/v1/feeds/for-you` | no | yes | no | 60/60s, shared pool | (unscoped OAuth) | --- |
+| `getFeedsInstrumentByMarketId` | social-feeds | `GET /api/v1/feeds/instrument/{marketId}` | yes | yes | no | 60/60s, shared pool | (unscoped OAuth) | `getFeedsMarketsByMarketId` |
+| `getFeedsMarketsByMarketId` | social-feeds | `GET /api/v1/feeds/markets/{marketId}` | no | yes | no | 60/60s, shared pool | (unscoped OAuth) | --- |
+| `getFeedsNews` | social-feeds | `GET /api/v1/feeds/news` | no | yes | no | 60/60s, shared pool | (unscoped OAuth) | --- |
+| `getFeedsSaved` | social-feeds | `GET /api/v1/feeds/saved` | no | yes | no | 60/60s, shared pool | (unscoped OAuth) | --- |
+| `getFeedsUserByUserId` | social-feeds | `GET /api/v1/feeds/user/{userId}` | yes | yes | no | 60/60s, shared pool | (unscoped OAuth) | `getFeedsUsersByUserId` |
+| `getFeedsUsersByUserId` | social-feeds | `GET /api/v1/feeds/users/{userId}` | no | yes | no | 60/60s, shared pool | (unscoped OAuth) | --- |
+| `getFeedsUsersByUserIdPinned` | social-feeds | `GET /api/v1/feeds/users/{userId}/pinned` | no | yes | no | 60/60s, shared pool | (unscoped OAuth) | --- |
 | `getGainHistory` | user-stats | `GET /api/v2/portfolios/{username}/gain/{granularity}` | no | yes | no | 60/60s, default shared pool | (unscoped OAuth) | --- |
 | `getHistoricalBalanceByAccount` | balances | `GET /api/v1/balances/{accountType}/{accountId}/history` | no | yes | no | 60/60s, default shared pool | etoro-public:money.balance:read | --- |
 | `getHistoricalBalances` | balances | `GET /api/v1/balances/history` | no | yes | no | 60/60s, default shared pool | etoro-public:money.balance:read | --- |
@@ -98,9 +114,12 @@ The catalog contains **153 tools** in **25 toolsets**. All toolsets are disabled
 | `getPortfolioRankingsByPreset` | rankings | `GET /api/v2/portfolios/rankings/presets/{type}` | no | yes | no | 60/60s, default shared pool | (unscoped OAuth) | --- |
 | `getPortfoliosRankings` | rankings | `GET /api/v2/portfolios/rankings` | no | yes | no | 60/60s, default shared pool | (unscoped OAuth) | --- |
 | `getPortfoliosRankingsSummary` | rankings | `GET /api/v2/portfolios/rankings/summary` | no | yes | no | 60/60s, default shared pool | (unscoped OAuth) | --- |
+| `getPostsByPostId` | social-feeds | `GET /api/v1/posts/{postId}` | no | yes | no | 60/60s, default shared pool | (unscoped OAuth) | --- |
+| `getPostsByPostIdComments` | social-feeds | `GET /api/v1/posts/{postId}/comments` | no | yes | no | 60/60s, default shared pool | (unscoped OAuth) | --- |
+| `getPostsByPostIdCommentsByCommentIdReplies` | social-feeds | `GET /api/v1/posts/{postId}/comments/{commentId}/replies` | no | yes | no | 60/60s, default shared pool | (unscoped OAuth) | --- |
+| `getPostsByPostIdShares` | social-feeds | `GET /api/v1/posts/{postId}/shares` | no | yes | no | 60/60s, default shared pool | (unscoped OAuth) | --- |
 | `getPriceAlerts` | price-alerts | `GET /api/v1/price-alerts` | no | yes | no | 60/60s, default shared pool | etoro-public:price-alerts:read | --- |
 | `getRates` | market-data | `GET /api/v2/market-data/rates` | no | yes | no | 120/60s, shared pool | etoro-public:real:read<br>OR etoro-public:demo:read<br>OR etoro-public:real:write<br>OR etoro-public:demo:write<br>OR etoro-public:market-data:read | --- |
-| `getScopes` | sso-scopes | `GET /api/v1/sso/scopes` | no | yes | no | 60/60s, default shared pool | etoro-public:sso-scopes:read<br>OR etoro-public:sso-scopes:write | --- |
 | `getSecurities` | market-data | `GET /api/v2/market-data/instruments` | no | yes | no | 120/60s, shared pool | etoro-public:real:read<br>OR etoro-public:demo:read<br>OR etoro-public:real:write<br>OR etoro-public:demo:write<br>OR etoro-public:market-data:read | --- |
 | `getSubAccountUserTokens` | sub-accounts-etoro-trading | `GET /api/v1/sub-accounts/etoro-trading/user-tokens` | no | yes | no | 60/60s, default shared pool | etoro-public:sub-accounts:read<br>OR etoro-public:sub-accounts:write | --- |
 | `getSubAccountUserTokenScopes` | sub-accounts-etoro-trading | `GET /api/v1/sub-accounts/etoro-trading/user-tokens/scopes` | no | yes | no | 60/60s, default shared pool | etoro-public:sub-accounts:read<br>OR etoro-public:sub-accounts:write | --- |
@@ -143,23 +162,39 @@ The catalog contains **153 tools** in **25 toolsets**. All toolsets are disabled
 | `patchPriceAlertsByAlertId` | price-alerts | `PATCH /api/v1/price-alerts/{alertId}` | no | no | no | 60/60s, default shared pool | etoro-public:price-alerts:write | --- |
 | `postAggregatedPortfolio` | trading-real | `POST /api/v1/trading/info/aggregate-portfolio` | no | yes | no | 60/60s, shared pool | etoro-public:trade.real:read | --- |
 | `postAggregatedPortfolioDemo` | trading-demo | `POST /api/v1/trading/info/demo/aggregate-portfolio` | no | yes | no | 60/60s, shared pool | etoro-public:trade.demo:read | --- |
+| `postAttachments` | social-feeds | `POST /api/v1/attachments` | no | no | no | 60/60s, default shared pool | etoro-public:feed:write | --- |
+| `postFeedsPost` | social-feeds | `POST /api/v1/feeds/post` | yes | no | no | 20/60s | etoro-public:real:write<br>OR etoro-public:demo:write<br>OR etoro-public:feed:write | `postPosts` |
 | `postMoneyTransfer` | transfer | `POST /api/v1/money/transfers` | no | no | yes | 60/60s, default shared pool | etoro-public:money.transfer:write | --- |
+| `postPosts` | social-feeds | `POST /api/v1/posts` | no | no | no | 60/60s, default shared pool | etoro-public:feed:write | --- |
+| `postPostsByPostIdComments` | social-feeds | `POST /api/v1/posts/{postId}/comments` | no | no | no | 60/60s, default shared pool | etoro-public:feed:write | --- |
+| `postPostsByPostIdCommentsByCommentIdLikes` | social-feeds | `POST /api/v1/posts/{postId}/comments/{commentId}/likes` | no | no | no | 60/60s, default shared pool | etoro-public:feed:write | --- |
+| `postPostsByPostIdCommentsByCommentIdReplies` | social-feeds | `POST /api/v1/posts/{postId}/comments/{commentId}/replies` | no | no | no | 60/60s, default shared pool | etoro-public:feed:write | --- |
+| `postPostsByPostIdCommentsByCommentIdRepliesByReplyIdLikes` | social-feeds | `POST /api/v1/posts/{postId}/comments/{commentId}/replies/{replyId}/likes` | no | no | no | 60/60s, default shared pool | etoro-public:feed:write | --- |
+| `postPostsByPostIdFollows` | social-feeds | `POST /api/v1/posts/{postId}/follows` | no | no | no | 60/60s, default shared pool | etoro-public:feed:write | --- |
+| `postPostsByPostIdLikes` | social-feeds | `POST /api/v1/posts/{postId}/likes` | no | no | no | 60/60s, default shared pool | etoro-public:feed:write | --- |
+| `postPostsByPostIdPins` | social-feeds | `POST /api/v1/posts/{postId}/pins` | no | no | no | 60/60s, default shared pool | etoro-public:feed:write | --- |
+| `postPostsByPostIdPollsByPollIdOptionsByOptionIdVotes` | social-feeds | `POST /api/v1/posts/{postId}/polls/{pollId}/options/{optionId}/votes` | no | no | no | 60/60s, default shared pool | etoro-public:feed:write | --- |
+| `postPostsByPostIdSaves` | social-feeds | `POST /api/v1/posts/{postId}/saves` | no | no | no | 60/60s, default shared pool | etoro-public:feed:write | --- |
+| `postPostsPolls` | social-feeds | `POST /api/v1/posts/polls` | no | no | no | 60/60s, default shared pool | etoro-public:feed:write | --- |
+| `postPostsShares` | social-feeds | `POST /api/v1/posts/shares` | no | no | no | 60/60s, default shared pool | etoro-public:feed:write | --- |
 | `postPriceAlerts` | price-alerts | `POST /api/v1/price-alerts` | no | no | no | 60/60s, default shared pool | etoro-public:price-alerts:write | --- |
+| `postReactionsByPostIdComment` | social-feeds | `POST /api/v1/reactions/{postId}/comment` | yes | no | no | 20/60s | etoro-public:real:write<br>OR etoro-public:demo:write<br>OR etoro-public:feed:write | `postPostsByPostIdComments` |
 | `postWatchlists` | watchlists | `POST /api/v1/watchlists` | no | no | no | 20/60s, shared pool | etoro-public:demo:write<br>OR etoro-public:real:write<br>OR etoro-public:watchlist:write | --- |
 | `postWatchlistsByWatchlistIdItems` | watchlists | `POST /api/v1/watchlists/{watchlistId}/items` | no | no | no | 20/60s, shared pool | etoro-public:demo:write<br>OR etoro-public:real:write<br>OR etoro-public:watchlist:write | --- |
 | `postWatchlistsDefaultWatchlistSelectedItems` | watchlists | `POST /api/v1/watchlists/default-watchlist/selected-items` | no | no | no | 20/60s, shared pool | etoro-public:demo:write<br>OR etoro-public:real:write<br>OR etoro-public:watchlist:write | --- |
 | `postWatchlistsNewasdefaultWatchlist` | watchlists | `POST /api/v1/watchlists/newasdefault-watchlist` | no | no | no | 20/60s, shared pool | etoro-public:demo:write<br>OR etoro-public:real:write<br>OR etoro-public:watchlist:write | --- |
+| `putPostsByPostId` | social-feeds | `PUT /api/v1/posts/{postId}` | no | no | no | 60/60s, default shared pool | etoro-public:feed:write | --- |
+| `putPostsByPostIdCommentsByCommentId` | social-feeds | `PUT /api/v1/posts/{postId}/comments/{commentId}` | no | no | no | 60/60s, default shared pool | etoro-public:feed:write | --- |
+| `putPostsByPostIdCommentsByCommentIdRepliesByReplyId` | social-feeds | `PUT /api/v1/posts/{postId}/comments/{commentId}/replies/{replyId}` | no | no | no | 60/60s, default shared pool | etoro-public:feed:write | --- |
 | `putWatchlistsByWatchlistId` | watchlists | `PUT /api/v1/watchlists/{watchlistId}` | no | no | no | 20/60s, shared pool | etoro-public:demo:write<br>OR etoro-public:real:write<br>OR etoro-public:watchlist:write | --- |
 | `putWatchlistsByWatchlistIdItems` | watchlists | `PUT /api/v1/watchlists/{watchlistId}/items` | no | no | no | 20/60s, shared pool | etoro-public:demo:write<br>OR etoro-public:real:write<br>OR etoro-public:watchlist:write | --- |
 | `putWatchlistsRankByWatchlistId` | watchlists | `PUT /api/v1/watchlists/rank/{watchlistId}` | no | no | no | 20/60s, shared pool | etoro-public:demo:write<br>OR etoro-public:real:write<br>OR etoro-public:watchlist:write | --- |
 | `putWatchlistsSetUserSelectedUserDefaultByWatchlistId` | watchlists | `PUT /api/v1/watchlists/setUserSelectedUserDefault/{watchlistId}` | no | no | no | 20/60s, shared pool | etoro-public:demo:write<br>OR etoro-public:real:write<br>OR etoro-public:watchlist:write | --- |
 | `registerCopyTrading` | copy-trading | `POST /api/v2/trading/copy` | no | no | yes | 60/60s, default shared pool | etoro-public:real:write<br>OR etoro-public:trade.real:write | --- |
 | `registerCopyTradingDemo` | copy-trading-demo | `POST /api/v2/trading/copy/demo` | no | no | no | 60/60s, default shared pool | etoro-public:demo:write<br>OR etoro-public:trade.demo:write | --- |
-| `rotateApplicationsClientSecretByClientId` | sso-applications | `POST /api/v1/sso/applications/{clientId}/client-secret` | no | no | no | 60/60s, default shared pool | etoro-public:sso-applications:write | --- |
 | `searchPortfolios` | portfolio-search | `GET /api/v1/portfolios/search` | no | yes | no | 60/60s, default shared pool | (unscoped OAuth) | --- |
 | `updateAgentPortfoliosByAgentPortfolioIdUserTokensByUserTokenId` | agent-portfolios | `PATCH /api/v1/agent-portfolios/{agentPortfolioId}/user-tokens/{userTokenId}` | yes | no | no | 60/60s, default shared pool | etoro-public:real:write<br>OR etoro-public:agent-portfolio:write | `updateAgentPortfoliosByAgentPortfolioIdUserTokensByUserTokenIdV2` |
 | `updateAgentPortfoliosByAgentPortfolioIdUserTokensByUserTokenIdV2` | agent-portfolios | `PATCH /api/v2/agent-portfolios/{agentPortfolioId}/user-tokens/{userTokenId}` | no | no | no | 60/60s, default shared pool | etoro-public:agent-portfolio:write | --- |
-| `updateApplicationsByClientId` | sso-applications | `PUT /api/v1/sso/applications/{clientId}` | no | no | no | 60/60s, default shared pool | etoro-public:sso-applications:write | --- |
 | `updateDemoPosition` | trading-demo | `PATCH /api/v2/trading/demo/positions/{positionId}` | no | no | no | 60/60s, default shared pool | etoro-public:demo:write<br>OR etoro-public:trade.demo:write | --- |
 | `updateRealPosition` | trading-real | `PATCH /api/v2/trading/positions/{positionId}` | no | no | yes | 60/60s, default shared pool | etoro-public:real:write<br>OR etoro-public:trade.real:write | --- |
 | `updateSubAccountUserToken` | sub-accounts-etoro-trading | `PATCH /api/v1/sub-accounts/etoro-trading/user-tokens/{userTokenId}` | no | no | no | 60/60s, default shared pool | etoro-public:sub-accounts:write | --- |
